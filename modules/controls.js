@@ -1,0 +1,33 @@
+import {S, ctl, controls, commit, find, content} from '../assets/js/store.js';
+import {esc, on, today, fmt} from '../assets/js/util.js';
+import {controlStats, STATUSES, validity, weakReason} from '../assets/js/metrics.js';
+import {head, tag, table, form, dialog, guard, lock, kv, ul, refs, toast, link} from '../components/ui.js';
+export function edit(id) {
+  if (!guard('control')) return; const s = S.controls.find(c => c.id === id), c = ctl(id);
+  form({title: `Update ${id} ${c.title}`, value: {...s, applicable: s.applicable ? 'Yes' : 'No'}, intro: '<div class="note"><p>Applicable asks: do we need it? Status asks: is it in place? A control that is needed but not started stays applicable.</p></div>', fields: [
+    {k:'applicable',label:'Applicable',type:'select',required:true,options:['Yes','No']},{k:'status',label:'Implementation status',type:'select',required:true,options:STATUSES},{k:'justification',label:'Justification',type:'textarea',required:true,hint:'For an exclusion, give facts that show why there is no need.'},{k:'details',label:'How it is implemented, or what is missing',type:'textarea'},{k:'owner',label:'Control owner',wide:true,required:true}],
+    validate: v => { const e = {}; if ((v.applicable === 'No') !== (v.status === 'Not Applicable')) e.status = 'Applicability and status do not match. Use Not Applicable only when the control is not needed.';
+      if (v.applicable === 'No' && weakReason(v.justification)) e.justification = 'An exclusion needs a real reason of at least 25 characters. "Not required" or cost alone is not enough.';
+      if (v.applicable === 'No' && S.risks.some(r => r.controls.includes(id) && r.status !== 'Closed')) e.applicable = `Open risks use this control: ${S.risks.filter(r => r.controls.includes(id) && r.status !== 'Closed').map(r => r.id).join(', ')}. Remove the link first, or keep the control.`; return e; },
+    onSave: v => { const b = s.status; Object.assign(s, v, {applicable: v.applicable === 'Yes'}); commit(`Control updated${b !== s.status ? `: ${b} to ${s.status}` : ''}`, id); toast(s.status === 'Implemented' && !S.evidence.some(e => e.control === id && e.status === 'Accepted' && validity(e) !== 'Expired') ? 'Saved. There is no current accepted evidence for this control yet.' : 'Control saved.'); }});
+}
+export function show(id) {
+  const c = ctl(id); if (!c) return; const ev = S.evidence.filter(e => e.control === id), rk = S.risks.filter(r => r.controls.includes(id)), fi = S.findings.filter(f => f.control === id), ac = S.actions.filter(a => fi.some(f => f.id === a.finding || f.action === a.id));
+  dialog({title: `${c.id} ${c.title}`, side: true, body: `<p class="row">${tag(c.theme, 'info')} ${tag(c.status)} ${c.isNew ? tag('New in 2022', '') : ''}</p>
+    ${kv([['Objective', esc(c.objective)],['Explanation', esc(c.explanation)],['Owner', esc(c.owner)],['Justification', esc(c.justification) + (!c.applicable && weakReason(c.justification) ? ` ${tag('Weak reason', 'crit')}` : '')],['Current state', esc(c.details)]])}
+    <h3>Implementation guidance</h3>${ul(c.guidance)}<h3>Suggested measures</h3>${ul(c.measures)}<h3>Expected evidence</h3>${ul(c.evidenceExpected)}<h3>Audit questions</h3>${ul(c.questions)}
+    ${kv([['Policies', c.policies.map(p => link('implementer/policies', p, find('policies', p)?.title)).join('<br>')],['Related risks', rk.map(r => `${refs([r.id])} ${esc(r.title)}`).join('<br>')],['Evidence on file', ev.map(e => `${refs([e.id])} ${esc(e.title)} ${tag(e.status)} ${validity(e) === 'Expired' ? tag('Expired') : ''}`).join('<br>') || 'None linked yet'],['Findings', refs(fi.map(f => f.id))],['Remediation', ac.map(a => `${refs([a.id])} ${esc(a.title)} ${tag(a.status)}`).join('<br>') || (c.status === 'Partially Implemented' ? 'No action recorded for this gap' : 'None needed')]])}
+    <h3>Comments</h3><ul class="list">${c.comments.map(x => `<li style="padding:6px 0"><span class="mut sm">${fmt(x.date)}, ${esc(x.by)}</span><br>${esc(x.text)}</li>`).join('') || '<li class="mut">No comments.</li>'}</ul><div class="row mt"><input id="cm" aria-label="New comment" placeholder="Write a comment" style="flex:1"><button class="b" data-cm>Add</button></div><p class="mut sm mt mb0">Text is written for this simulator. Read ISO/IEC 27002:2022 for the full guidance.</p>`,
+    foot: `<button class="b${lock('evidence')}" data-ev>Link evidence</button><button class="b p${lock('control')}" data-ed>Update status</button>`,
+    onOpen: (w, close) => { w.querySelector('[data-ed]').onclick = () => { close(); edit(id); };
+      w.querySelector('[data-cm]').onclick = () => { const t = w.querySelector('#cm').value.trim(); if (!t) return; S.controls.find(x => x.id === id).comments.push({date: today(), by: S.role, text: t}); commit('Comment added', id); close(); show(id); };
+      w.querySelector('[data-ev]').onclick = () => { if (!guard('evidence')) return; form({title: `Link evidence to ${id}`, fields: [{k:'ev',label:'Evidence record',type:'select',required:true,wide:true,options:S.evidence.filter(e => e.control !== id).map(e => [e.id, `${e.id} ${e.title} (now ${e.control})`]),hint:'Each record proves one main control. Linking moves it.'}], onSave: v => { find('evidence', v.ev).control = id; commit(`Evidence linked to control ${id}`, v.ev); close(); show(id); }}); }; }});
+}
+export function render(el, [id]) {
+  const m = controlStats();
+  el.innerHTML = head('Annex A Controls', `All 93 reference controls of ISO/IEC 27001:2022. ${m.applicable} are applicable to ${esc(S.profile.short)}: ${m.implemented} implemented, ${m.partial + m.review} partial or under review, ${m.none} not in place.`, '<a class="b" href="#/soa">Statement of Applicability</a>') + '<div id="t"></div>';
+  table(el.querySelector('#t'), {id:'controls', name:'annex-a-controls', onRow: show, size: 25, rows: () => controls().map(c => ({...c, ev: S.evidence.filter(e => e.control === c.id).length, rk: S.risks.filter(r => r.controls.includes(c.id)).map(r => r.id)})),
+    filters: [{k:'theme',label:'Theme',options:['Organizational','People','Physical','Technological']},{k:'status',label:'Status',options:STATUSES},{k:'owner',label:'Owner',options:[...new Set(controls().map(c => c.owner))].sort()}],
+    cols: [{k:'id',label:'ID',sort:c => c.id.split('.').reduce((a, n) => a * 100 + +n, 0)},{k:'title',label:'Control'},{k:'theme',label:'Theme'},{k:'owner',label:'Owner'},{k:'status',label:'Status',fmt:c => tag(c.status)},{k:'rk',label:'Risks',sort:c => c.rk.length,fmt:c => refs(c.rk.slice(0, 4)) + (c.rk.length > 4 ? ` +${c.rk.length - 4}` : '')},{k:'ev',label:'Evidence',num:true}]});
+  if (id) setTimeout(() => show(id));
+}

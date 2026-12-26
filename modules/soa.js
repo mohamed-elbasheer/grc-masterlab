@@ -1,0 +1,16 @@
+import {S, controls} from '../assets/js/store.js';
+import {esc, on} from '../assets/js/util.js';
+import {STATUSES, controlStats, weakReason, validity} from '../assets/js/metrics.js';
+import {head, tag, table, refs, lock} from '../components/ui.js';
+import {edit, show} from './controls.js';
+export function render(el) {
+  const cs = controls(), m = controlStats(cs), weak = cs.filter(c => !c.applicable && weakReason(c.justification)), claim = cs.filter(c => c.status === 'Implemented' && !S.evidence.some(e => e.control === c.id && e.status === 'Accepted' && validity(e) !== 'Expired'));
+  el.innerHTML = head('Statement of Applicability', `Clause 6.1.3 d) asks for the necessary controls, why they are included, whether they are implemented, and why any Annex A control is left out.`, `<a class="b p" href="#/documents/soa">Create SoA document</a>`) +
+  `${weak.length ? `<div class="note crit"><p><b>${weak.length} exclusion${weak.length > 1 ? 's have' : ' has'} no real reason:</b> ${refs(weak.map(c => c.id))}. An auditor would raise a finding here.</p></div>` : '<div class="note good"><p>Each exclusion has a reason.</p></div>'}
+  <details class="acc"><summary>Four questions that people mix up</summary><div><div class="g g2" style="margin:8px 0 0"><div><h4>Applicability</h4><p>Do we need this control because of risk, law or contract? Example: 8.12 is needed because GISC handles patient data.</p><h4>Implementation</h4><p>Is it in place? Example: 8.12 is partly in place, because DLP only warns.</p></div><div><h4>Effectiveness</h4><p>Does it give the result we want over time? Example: how many wrong messages did it stop?</p><h4>Conformity</h4><p>Is it done the way the requirement says? Example: the policy asks to block Restricted files, but the tool does not.</p></div></div></div></details>
+  <p class="mut">${m.applicable} applicable, ${m.na} excluded. ${claim.length} controls are marked Implemented without current accepted evidence. An SoA status is a claim, and an auditor will test it.</p><div id="t"></div>`;
+  table(el.querySelector('#t'), {id:'soa', name:'statement-of-applicability', size: 20, onRow: show, rows: () => controls().map(c => ({...c, app: c.applicable ? 'Yes' : 'No', risks: S.risks.filter(r => r.controls.includes(c.id)).map(r => r.id), ev: S.evidence.filter(e => e.control === c.id).map(e => e.id)})),
+    filters: [{k:'app',label:'Applicable',options:['Yes','No']},{k:'status',label:'Status',options:STATUSES},{k:'theme',label:'Theme',options:['Organizational','People','Physical','Technological']}],
+    cols: [{k:'id',label:'ID',sort:c => c.id.split('.').reduce((a, n) => a * 100 + +n, 0)},{k:'title',label:'Control'},{k:'app',label:'Applicable',fmt:c => tag(c.app, c.app === 'Yes' ? 'info' : '')},{k:'justification',label:'Justification',fmt:c => esc(c.justification) + (!c.applicable && weakReason(c.justification) ? ' ' + tag('Weak', 'crit') : '')},{k:'status',label:'Status',fmt:c => tag(c.status)},{k:'details',label:'Implementation details'},{k:'owner',label:'Owner'},{k:'ev',label:'Evidence',fmt:c => refs(c.ev)},{k:'x',label:'',fmt:c => `<button class="b s${lock('control')}" data-e="${c.id}">Edit</button>`,csv:() => ''}]});
+  on(el, 'click', '[data-e]', t => edit(t.dataset.e));
+}
