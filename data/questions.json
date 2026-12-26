@@ -1,0 +1,4310 @@
+{
+ "questions": [
+  {
+   "id": "E001",
+   "topic": "CLA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which part of ISO/IEC 27001:2022 contains the mandatory management system requirements?",
+   "options": [
+    "Clauses 4 to 10",
+    "Annex A only",
+    "Clauses 1 to 3",
+    "ISO/IEC 27002"
+   ],
+   "why": [
+    "An organisation that claims conformity cannot leave out any requirement in clauses 4 to 10.",
+    "Annex A is a reference list of controls, not the management system",
+    "They cover scope, references and terms",
+    "It is guidance for controls, not requirements"
+   ],
+   "example": "GISC may exclude control 8.30 but not clause 9.2.",
+   "takeaway": "Clauses are mandatory. Annex A controls are selected."
+  },
+  {
+   "id": "E002",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "What must be decided first when you define the ISMS scope?",
+   "options": [
+    "Issues, requirements and interfaces that affect the ISMS",
+    "The number of policies to be written",
+    "The Annex A controls that the company has already put in place",
+    "The list of controls that already exist"
+   ],
+   "why": [
+    "Clause 4.3 refers to context, interested parties, and interfaces and dependencies.",
+    "Policies follow scope and risk",
+    "Controls come after risk assessment",
+    "Controls come after risk assessment"
+   ],
+   "example": "Khobar shares a network with Riyadh, so it must appear as an interface.",
+   "takeaway": "Scope starts with context and boundaries."
+  },
+  {
+   "id": "E003",
+   "topic": "CLA",
+   "track": "B",
+   "kind": "Q",
+   "q": "What did Amendment 1:2024 add to clause 4.1?",
+   "options": [
+    "A duty to decide whether climate change is a relevant issue",
+    "A duty to report carbon emissions",
+    "Five new Annex A controls",
+    "A duty to run a yearly environmental audit and publish its results"
+   ],
+   "why": [
+    "You must decide if it is relevant. The answer may be no, but it must be considered.",
+    "No such reporting is required",
+    "Annex A was not changed by it",
+    "This is not part of ISO/IEC 27001"
+   ],
+   "example": "GISC says yes, because summer heat threatens cooling.",
+   "takeaway": "Decide and be able to show it."
+  },
+  {
+   "id": "E004",
+   "topic": "CLA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which statement about the information security policy is correct?",
+   "options": [
+    "It must include a commitment to continual improvement of the ISMS",
+    "It must list all 93 Annex A controls together with their current status",
+    "It must be secret",
+    "It must be written by the auditor"
+   ],
+   "why": [
+    "Clause 5.2 asks for commitments to satisfy requirements and to improve.",
+    "The SoA does that",
+    "It must be communicated and available to interested parties as appropriate",
+    "That would damage impartiality"
+   ],
+   "example": "The GISC policy has one page and both commitments.",
+   "takeaway": "Look for the two commitments."
+  },
+  {
+   "id": "E005",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Who is accountable for the effectiveness of the ISMS?",
+   "options": [
+    "Top management",
+    "The IT service desk",
+    "The external consultant",
+    "The internal auditor"
+   ],
+   "why": [
+    "Clause 5.1 gives leadership the duty. Tasks can be delegated, accountability cannot.",
+    "It runs one process only",
+    "A consultant advises but is not accountable",
+    "The auditor gives independent assurance"
+   ],
+   "example": "The CEO decides on risks of 15 or more.",
+   "takeaway": "Delegate tasks, not accountability."
+  },
+  {
+   "id": "E006",
+   "topic": "CLA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which clause requires the Statement of Applicability?",
+   "options": [
+    "6.1.3",
+    "4.3",
+    "9.3",
+    "7.5"
+   ],
+   "why": [
+    "Clause 6.1.3 d) asks for the SoA as part of risk treatment.",
+    "It covers scope",
+    "It covers management review",
+    "It covers control of documents in general"
+   ],
+   "example": "The SoA links R-02 to control 8.5.",
+   "takeaway": "SoA belongs to risk treatment."
+  },
+  {
+   "id": "E007",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which objective meets clause 6.2 best?",
+   "options": [
+    "Patch 95 percent of critical items within 14 days by 31 December, owner IT Operations",
+    "Improve security this year",
+    "Be recognised as the safest company in the Kingdom, supported by all departments and partners",
+    "Buy a new firewall"
+   ],
+   "why": [
+    "Objectives need measure, owner, time and a way to evaluate.",
+    "Not measurable, no owner",
+    "A slogan that cannot be evaluated",
+    "An action, not a result"
+   ],
+   "example": "GISC reports the figure every quarter.",
+   "takeaway": "What, how much, who, by when."
+  },
+  {
+   "id": "E008",
+   "topic": "CLA",
+   "track": "B",
+   "kind": "Q",
+   "q": "What does clause 6.3 (planning of changes) cover?",
+   "options": [
+    "Changes to the ISMS are carried out in a planned way",
+    "Each server change is approved by the change board before it starts",
+    "Changes in staff salaries",
+    "Changes to the text of the ISO standard"
+   ],
+   "why": [
+    "It was added in 2022 and is about the management system.",
+    "That is control 8.32",
+    "Not related to the ISMS",
+    "That is done by ISO"
+   ],
+   "example": "Adding Jeddah to scope needs a plan.",
+   "takeaway": "6.3 is ISMS change. 8.32 is IT change."
+  },
+  {
+   "id": "E009",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "A firewall engineer has certificates but makes repeated errors. Which clause should you look at first?",
+   "options": [
+    "7.2 Competence",
+    "7.4 Communication",
+    "4.2 Interested parties",
+    "5.2 Policy"
+   ],
+   "why": [
+    "Competence is based on education, training or experience, and actions must be evaluated.",
+    "The problem is ability, not messages",
+    "Not related",
+    "The policy does not create skill"
+   ],
+   "example": "After coaching, two rule reviews are checked.",
+   "takeaway": "A certificate is not the same as ability."
+  },
+  {
+   "id": "E010",
+   "topic": "CLA",
+   "track": "A",
+   "kind": "Q",
+   "q": "A field worker does not know how to report an incident. Which requirement is most directly concerned?",
+   "options": [
+    "7.3 Awareness",
+    "7.1 Resources",
+    "10.1 Continual improvement",
+    "6.2 Objectives"
+   ],
+   "why": [
+    "People must know the policy, their contribution and the effect of not conforming.",
+    "No sign that resources are missing",
+    "Too general",
+    "Not about a person's knowledge"
+   ],
+   "example": "You ask three more people before you conclude.",
+   "takeaway": "Test awareness by asking."
+  },
+  {
+   "id": "E011",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "What is the main purpose of clause 7.4?",
+   "options": [
+    "Decide what to communicate, when, with whom and how",
+    "Choose e-mail software",
+    "Write marketing texts",
+    "Translate all documents into every language used in the company"
+   ],
+   "why": [
+    "During an incident you need to know who speaks to whom.",
+    "A tool choice, not the requirement",
+    "Not the purpose",
+    "Only if needed"
+   ],
+   "example": "Only Legal speaks to the regulator.",
+   "takeaway": "What, when, whom, how."
+  },
+  {
+   "id": "E012",
+   "topic": "CLA",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which is documented information that must be available for clause 9.2?",
+   "options": [
+    "Evidence of the audit programme and audit results",
+    "Signed statements that each auditor holds an external certificate",
+    "Salary data of the audit team",
+    "A list of all employees"
+   ],
+   "why": [
+    "The standard requires evidence of implementing the programme and of results.",
+    "Competence matters, but this is not the audit result",
+    "Not relevant",
+    "Not an audit result"
+   ],
+   "example": "GISC keeps programme, plans and reports.",
+   "takeaway": "Programme and results."
+  },
+  {
+   "id": "E013",
+   "topic": "CLA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which item is a required input to management review?",
+   "options": [
+    "Feedback from interested parties",
+    "Share price of competitors",
+    "Holiday plans of the team",
+    "Source code of applications"
+   ],
+   "why": [
+    "Clause 9.3.2 lists inputs, including changes, performance trends and feedback.",
+    "Not listed",
+    "Not listed",
+    "Too detailed and not listed"
+   ],
+   "example": "A hospital client asked for faster notices.",
+   "takeaway": "Learn the 9.3.2 list."
+  },
+  {
+   "id": "E014",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "A management review ended with no decisions. What is the problem?",
+   "options": [
+    "Results must include decisions on improvement and any changes needed",
+    "It was too short",
+    "The CISO led the discussion although the CEO was present in the room",
+    "No external guest came"
+   ],
+   "why": [
+    "Clause 9.3.3 asks for decisions related to improvement and changes.",
+    "Length is not a requirement",
+    "Allowed when top management takes part",
+    "Not required"
+   ],
+   "example": "The CEO approves funding for restore tests.",
+   "takeaway": "A review without decisions is only a meeting."
+  },
+  {
+   "id": "E015",
+   "topic": "CLA",
+   "track": "B",
+   "kind": "Q",
+   "q": "In the 2022 edition, what is clause 10.1 about?",
+   "options": [
+    "Continual improvement",
+    "Nonconformity and corrective action",
+    "Internal audit",
+    "Risk treatment"
+   ],
+   "why": [
+    "The order changed compared with 2013.",
+    "This is 10.2 in the 2022 edition",
+    "This is 9.2",
+    "This is 6.1.3 and 8.3"
+   ],
+   "example": "An old checklist with the wrong number causes errors in reports.",
+   "takeaway": "2022: 10.1 improve, 10.2 correct."
+  },
+  {
+   "id": "E016",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which need of an interested party must go into the ISMS?",
+   "options": [
+    "Those the organisation decides will be addressed through the ISMS",
+    "Every wish that any interested party has expressed, with no selection",
+    "Only needs of shareholders",
+    "Only needs that cost nothing"
+   ],
+   "why": [
+    "Clause 4.2 c) asks which requirements will be addressed through the ISMS.",
+    "Not all needs are relevant",
+    "Others count too",
+    "Cost is not the test"
+   ],
+   "example": "A client asks for notice in 24 hours. GISC includes it.",
+   "takeaway": "Identify, then decide."
+  },
+  {
+   "id": "E017",
+   "topic": "CLA",
+   "track": "A",
+   "kind": "S",
+   "q": "The CEO signed the policy but says: \"Security is something my IT people do.\" What do you do as auditor?",
+   "options": [
+    "Look for more evidence of leadership such as decisions, resources and reviews before you conclude",
+    "Write a major nonconformity at once, because the statement shows that clause 5.1 is not met",
+    "Ignore it because the policy is signed",
+    "Explain to the CEO what to answer"
+   ],
+   "why": [
+    "Clause 5.1 is tested with several sources.",
+    "One sentence is not enough evidence",
+    "A signature alone shows little",
+    "This is coaching and harms objectivity"
+   ],
+   "example": "You find that no resource decision was recorded all year.",
+   "takeaway": "Follow a sign, then collect evidence."
+  },
+  {
+   "id": "E018",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "S",
+   "q": "Sales wants to leave the Dammam branch out of scope because \"it has problems\". What is your best advice?",
+   "options": [
+    "Exclude only if boundaries are clear and justified, and describe the interfaces",
+    "Agree, since fewer sites mean fewer findings and a cheaper, faster certification audit",
+    "Refuse any exclusion at all",
+    "Leave it out and tell nobody"
+   ],
+   "why": [
+    "Scope may be limited, but dependencies stay visible.",
+    "This hides risk",
+    "Scope can be limited",
+    "Misleading for clients"
+   ],
+   "example": "Dammam hosts the recovery site, so it cannot simply disappear.",
+   "takeaway": "Justify, do not hide."
+  },
+  {
+   "id": "E019",
+   "topic": "CLA",
+   "track": "B",
+   "kind": "Q",
+   "q": "What does \"documented information\" include?",
+   "options": [
+    "Documents and records in any format or medium",
+    "Only printed and signed papers",
+    "Only policies",
+    "Only files stored in a dedicated document management tool"
+   ],
+   "why": [
+    "A ServiceNow ticket can be a valid record.",
+    "Format is open",
+    "Records count too",
+    "No tool is required"
+   ],
+   "example": "Leaver tickets show time and person.",
+   "takeaway": "The medium does not matter. Control does."
+  },
+  {
+   "id": "E020",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "How often must a risk assessment be done?",
+   "options": [
+    "At planned intervals and when significant changes are proposed or occur",
+    "Once before certification, and then again only when the certificate must be renewed",
+    "Each day",
+    "Only after an incident"
+   ],
+   "why": [
+    "Clause 8.2 sets this rule.",
+    "It must be repeated at planned intervals and on change",
+    "Not required",
+    "Change is also a trigger"
+   ],
+   "example": "A new client portal triggers an assessment.",
+   "takeaway": "Planned and triggered."
+  },
+  {
+   "id": "E021",
+   "topic": "CLA",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which sentence about clause 8.1 is correct?",
+   "options": [
+    "Externally provided processes relevant to the ISMS must be controlled",
+    "Outsourced work is outside the ISMS because the supplier carries the responsibility",
+    "Only IT processes count",
+    "Criteria for processes are optional"
+   ],
+   "why": [
+    "GISC must control its payroll supplier.",
+    "It stays relevant and must be controlled",
+    "Other processes count too",
+    "They must be established"
+   ],
+   "example": "You ask how the bureau is monitored.",
+   "takeaway": "Outsourced does not mean out of control."
+  },
+  {
+   "id": "E022",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "What is the best way to show commitment of top management?",
+   "options": [
+    "Decisions, resources and follow-up that are recorded",
+    "A photo of the CEO with the certificate",
+    "A detailed policy of forty pages that carries the CEO's signature",
+    "A statement by the consultant"
+   ],
+   "why": [
+    "Behaviour and decisions are stronger than words.",
+    "Not evidence",
+    "Length and signature show little",
+    "Second-hand"
+   ],
+   "example": "The CEO asks for overdue actions each month.",
+   "takeaway": "Commitment is visible in decisions."
+  },
+  {
+   "id": "E023",
+   "topic": "CLA",
+   "track": "B",
+   "kind": "Q",
+   "q": "What are the three properties the ISMS preserves?",
+   "options": [
+    "Confidentiality, integrity and availability",
+    "Cost, quality and time",
+    "People, process, technology and physical environment",
+    "Plan, do and check"
+   ],
+   "why": [
+    "Risk identification refers to loss of these three.",
+    "Project terms",
+    "Ways to organise controls",
+    "Parts of a cycle"
+   ],
+   "example": "ERP needs integrity and availability most.",
+   "takeaway": "C, I, A."
+  },
+  {
+   "id": "E024",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Who should approve the risk treatment plan and residual risks?",
+   "options": [
+    "The risk owners",
+    "The software vendor",
+    "The certification auditor",
+    "Every employee"
+   ],
+   "why": [
+    "Clause 6.1.3 f) requires approval by risk owners.",
+    "No authority in the company",
+    "Must stay independent",
+    "Not workable"
+   ],
+   "example": "The HR Director approves the plan for R-13.",
+   "takeaway": "Owner means decision."
+  },
+  {
+   "id": "E025",
+   "topic": "CLA",
+   "track": "A",
+   "kind": "S",
+   "q": "All ISMS documents were created in the same week, two weeks before your audit. What do you do?",
+   "options": [
+    "Look for records of operation and interview people to see if the ISMS is used",
+    "Fail the audit at once",
+    "Accept them, because all required documents exist and each one has been approved",
+    "Ask for older dates to be added"
+   ],
+   "why": [
+    "New documents are possible, but operation needs proof over time.",
+    "A date alone is not a conclusion",
+    "Existence is not operation",
+    "This would be falsification"
+   ],
+   "example": "Only one access review exists, so evidence is limited.",
+   "takeaway": "New papers lead to questions about practice."
+  },
+  {
+   "id": "E026",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "Q",
+   "q": "What is the first step before you score risks?",
+   "options": [
+    "Agree criteria and a method",
+    "Buy a risk tool",
+    "Install all controls",
+    "Ask the auditor for scores"
+   ],
+   "why": [
+    "Results must be consistent, valid and comparable.",
+    "A tool cannot replace criteria",
+    "Controls follow from risk",
+    "Harms independence"
+   ],
+   "example": "GISC defines what impact 4 means in riyals and hours.",
+   "takeaway": "Method first, scores second."
+  },
+  {
+   "id": "E027",
+   "topic": "RSK",
+   "track": "B",
+   "kind": "Q",
+   "q": "A likelihood of 4 and impact of 5 on a 5x5 matrix gives which score?",
+   "options": [
+    "20",
+    "9",
+    "45",
+    "1"
+   ],
+   "why": [
+    "Score is likelihood times impact.",
+    "This is the sum, not the product",
+    "Digits placed together",
+    "This is the difference"
+   ],
+   "example": "R-01 has an inherent score of 20.",
+   "takeaway": "Multiply."
+  },
+  {
+   "id": "E028",
+   "topic": "RSK",
+   "track": "B",
+   "kind": "Q",
+   "q": "What is a vulnerability?",
+   "options": [
+    "A weakness that a threat can use",
+    "A person or group with the wish to cause harm",
+    "The size of damage",
+    "A signed policy"
+   ],
+   "why": [
+    "Threat uses weakness and causes impact.",
+    "This is a threat source",
+    "This is impact",
+    "This is a measure"
+   ],
+   "example": "A server without EDR is a weakness.",
+   "takeaway": "Weakness, not attacker."
+  },
+  {
+   "id": "E029",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "Q",
+   "q": "Residual risk is the risk that remains",
+   "options": [
+    "after controls as they really work today",
+    "after the treatment plan has been approved by management",
+    "before any control",
+    "when insurance has expired"
+   ],
+   "why": [
+    "Lower the score only when the control works.",
+    "A plan alone changes nothing",
+    "This is inherent risk",
+    "Not the definition"
+   ],
+   "example": "R-07 stays 15 until restore tests pass.",
+   "takeaway": "Do not score hope."
+  },
+  {
+   "id": "E030",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "Q",
+   "q": "GISC buys cyber insurance. Which treatment option is this?",
+   "options": [
+    "Transfer (share)",
+    "Avoid",
+    "Accept with no action",
+    "Eliminate"
+   ],
+   "why": [
+    "Part of the financial effect moves. Accountability stays.",
+    "The activity goes on",
+    "A measure was taken",
+    "Risk still exists"
+   ],
+   "example": "After an attack the CEO still answers to clients.",
+   "takeaway": "Money moves, accountability stays."
+  },
+  {
+   "id": "E031",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "Q",
+   "q": "Management stops offering a risky service. Which option is this?",
+   "options": [
+    "Avoid",
+    "Mitigate",
+    "Transfer",
+    "Accept"
+   ],
+   "why": [
+    "Avoiding means not starting or stopping the activity.",
+    "The service was ended, not improved",
+    "No other party took it",
+    "They did not keep the risk"
+   ],
+   "example": "GISC ends file transfer by USB for clients.",
+   "takeaway": "Stop the activity: avoid."
+  },
+  {
+   "id": "E032",
+   "topic": "RSK",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which element is NOT needed for a sound risk acceptance?",
+   "options": [
+    "A promise that nothing will happen",
+    "Name of an approver with the authority to decide",
+    "Expiry date",
+    "Reason for the decision"
+   ],
+   "why": [
+    "Nobody can promise the future. Acceptance needs authority, reason, conditions and an end.",
+    "This is needed",
+    "This is needed",
+    "This is needed"
+   ],
+   "example": "RA-01 ends on a set date.",
+   "takeaway": "Authority, reason, conditions, expiry."
+  },
+  {
+   "id": "E033",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "S",
+   "q": "The IT Director wants to accept a residual score of 16. The rule says 15 or more goes to the CEO. What do you do?",
+   "options": [
+    "Prepare the facts and pass the request to the CEO",
+    "Accept it, because he is a director and responsible for the system",
+    "Change the score to 14",
+    "Close the risk"
+   ],
+   "why": [
+    "Authority follows the level of risk.",
+    "He has no authority at this level",
+    "This is manipulation",
+    "The risk still exists"
+   ],
+   "example": "The CEO asks for conditions and 60 days.",
+   "takeaway": "The level decides who decides."
+  },
+  {
+   "id": "E034",
+   "topic": "RSK",
+   "track": "A",
+   "kind": "S",
+   "q": "All 30 risks have the score 6. What is your first thought as auditor?",
+   "options": [
+    "Check whether the method is applied properly, by asking owners how they scored",
+    "Very good, all risks are low",
+    "Write a major finding at once, because equal scores prove that the method was never used",
+    "Change some scores yourself"
+   ],
+   "why": [
+    "Equal scores suggest that nobody really analysed.",
+    "Unlikely in a real company",
+    "No evidence yet",
+    "This is not your role"
+   ],
+   "example": "Two owners say that they never saw the register.",
+   "takeaway": "Patterns deserve questions."
+  },
+  {
+   "id": "E035",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "Q",
+   "q": "Who is the best risk owner for \"Former employee keeps access\"?",
+   "options": [
+    "HR Director, with authority over the leaver process",
+    "SOC analyst who first wrote the risk into the register",
+    "The antivirus vendor",
+    "Nobody, it is shared"
+   ],
+   "why": [
+    "The owner has accountability and authority to manage the risk.",
+    "No authority over the process",
+    "Outside the company",
+    "Shared by all means owned by none"
+   ],
+   "example": "HR owns the notice that starts removal.",
+   "takeaway": "Authority plus accountability."
+  },
+  {
+   "id": "E036",
+   "topic": "RSK",
+   "track": "B",
+   "kind": "Q",
+   "q": "What does risk appetite describe?",
+   "options": [
+    "Amount and type of risk the organisation is willing to take",
+    "Number of incidents each year",
+    "Budget that management reserves for the security team in one year",
+    "Speed of the SOC"
+   ],
+   "why": [
+    "It helps to decide when to act.",
+    "This is a result",
+    "Not the same",
+    "A performance measure"
+   ],
+   "example": "GISC sets the limit at 9 for directors.",
+   "takeaway": "Appetite guides decisions."
+  },
+  {
+   "id": "E037",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "Q",
+   "q": "What should trigger an update of the risk register?",
+   "options": [
+    "A new cloud service for patient data",
+    "A yearly renewal of the office cleaning contract",
+    "A birthday party",
+    "A new font in documents"
+   ],
+   "why": [
+    "Significant change needs a new look at risk.",
+    "No relevant change",
+    "No relevant change",
+    "No relevant change"
+   ],
+   "example": "Before go-live, Operations rates the new service.",
+   "takeaway": "Change leads to assessment."
+  },
+  {
+   "id": "E038",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "S",
+   "q": "A manager says: \"We had no incident for five years, so likelihood is 1.\" What do you answer?",
+   "options": [
+    "History helps, but we also look at exposure, weaknesses and events at others",
+    "Correct, five years without an incident proves that our controls work and likelihood is low",
+    "Then set it to 5",
+    "Likelihood is not needed"
+   ],
+   "why": [
+    "Few incidents may also mean poor detection.",
+    "Threats change and detection may be weak",
+    "Without reason",
+    "The method uses it"
+   ],
+   "example": "There is no monitoring at night.",
+   "takeaway": "Silence is not proof of safety."
+  },
+  {
+   "id": "E039",
+   "topic": "RSK",
+   "track": "A",
+   "kind": "Q",
+   "q": "What is the best evidence that risk owners know their risks?",
+   "options": [
+    "Interview in which the owner explains risk, plan and date",
+    "A name in a column",
+    "An e-mail in which the CISO confirms that owners were informed",
+    "A training certificate"
+   ],
+   "why": [
+    "Ownership must be real.",
+    "Shows assignment only",
+    "Second-hand",
+    "Not about this risk"
+   ],
+   "example": "The HR Director explains R-13 without notes.",
+   "takeaway": "Ask the owner."
+  },
+  {
+   "id": "E040",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "Q",
+   "q": "What does a \"Weak\" control effectiveness mean for residual risk?",
+   "options": [
+    "Residual stays close to inherent",
+    "Residual becomes zero",
+    "Inherent risk falls to the same level",
+    "The risk is accepted"
+   ],
+   "why": [
+    "A control that hardly works hardly changes risk.",
+    "No control does that",
+    "Inherent does not depend on controls",
+    "Acceptance is a decision"
+   ],
+   "example": "R-13 is 16 before and after.",
+   "takeaway": "Weak control, little change."
+  },
+  {
+   "id": "E041",
+   "topic": "RSK",
+   "track": "B",
+   "kind": "S",
+   "q": "The register lists \"Ransomware\" with no asset, cause or effect. What is wrong?",
+   "options": [
+    "It is a threat name, not a risk that can be assessed",
+    "Nothing, short is good",
+    "It is correct, but the title should name the ransomware group",
+    "It should be deleted"
+   ],
+   "why": [
+    "Good form: cause, event, effect.",
+    "It cannot be scored well",
+    "A name does not make it assessable",
+    "It is a real topic"
+   ],
+   "example": "\"Attackers use a server without EDR to encrypt files, and payroll stops.\"",
+   "takeaway": "Cause, event, effect."
+  },
+  {
+   "id": "E042",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which order follows clause 6.1.3?",
+   "options": [
+    "Choose options, determine controls, compare with Annex A, write SoA, plan, get approval",
+    "Write SoA, find risks, choose options",
+    "Buy tools, write policy, approve",
+    "Copy Annex A into the SoA, look for risks that fit, write the plan, then choose the options"
+   ],
+   "why": [
+    "Annex A is a check that nothing necessary was left out.",
+    "Risk comes first",
+    "No link to risk",
+    "This is backwards"
+   ],
+   "example": "GISC adds 8.12 after the comparison.",
+   "takeaway": "Risk first, Annex A as a check."
+  },
+  {
+   "id": "E043",
+   "topic": "RSK",
+   "track": "B",
+   "kind": "Q",
+   "q": "Can necessary controls come from outside Annex A?",
+   "options": [
+    "Yes, controls can be designed or taken from any source",
+    "No, only the 93 are allowed",
+    "Only if the certification auditor approves each one in advance",
+    "Only for banks"
+   ],
+   "why": [
+    "Annex A is not complete for every organisation.",
+    "The standard allows others",
+    "Not the auditor's decision",
+    "No such limit"
+   ],
+   "example": "GISC uses an extra control for clinical data.",
+   "takeaway": "Annex A is a minimum check, not a limit."
+  },
+  {
+   "id": "E044",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "S",
+   "q": "The project has money for one item. Which has the best reason?",
+   "options": [
+    "Restore tests, because the risk is 15 and the cost is two days",
+    "New dashboard, because it looks good",
+    "A second firewall brand, because a vendor offered it",
+    "Security posters for all offices"
+   ],
+   "why": [
+    "Choose by risk reduced for the money.",
+    "No risk reduction",
+    "No link to a risk",
+    "Low effect on top risks"
+   ],
+   "example": "R-07 falls after two good tests.",
+   "takeaway": "Risk reduced per riyal."
+  },
+  {
+   "id": "E045",
+   "topic": "RSK",
+   "track": "A",
+   "kind": "S",
+   "q": "A risk was reduced from 16 to 4 on the day the plan was signed. What do you ask?",
+   "options": [
+    "Which control changed on that day, and where is the proof?",
+    "Nothing, because a plan approved by the owner lowers the risk",
+    "Who typed the number?",
+    "Can it go to 1?"
+   ],
+   "why": [
+    "A score must follow a real change.",
+    "It does not until it works",
+    "Less important",
+    "Wrong direction"
+   ],
+   "example": "The tool has not been installed yet.",
+   "takeaway": "A plan is not a control."
+  },
+  {
+   "id": "E046",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "Q",
+   "q": "What is an opportunity in clause 6.1.1?",
+   "options": [
+    "A condition that could help the ISMS reach its aims",
+    "Another word for risk owner",
+    "A job offer",
+    "A minor audit finding that can be turned into a benefit"
+   ],
+   "why": [
+    "Risks and opportunities are considered together.",
+    "Not related",
+    "Not related",
+    "Not the meaning in this clause"
+   ],
+   "example": "A new HR system makes automatic leaver tickets possible.",
+   "takeaway": "Look for what could go well."
+  },
+  {
+   "id": "E047",
+   "topic": "RSK",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which statement about insurance is right?",
+   "options": [
+    "It can cover part of the cost but does not stop the incident",
+    "It makes MFA and backup unnecessary, because losses are covered",
+    "It removes legal duties",
+    "It lowers likelihood to zero"
+   ],
+   "why": [
+    "Insurance changes financial impact only.",
+    "Insurers often ask for these controls",
+    "Duties remain",
+    "No effect on attackers"
+   ],
+   "example": "Clients still leave after a long outage.",
+   "takeaway": "Insurance pays. It does not protect."
+  },
+  {
+   "id": "E048",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "S",
+   "q": "Two workshops rate the same laptop loss as 4 and 15. What is the best step?",
+   "options": [
+    "Clarify the criteria with examples and rate again together",
+    "Take the average of both scores and record it in the register",
+    "Take the lower one",
+    "Delete the risk"
+   ],
+   "why": [
+    "Different results show unclear criteria.",
+    "It hides the cause",
+    "Not justified",
+    "The risk exists"
+   ],
+   "example": "You define likelihood 4 as \"more than once a year\".",
+   "takeaway": "Comparable results need clear scales."
+  },
+  {
+   "id": "E049",
+   "topic": "RSK",
+   "track": "A",
+   "kind": "Q",
+   "q": "A risk is accepted and its expiry date has passed. What does it mean?",
+   "options": [
+    "The risk is no longer authorised and needs a decision",
+    "The risk is over",
+    "The acceptance continues until somebody withdraws it",
+    "It becomes a low risk"
+   ],
+   "why": [
+    "Look for a renewal or treatment.",
+    "Dates do not end risks",
+    "Not without a decision",
+    "The score does not change"
+   ],
+   "example": "RA-02 expired and nobody noticed.",
+   "takeaway": "Expired acceptance means open decision."
+  },
+  {
+   "id": "E050",
+   "topic": "SOA",
+   "track": "B",
+   "kind": "Q",
+   "q": "How many controls are in Annex A of ISO/IEC 27001:2022?",
+   "options": [
+    "93",
+    "114",
+    "133",
+    "78"
+   ],
+   "why": [
+    "They are in four themes.",
+    "This was the 2013 edition",
+    "This was the 2005 edition",
+    "No such number"
+   ],
+   "example": "37 + 8 + 14 + 34.",
+   "takeaway": "93 in four themes."
+  },
+  {
+   "id": "E051",
+   "topic": "SOA",
+   "track": "B",
+   "kind": "Q",
+   "q": "What are the four themes of Annex A?",
+   "options": [
+    "Organizational, people, physical, technological",
+    "Prevention, detection, response and recovery",
+    "Plan, do, check, act",
+    "Policy, risk, audit, review"
+   ],
+   "why": [
+    "A.5, A.6, A.7 and A.8.",
+    "Functions from other models",
+    "An improvement cycle",
+    "Management activities"
+   ],
+   "example": "Remote working is a people control: 6.7.",
+   "takeaway": "5 organizational, 6 people, 7 physical, 8 technological."
+  },
+  {
+   "id": "E052",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "Q",
+   "q": "How many technological controls does A.8 have?",
+   "options": [
+    "34",
+    "37",
+    "14",
+    "8"
+   ],
+   "why": [
+    "37, 8, 14 and 34 make 93.",
+    "This is A.5",
+    "This is A.7",
+    "This is A.6"
+   ],
+   "example": "8.5 is secure authentication.",
+   "takeaway": "A.8 has 34."
+  },
+  {
+   "id": "E053",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which reason for excluding a control is acceptable?",
+   "options": [
+    "No development is outsourced, confirmed by Procurement and IT",
+    "Not required",
+    "The control is too expensive for a company of this size",
+    "We will do it next year"
+   ],
+   "why": [
+    "An exclusion needs facts that show there is no need.",
+    "No reason given",
+    "Cost does not remove the need",
+    "Then it is applicable and not implemented"
+   ],
+   "example": "GISC excludes 8.30 for this reason.",
+   "takeaway": "Reason with facts."
+  },
+  {
+   "id": "E054",
+   "topic": "SOA",
+   "track": "B",
+   "kind": "Q",
+   "q": "A control is needed but has not started. How should the SoA show it?",
+   "options": [
+    "Applicable, not implemented",
+    "Not applicable",
+    "Implemented, planned for next year",
+    "Leave it out"
+   ],
+   "why": [
+    "Need and status are two different columns.",
+    "It is needed",
+    "Contradiction",
+    "The SoA must be complete"
+   ],
+   "example": "8.10 is applicable and not implemented.",
+   "takeaway": "Need is one question, status another."
+  },
+  {
+   "id": "E055",
+   "topic": "SOA",
+   "track": "A",
+   "kind": "S",
+   "q": "The SoA says that 8.11 data masking is \"Not applicable - not required\". Staff can see full patient ID numbers. What is the best finding?",
+   "options": [
+    "The exclusion is not justified as clause 6.1.3 requires, and evidence points to a need",
+    "The company must buy and install a masking tool for the application before the next audit",
+    "No finding, exclusions are free",
+    "Major, because one word is missing"
+   ],
+   "why": [
+    "The finding is about the justification, supported by facts.",
+    "The auditor does not choose solutions",
+    "They need a reason",
+    "Effect must be considered"
+   ],
+   "example": "F-19 states words, screen and effect.",
+   "takeaway": "Test exclusions against reality."
+  },
+  {
+   "id": "E056",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which control covers threat intelligence?",
+   "options": [
+    "5.7",
+    "8.7",
+    "6.7",
+    "7.7"
+   ],
+   "why": [
+    "It was new in 2022.",
+    "This is protection against malware",
+    "This is remote working",
+    "This is clear desk and clear screen"
+   ],
+   "example": "An advisory leads to a ticket.",
+   "takeaway": "5.7 threat intelligence."
+  },
+  {
+   "id": "E057",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which control deals with cloud services from selection to exit?",
+   "options": [
+    "5.23",
+    "8.23",
+    "7.13",
+    "6.3"
+   ],
+   "why": [
+    "It was new in 2022.",
+    "This is web filtering",
+    "This is equipment maintenance",
+    "This is awareness"
+   ],
+   "example": "GISC keeps a cloud register.",
+   "takeaway": "5.23 cloud services."
+  },
+  {
+   "id": "E058",
+   "topic": "SOA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which control covers removal of duties and access when people leave or move?",
+   "options": [
+    "6.5, together with 5.18",
+    "8.6, together with 5.32",
+    "7.4",
+    "5.32"
+   ],
+   "why": [
+    "6.5 covers responsibilities, 5.18 covers access rights.",
+    "Capacity and intellectual property",
+    "This is physical monitoring",
+    "This is intellectual property"
+   ],
+   "example": "F-01 and F-12 use both.",
+   "takeaway": "Leavers: 6.5 and 5.18."
+  },
+  {
+   "id": "E059",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which control is about ICT readiness for business continuity?",
+   "options": [
+    "5.30",
+    "8.30",
+    "5.13",
+    "7.10"
+   ],
+   "why": [
+    "It asks IT to meet recovery targets.",
+    "This is outsourced development",
+    "This is labelling",
+    "This is storage media"
+   ],
+   "example": "ERP: 11 hours against 4.",
+   "takeaway": "5.30 is IT readiness. 5.29 is security during disruption."
+  },
+  {
+   "id": "E060",
+   "topic": "SOA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which control covers data leakage prevention?",
+   "options": [
+    "8.12",
+    "8.11",
+    "8.13",
+    "5.12"
+   ],
+   "why": [
+    "DLP works better with labels.",
+    "This is data masking",
+    "This is backup",
+    "This is classification"
+   ],
+   "example": "GISC runs DLP in audit mode.",
+   "takeaway": "8.10 delete, 8.11 mask, 8.12 leak, 8.13 backup."
+  },
+  {
+   "id": "E061",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "S",
+   "q": "The team wants to mark all 93 controls as applicable \"to be safe\". What is your advice?",
+   "options": [
+    "Decide by risk and requirements, because each applicable control must be justified and managed",
+    "Good idea, because certification auditors expect to see all 93 controls and rarely accept exclusions",
+    "Mark all as implemented too",
+    "Mark half as not applicable"
+   ],
+   "why": [
+    "More controls mean more work and more promises.",
+    "Auditors look at reasons",
+    "This would be false",
+    "Random"
+   ],
+   "example": "GISC does not need 8.30.",
+   "takeaway": "Need decides, not fear."
+  },
+  {
+   "id": "E062",
+   "topic": "SOA",
+   "track": "A",
+   "kind": "Q",
+   "q": "What is the best use of the SoA in an audit?",
+   "options": [
+    "As a map to choose controls and to test if the stated status is true",
+    "As proof that the listed controls are implemented and work effectively",
+    "As a replacement for the risk register",
+    "As a certificate"
+   ],
+   "why": [
+    "Pick entries and compare them with reality.",
+    "It only states a claim",
+    "Different purpose",
+    "It is not one"
+   ],
+   "example": "8.8 says partial, and the ageing report agrees.",
+   "takeaway": "The SoA is a claim that you test."
+  },
+  {
+   "id": "E063",
+   "topic": "SOA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which control is about segregation of duties?",
+   "options": [
+    "5.3",
+    "5.2",
+    "8.3",
+    "6.4"
+   ],
+   "why": [
+    "Conflicting duties are separated.",
+    "This is roles and responsibilities",
+    "This is information access restriction",
+    "This is the disciplinary process"
+   ],
+   "example": "One person cannot request and approve the same payment.",
+   "takeaway": "5.3 splits conflicting tasks."
+  },
+  {
+   "id": "E064",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Privileged access rights are covered by",
+   "options": [
+    "8.2",
+    "5.2",
+    "7.2",
+    "6.2"
+   ],
+   "why": [
+    "It limits and manages powerful rights.",
+    "Roles and responsibilities",
+    "Physical entry",
+    "Terms of employment"
+   ],
+   "example": "PIM gives rights for four hours.",
+   "takeaway": "8.2 privileged access."
+  },
+  {
+   "id": "E065",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "S",
+   "q": "Three legacy servers cannot run EDR. How do you treat control 8.7 in the SoA?",
+   "options": [
+    "Applicable, partially implemented, with compensating measures and a plan",
+    "Not applicable, because the tool cannot technically be installed on these servers",
+    "Implemented, because most servers have it",
+    "Delete the servers from the register"
+   ],
+   "why": [
+    "Say what is true and link it to the risk.",
+    "The need remains",
+    "Not exact",
+    "Hides risk"
+   ],
+   "example": "R-16 is accepted until the servers are replaced.",
+   "takeaway": "Impossible is not the same as not needed."
+  },
+  {
+   "id": "E066",
+   "topic": "SOA",
+   "track": "B",
+   "kind": "Q",
+   "q": "What is the role of ISO/IEC 27002:2022?",
+   "options": [
+    "Guidance on how controls can be implemented",
+    "Certification standard for organisations",
+    "A law in the Kingdom",
+    "A risk register format"
+   ],
+   "why": [
+    "27001 states requirements, 27002 gives guidance.",
+    "You cannot be certified to it",
+    "It is not a law",
+    "Not its purpose"
+   ],
+   "example": "You read 27002 for ideas on 8.16.",
+   "takeaway": "27001 requires. 27002 guides."
+  },
+  {
+   "id": "E067",
+   "topic": "SOA",
+   "track": "A",
+   "kind": "S",
+   "q": "The status of 8.13 is \"Implemented\". You find no full restore test for 11 months, but policy asks for one each quarter. What do you conclude?",
+   "options": [
+    "The status is not supported, and the policy is not met",
+    "The control is not applicable",
+    "The control is effective, because daily backup jobs are green",
+    "The policy should be removed"
+   ],
+   "why": [
+    "You compare claim, rule and record.",
+    "It is clearly needed",
+    "Jobs do not prove restore",
+    "Not a conclusion"
+   ],
+   "example": "F-07 describes three missing tests.",
+   "takeaway": "Status, rule, record."
+  },
+  {
+   "id": "E068",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which control asks for deletion of information that is no longer needed?",
+   "options": [
+    "8.10",
+    "5.10",
+    "7.1",
+    "8.1"
+   ],
+   "why": [
+    "It supports privacy duties too.",
+    "This is acceptable use",
+    "This is perimeters",
+    "This is endpoint devices"
+   ],
+   "example": "HR files are removed when the time ends.",
+   "takeaway": "8.10 deletion."
+  },
+  {
+   "id": "E069",
+   "topic": "SOA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which statement is correct?",
+   "options": [
+    "Applicable, implemented, effective and conforming are four different questions",
+    "All four mean the same",
+    "If a control is applicable and implemented, then it is also effective and conforming",
+    "If implemented, then conforming"
+   ],
+   "why": [
+    "MFA can be needed, installed, bypassed and against policy at the same time.",
+    "They do not",
+    "Not automatically",
+    "It may be done differently from the rule"
+   ],
+   "example": "37 exceptions show this.",
+   "takeaway": "Four questions, four answers."
+  },
+  {
+   "id": "E070",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which control concerns secure configuration baselines?",
+   "options": [
+    "8.9",
+    "8.19",
+    "5.9",
+    "7.9"
+   ],
+   "why": [
+    "It was new in 2022.",
+    "Installation of software",
+    "Inventory of assets",
+    "Assets off-premises"
+   ],
+   "example": "Azure Policy compares settings with the baseline.",
+   "takeaway": "8.9 configuration."
+  },
+  {
+   "id": "E071",
+   "topic": "SOA",
+   "track": "A",
+   "kind": "Q",
+   "q": "Web filtering is covered by which control?",
+   "options": [
+    "8.23",
+    "5.23",
+    "8.13",
+    "7.3"
+   ],
+   "why": [
+    "It was new in 2022.",
+    "Cloud services",
+    "Backup",
+    "Securing offices"
+   ],
+   "example": "You test it from a home network.",
+   "takeaway": "8.23 web filtering."
+  },
+  {
+   "id": "E072",
+   "topic": "SOA",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which control concerns physical security monitoring?",
+   "options": [
+    "7.4",
+    "8.16",
+    "7.12",
+    "5.4"
+   ],
+   "why": [
+    "It was new in 2022.",
+    "Monitoring of networks and systems",
+    "Cabling",
+    "Management responsibilities"
+   ],
+   "example": "You ask for footage from ten days ago.",
+   "takeaway": "7.4 physical, 8.16 technical."
+  },
+  {
+   "id": "E073",
+   "topic": "SOA",
+   "track": "B",
+   "kind": "S",
+   "q": "A client asks: \"You have the certificate, so all 93 controls work?\" What is the correct answer?",
+   "options": [
+    "The certificate covers our ISMS in its scope; the SoA shows which controls apply",
+    "Yes, a certificate is given only when all 93 controls are implemented and effective",
+    "No, the certificate means nothing",
+    "Ask the auditor to call you"
+   ],
+   "why": [
+    "Say exactly what the certificate covers.",
+    "Untrue",
+    "Also untrue",
+    "Avoids the question"
+   ],
+   "example": "You send the scope and, if allowed, the SoA version.",
+   "takeaway": "Certificate, scope, SoA."
+  },
+  {
+   "id": "E074",
+   "topic": "EVI",
+   "track": "B",
+   "kind": "Q",
+   "q": "What makes evidence reliable?",
+   "options": [
+    "It comes from a source that is independent and hard to change",
+    "It was prepared by the control owner, who knows the process best",
+    "It was sent quickly",
+    "It is long"
+   ],
+   "why": [
+    "A direct system export is stronger than a typed list.",
+    "The owner has an interest",
+    "Speed is not reliability",
+    "Length is not quality"
+   ],
+   "example": "EV-07 is better than EV-06.",
+   "takeaway": "Source and control over the source."
+  },
+  {
+   "id": "E075",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "S",
+   "q": "You receive a screenshot named \"MFA policy\". It has no date. What does it prove at best?",
+   "options": [
+    "That a setting may exist at some time",
+    "That all users use MFA",
+    "That MFA worked for a year",
+    "Nothing can ever be shown by a picture"
+   ],
+   "why": [
+    "Ask for state, scope, coverage, exceptions and period.",
+    "Coverage is not shown",
+    "No period is shown",
+    "Too strict"
+   ],
+   "example": "EV-02 is weak, EV-03 is strong.",
+   "takeaway": "A picture shows a moment, not operation."
+  },
+  {
+   "id": "E076",
+   "topic": "EVI",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which is evidence of operating effectiveness?",
+   "options": [
+    "Six months of access reviews with removals",
+    "An approved access policy with a review date next year",
+    "A network diagram",
+    "A plan for next year"
+   ],
+   "why": [
+    "Operation needs records over time.",
+    "This is design",
+    "This is design",
+    "Not done yet"
+   ],
+   "example": "EV-05 shows four quarters.",
+   "takeaway": "Over time, with results."
+  },
+  {
+   "id": "E077",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "Q",
+   "q": "An IT manager tells you that backups are tested each quarter. What is next?",
+   "options": [
+    "Ask to see the test records",
+    "Write it down as proven",
+    "Tell him that he is lying",
+    "Skip the topic"
+   ],
+   "why": [
+    "Interviews lead you to evidence.",
+    "A statement needs support",
+    "Not professional",
+    "You lose a key control"
+   ],
+   "example": "The log shows one test only.",
+   "takeaway": "Trust and verify."
+  },
+  {
+   "id": "E078",
+   "topic": "EVI",
+   "track": "I",
+   "kind": "Q",
+   "q": "What does traceability of evidence mean?",
+   "options": [
+    "You can follow it back to its source, date and system",
+    "It is printed on good paper",
+    "It was approved by the CEO before it was filed",
+    "It is stored in the cloud"
+   ],
+   "why": [
+    "Someone else can repeat the path.",
+    "Not relevant",
+    "Approval is not traceability",
+    "Place is not the point"
+   ],
+   "example": "The export shows tenant, date and filter.",
+   "takeaway": "Could another person find it again?"
+  },
+  {
+   "id": "E079",
+   "topic": "EVI",
+   "track": "I",
+   "kind": "S",
+   "q": "The auditor asks for records from February. You have only a new report from today. What do you say?",
+   "options": [
+    "This is today's report; February records are missing, and here is what we have",
+    "Give today's report and mention nothing, because the auditor may not look at the date",
+    "Change the date",
+    "Say that the auditor's request is wrong"
+   ],
+   "why": [
+    "Honesty keeps the trust in all other records.",
+    "Hides the gap",
+    "Falsification",
+    "The request is fair"
+   ],
+   "example": "INC-15 shows the same case.",
+   "takeaway": "Never create the past."
+  },
+  {
+   "id": "E080",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "Q",
+   "q": "Two sources disagree: HR says 3 leavers, Entra ID shows 5 disabled accounts. What do you do?",
+   "options": [
+    "Find out why, before you conclude",
+    "Use the HR figure, as HR is the official source",
+    "Take the higher number",
+    "Remove both from the report"
+   ],
+   "why": [
+    "Lack of consistency is a sign to look deeper.",
+    "No reason to trust one side yet",
+    "No reason",
+    "You hide a question"
+   ],
+   "example": "Two were contractors who are not in the HR list.",
+   "takeaway": "A mismatch is a lead."
+  },
+  {
+   "id": "E081",
+   "topic": "EVI",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which evidence is best for awareness?",
+   "options": [
+    "Phishing results and interviews, with completion data",
+    "Attendance lists signed by every participant at all sites",
+    "Training invoice",
+    "Trainer's opinion"
+   ],
+   "why": [
+    "Look at knowledge and behaviour.",
+    "Shows presence only",
+    "Shows cost only",
+    "Subjective"
+   ],
+   "example": "Jubail: 52 percent done and more clicks.",
+   "takeaway": "Presence is not learning."
+  },
+  {
+   "id": "E082",
+   "topic": "EVI",
+   "track": "I",
+   "kind": "Q",
+   "q": "What is the best time to collect evidence?",
+   "options": [
+    "During normal work, as a result of the process",
+    "Two weeks before the audit, in one common effort",
+    "After the audit",
+    "Only when a client asks"
+   ],
+   "why": [
+    "Good processes create records by themselves.",
+    "Stress and gaps",
+    "Too late",
+    "Irregular"
+   ],
+   "example": "ServiceNow keeps leaver times.",
+   "takeaway": "Build the record into the work."
+  },
+  {
+   "id": "E083",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "Q",
+   "q": "Why take a full list before you draw a sample?",
+   "options": [
+    "To be sure that the sample comes from the complete group",
+    "To make the report longer",
+    "Because the standard fixes a minimum size for each list",
+    "To check everything"
+   ],
+   "why": [
+    "A partial list hides the interesting cases.",
+    "Not a reason",
+    "It does not",
+    "Then it is not a sample"
+   ],
+   "example": "The first list had no contractors.",
+   "takeaway": "Population first."
+  },
+  {
+   "id": "E084",
+   "topic": "EVI",
+   "track": "B",
+   "kind": "S",
+   "q": "A supplier writes: \"We are fully secure.\" How do you rate this as evidence?",
+   "options": [
+    "Very low, because it is a claim by an interested party without support",
+    "High, because it is written",
+    "High, because the supplier knows its own security better than anyone else",
+    "Medium, if it has a logo"
+   ],
+   "why": [
+    "Ask for an independent report or tests.",
+    "Writing does not prove",
+    "It has an interest",
+    "Not relevant"
+   ],
+   "example": "EV-19 was rejected.",
+   "takeaway": "Who says it, and what supports it?"
+  },
+  {
+   "id": "E085",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "Q",
+   "q": "Evidence that is correct but 11 months old for a quarterly control is",
+   "options": [
+    "not timely enough to show current operation",
+    "perfect",
+    "false",
+    "not relevant to the control being tested"
+   ],
+   "why": [
+    "Compare age with frequency.",
+    "It is out of date",
+    "It was true at that time",
+    "The topic is right"
+   ],
+   "example": "EV-11 is a good test but too old.",
+   "takeaway": "Age must fit the frequency."
+  },
+  {
+   "id": "E086",
+   "topic": "EVI",
+   "track": "I",
+   "kind": "Q",
+   "q": "What should an evidence record in the register contain at least?",
+   "options": [
+    "Title, source, owner, date, related control and review status",
+    "File name, folder and the name of the auditor who asked for it",
+    "The auditor's home address",
+    "All e-mails about it"
+   ],
+   "why": [
+    "You need to find and judge it later.",
+    "You cannot judge validity from this",
+    "Not relevant",
+    "Too much"
+   ],
+   "example": "EV-09 links to 8.8 and R-06.",
+   "takeaway": "What, who, when, for which control."
+  },
+  {
+   "id": "E087",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "S",
+   "q": "The team shows five perfect change records. What is your next step?",
+   "options": [
+    "Choose other changes yourself from the full list",
+    "Accept, five is many",
+    "Ask the team for five more records of the same kind",
+    "End the audit of this topic"
+   ],
+   "why": [
+    "Selection by the auditee is a bias.",
+    "They were chosen for you",
+    "Still chosen by them",
+    "Too early"
+   ],
+   "example": "Your sample has six emergency changes without review.",
+   "takeaway": "You choose the sample."
+  },
+  {
+   "id": "E088",
+   "topic": "EVI",
+   "track": "B",
+   "kind": "Q",
+   "q": "Can strong evidence show that a control fails?",
+   "options": [
+    "Yes, quality of evidence and result of the control are different things",
+    "No, evidence counts as strong only when it supports conformity with the requirement",
+    "Only in external audits",
+    "Only for major findings"
+   ],
+   "why": [
+    "A good DR report can show a missed target.",
+    "Mix of two ideas",
+    "No such rule",
+    "No such rule"
+   ],
+   "example": "EV-12 shows 11 hours.",
+   "takeaway": "Good proof can be bad news."
+  },
+  {
+   "id": "E089",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which of these best supports completeness?",
+   "options": [
+    "A list compared with another independent source",
+    "A signed statement that the list is complete",
+    "A large file size",
+    "A password on the file"
+   ],
+   "why": [
+    "Compare HR with identity data, or register with discovery.",
+    "Only a claim",
+    "Not proof",
+    "Protects but does not complete"
+   ],
+   "example": "EV-38 compares agents and devices.",
+   "takeaway": "Two sources are better than one."
+  },
+  {
+   "id": "E090",
+   "topic": "EVI",
+   "track": "I",
+   "kind": "S",
+   "q": "An export contains personal data that the auditor does not need. What do you do?",
+   "options": [
+    "Remove or hide what is not needed and tell the auditor",
+    "Refuse the request, because personal data may never be shown",
+    "Send everything by private mail",
+    "Post it in the team chat"
+   ],
+   "why": [
+    "Evidence handling follows classification too.",
+    "The control must still be tested",
+    "A breach of policy",
+    "Too many readers"
+   ],
+   "example": "ID numbers are masked, employee numbers stay.",
+   "takeaway": "Enough to prove, no more."
+  },
+  {
+   "id": "E091",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "Q",
+   "q": "What does corroboration mean?",
+   "options": [
+    "Different sources support the same conclusion",
+    "One source repeats the same statement twice",
+    "The boss agrees",
+    "A long interview"
+   ],
+   "why": [
+    "It raises confidence.",
+    "Not independent",
+    "Not evidence",
+    "Still one source"
+   ],
+   "example": "Interview, log and ticket show the same time.",
+   "takeaway": "Independent sources that agree."
+  },
+  {
+   "id": "E092",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which standard gives guidance for auditing management systems?",
+   "options": [
+    "ISO 19011",
+    "ISO 9001",
+    "ISO/IEC 27005",
+    "ISO 22301"
+   ],
+   "why": [
+    "It covers principles, programme and conduct of audits.",
+    "Quality management requirements",
+    "Risk management guidance",
+    "Business continuity requirements"
+   ],
+   "example": "GISC bases its audit procedure on it.",
+   "takeaway": "19011 for how to audit."
+  },
+  {
+   "id": "E093",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "What does independence mean for internal auditors?",
+   "options": [
+    "They do not audit their own work and are free from influence on the result",
+    "They must be employed by another company and have no knowledge of the organisation",
+    "They must not know the process",
+    "They must not talk to the auditee"
+   ],
+   "why": [
+    "Impartiality must be ensured by selection and conduct.",
+    "Not needed",
+    "Knowledge helps",
+    "Impossible"
+   ],
+   "example": "Huda does not audit a rule that she wrote.",
+   "takeaway": "Not your own work, no pressure."
+  },
+  {
+   "id": "E094",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "S",
+   "q": "You designed the access review process last year. Now you are asked to audit it. What do you do?",
+   "options": [
+    "Declare the conflict and ask for another auditor for this part",
+    "Audit it, because you know it best",
+    "Do the audit, but be stricter than usual to balance the conflict",
+    "Say nothing"
+   ],
+   "why": [
+    "You cannot judge your own design.",
+    "Not impartial",
+    "Still not impartial",
+    "Hides the conflict"
+   ],
+   "example": "Hassan takes this part.",
+   "takeaway": "Declare early."
+  },
+  {
+   "id": "E095",
+   "topic": "AUD",
+   "track": "B",
+   "kind": "Q",
+   "q": "A client audits its supplier. Which type is it?",
+   "options": [
+    "Second-party audit",
+    "First-party audit",
+    "Third-party audit",
+    "Surveillance audit"
+   ],
+   "why": [
+    "Second party has an interest in the audited organisation.",
+    "This is internal",
+    "This is by an independent body",
+    "Part of certification"
+   ],
+   "example": "A hospital audits GISC.",
+   "takeaway": "1 own, 2 client, 3 independent."
+  },
+  {
+   "id": "E096",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "What is the difference between audit programme and audit plan?",
+   "options": [
+    "Programme covers all audits in a period, plan covers one audit",
+    "They are the same",
+    "Plan covers three years",
+    "Programme is for certification audits, plan is for internal ones"
+   ],
+   "why": [
+    "Programme gives priorities, plan gives details.",
+    "They are not",
+    "Mixed up",
+    "Both are used for both"
+   ],
+   "example": "GISC has eight audits in the programme.",
+   "takeaway": "Programme many, plan one."
+  },
+  {
+   "id": "E097",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "What should decide the order of audits in the programme?",
+   "options": [
+    "Importance of the processes, risk and earlier results",
+    "Alphabetical order",
+    "Who is most friendly",
+    "Availability of the auditors and lowest travel cost"
+   ],
+   "why": [
+    "Clause 9.2.2 names importance and results of earlier audits.",
+    "No link to risk",
+    "Not objective",
+    "Practical, but not the main reason"
+   ],
+   "example": "IAM goes first.",
+   "takeaway": "Risk and history."
+  },
+  {
+   "id": "E098",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which of these are audit criteria?",
+   "options": [
+    "The company's Access Control Policy v3.1",
+    "The auditor's experience of good practice elsewhere",
+    "The list of interviewees",
+    "The hotel address"
+   ],
+   "why": [
+    "Criteria are requirements for comparison.",
+    "Not a requirement",
+    "Part of the plan",
+    "Logistics"
+   ],
+   "example": "\"Disable by end of the last working day.\"",
+   "takeaway": "Where is it written?"
+  },
+  {
+   "id": "E099",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "What is the purpose of the opening meeting?",
+   "options": [
+    "Confirm scope, plan, methods and communication",
+    "Announce first findings from the document review",
+    "Train the staff in ISO",
+    "Negotiate the grade"
+   ],
+   "why": [
+    "It avoids misunderstandings.",
+    "Too early for findings",
+    "Not its purpose",
+    "Never"
+   ],
+   "example": "You explain how findings are graded.",
+   "takeaway": "Agree on the rules first."
+  },
+  {
+   "id": "E100",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "S",
+   "q": "During an interview the manager answers every question for his engineer. What do you do?",
+   "options": [
+    "Ask politely to hear from the person who does the work",
+    "Accept it, because the manager is responsible for the area",
+    "Send the manager away angrily",
+    "End the audit"
+   ],
+   "why": [
+    "The person at the work knows the real steps.",
+    "You learn the intended process only",
+    "Not professional",
+    "Too much"
+   ],
+   "example": "\"Thank you. Imran, could you show me how you do it?\"",
+   "takeaway": "Talk to those who do the work."
+  },
+  {
+   "id": "E101",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which question is best for an interview?",
+   "options": [
+    "How do you remove access when someone leaves?",
+    "You remove access on the last day, don't you?",
+    "Why is your process so bad?",
+    "Do you like your job?"
+   ],
+   "why": [
+    "Open questions show the real process.",
+    "Leads to yes",
+    "Hostile",
+    "Not relevant"
+   ],
+   "example": "Then ask: \"Please show me the last case.\"",
+   "takeaway": "Open, then show me."
+  },
+  {
+   "id": "E102",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "What is professional scepticism?",
+   "options": [
+    "A questioning mind that looks for support without assuming dishonesty",
+    "A belief that people hide the truth unless they are put under pressure",
+    "Trust in senior managers",
+    "Avoiding contact"
+   ],
+   "why": [
+    "Stay curious and fair.",
+    "Too negative",
+    "Rank is not evidence",
+    "Not useful"
+   ],
+   "example": "\"All laptops are encrypted\" leads to a comparison.",
+   "takeaway": "Neither naive nor hostile."
+  },
+  {
+   "id": "E103",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "What is a limitation of sampling?",
+   "options": [
+    "The sample may not show what is true for the whole group",
+    "A sample always gives a wrong picture of the whole group",
+    "It is forbidden by ISO",
+    "It removes the need for judgement"
+   ],
+   "why": [
+    "State the method and the limits.",
+    "Not correct",
+    "It is normal practice",
+    "Judgement is needed"
+   ],
+   "example": "No error in 10 of 200 does not prove zero errors.",
+   "takeaway": "A sample lowers uncertainty. It does not remove it."
+  },
+  {
+   "id": "E104",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "S",
+   "q": "You need 10 of 200 accounts. Which method allows a fair statement about all accounts?",
+   "options": [
+    "Random selection from the full list",
+    "The first 10 on the list",
+    "Ten accounts proposed by the IT team",
+    "10 that you know"
+   ],
+   "why": [
+    "Each item needs a known chance to be picked.",
+    "May be all old accounts",
+    "Bias",
+    "Bias"
+   ],
+   "example": "You use random numbers and note the seed.",
+   "takeaway": "Random for conclusions about the group."
+  },
+  {
+   "id": "E105",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "When is judgemental sampling useful?",
+   "options": [
+    "When you want to look at the riskiest items",
+    "When you want a percentage for the whole group",
+    "When there is no list",
+    "Never"
+   ],
+   "why": [
+    "It finds problems, but you cannot project the rate.",
+    "Not valid for that",
+    "You still need a source",
+    "It has its place"
+   ],
+   "example": "You pick all nine Global Administrators.",
+   "takeaway": "Judgemental finds. Random estimates."
+  },
+  {
+   "id": "E106",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "What must you do with confidential information seen in an audit?",
+   "options": [
+    "Protect it and use it only for the audit",
+    "Share it with friends in the field",
+    "Post examples online",
+    "Keep private copies"
+   ],
+   "why": [
+    "Confidentiality is an audit principle.",
+    "Breach of trust",
+    "Breach of trust",
+    "Not allowed"
+   ],
+   "example": "Salary data is not copied to your notes.",
+   "takeaway": "See, use, protect."
+  },
+  {
+   "id": "E107",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "What does risk-based auditing mean?",
+   "options": [
+    "Audit effort goes to what matters most",
+    "Auditors look at financial risks only",
+    "Only financial risks count",
+    "Low risks are never looked at"
+   ],
+   "why": [
+    "Plan time by importance.",
+    "Too narrow",
+    "Too narrow",
+    "Some coverage remains"
+   ],
+   "example": "Two days for IAM, half a day for cabling.",
+   "takeaway": "Time follows risk."
+  },
+  {
+   "id": "E108",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "S",
+   "q": "On day two you find a serious problem outside the scope. What do you do?",
+   "options": [
+    "Tell the audit client and agree how to handle it",
+    "Ignore it",
+    "Add it to the audit scope yourself and test it",
+    "Call the press"
+   ],
+   "why": [
+    "Significant issues outside scope are reported to those responsible.",
+    "May be important",
+    "Needs agreement",
+    "Breach of confidentiality"
+   ],
+   "example": "You see an open safe with patient files.",
+   "takeaway": "Report it, do not hide it."
+  },
+  {
+   "id": "E109",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "Who receives internal audit results according to clause 9.2.2?",
+   "options": [
+    "Relevant management",
+    "All clients",
+    "Newspapers",
+    "Only the auditors"
+   ],
+   "why": [
+    "Managers must be able to act.",
+    "Not required",
+    "No",
+    "No use"
+   ],
+   "example": "The HR Director receives the HR part.",
+   "takeaway": "Results go to those who can act."
+  },
+  {
+   "id": "E110",
+   "topic": "AUD",
+   "track": "B",
+   "kind": "Q",
+   "q": "Is a gap assessment the same as an internal audit?",
+   "options": [
+    "No, it compares today with a requirement to plan work, often without independence",
+    "Yes, always",
+    "Yes, if it is long",
+    "Yes, both compare the company with the standard, so one can replace the other"
+   ],
+   "why": [
+    "Internal audit needs programme, criteria and impartial auditors.",
+    "It has a different purpose",
+    "Length does not matter",
+    "It lacks programme and impartiality"
+   ],
+   "example": "GISC did a gap assessment in month one.",
+   "takeaway": "Gap plans. Audit assures."
+  },
+  {
+   "id": "E111",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "S",
+   "q": "The auditee offers you an expensive dinner during the audit. What is best?",
+   "options": [
+    "Decline politely and follow the ethics rules",
+    "Accept and forget it",
+    "Accept, as long as you report it after the audit",
+    "Accept and lower one finding"
+   ],
+   "why": [
+    "Even the look of influence harms trust.",
+    "Seems like influence",
+    "Seems like influence at the time",
+    "Corrupt"
+   ],
+   "example": "Coffee in the meeting is usually fine.",
+   "takeaway": "Protect how it looks as well."
+  },
+  {
+   "id": "E112",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "What belongs in the closing meeting?",
+   "options": [
+    "Findings, conclusion, how to respond and any disagreement",
+    "New audit topics",
+    "Jokes about staff",
+    "Findings, and the final decision on the certificate"
+   ],
+   "why": [
+    "No surprises: people should know the facts already.",
+    "Too late",
+    "Not professional",
+    "Made later by the certification body"
+   ],
+   "example": "You note one open disagreement on D-06.",
+   "takeaway": "Facts, result, next steps."
+  },
+  {
+   "id": "E113",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which is a good audit objective?",
+   "options": [
+    "Decide whether access is removed as required and whether the process is effective",
+    "Catch the IT manager",
+    "Finish quickly",
+    "Find at least ten nonconformities so that management sees the value of the internal audit"
+   ],
+   "why": [
+    "Objectives say what the audit should achieve.",
+    "Not professional",
+    "Not an audit result",
+    "Result fixed beforehand"
+   ],
+   "example": "AU-01 uses this form.",
+   "takeaway": "Decide if, not prove that."
+  },
+  {
+   "id": "E114",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "S",
+   "q": "You run out of time and could not visit the DR site. What do you do?",
+   "options": [
+    "State it as a limitation in the report",
+    "Say nothing",
+    "Use last year's result for that site",
+    "Copy last year's text"
+   ],
+   "why": [
+    "Readers must know what was not covered.",
+    "Misleading",
+    "Misleading",
+    "False"
+   ],
+   "example": "AU-02 has this note.",
+   "takeaway": "Say what you did not see."
+  },
+  {
+   "id": "E115",
+   "topic": "FND",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which three parts make a defensible finding?",
+   "options": [
+    "Requirement, objective evidence, gap",
+    "Opinion, tone, colour",
+    "Weakness, responsible person, solution",
+    "Tool, vendor, price"
+   ],
+   "why": [
+    "Classification and effect follow.",
+    "Not evidence",
+    "Blame and solution are not the finding",
+    "Solution, not finding"
+   ],
+   "example": "Policy says one day, record says 21 days.",
+   "takeaway": "Requirement, evidence, gap."
+  },
+  {
+   "id": "E116",
+   "topic": "FND",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which sentence is best written?",
+   "options": [
+    "3 of 25 sampled leavers were active 6, 9 and 21 days after leaving; policy requires the same day",
+    "Access management is very poor",
+    "IT and HR do not take the leaver process seriously, which creates a very high risk for the company",
+    "Some accounts seem to be old"
+   ],
+   "why": [
+    "Exact numbers can be checked by anyone.",
+    "Opinion",
+    "Judges people without facts",
+    "Vague"
+   ],
+   "example": "F-01 follows this form.",
+   "takeaway": "Numbers beat adjectives."
+  },
+  {
+   "id": "E117",
+   "topic": "FND",
+   "track": "A",
+   "kind": "Q",
+   "q": "What usually makes a nonconformity major?",
+   "options": [
+    "It affects the ability of the ISMS to reach its intended results",
+    "The auditor is angry",
+    "It concerns a technical control on a server with critical data",
+    "It was found on the last day"
+   ],
+   "why": [
+    "Rules for certification bodies use this idea.",
+    "Not a criterion",
+    "The topic alone does not decide",
+    "Timing does not decide"
+   ],
+   "example": "A key process has broken down.",
+   "takeaway": "Effect on the ISMS decides."
+  },
+  {
+   "id": "E118",
+   "topic": "FND",
+   "track": "A",
+   "kind": "S",
+   "q": "Two of 40 contracts have no breach clause. The template is correct now. How do you classify it?",
+   "options": [
+    "Minor: limited lapse, process is now working",
+    "Major: a clause that policy demands is missing",
+    "Conformity: 38 are fine",
+    "No record needed"
+   ],
+   "why": [
+    "Consider extent and effect.",
+    "No sign of breakdown",
+    "Two are not",
+    "It must be recorded"
+   ],
+   "example": "You ask for a plan for the two contracts.",
+   "takeaway": "Limited lapse, minor."
+  },
+  {
+   "id": "E119",
+   "topic": "FND",
+   "track": "A",
+   "kind": "Q",
+   "q": "What is an opportunity for improvement?",
+   "options": [
+    "A suggestion where the requirement is met",
+    "A softer name for a small nonconformity",
+    "A duty for the auditee",
+    "A training course"
+   ],
+   "why": [
+    "Never hide a nonconformity as a suggestion.",
+    "This hides a problem",
+    "There is no duty",
+    "Not the meaning"
+   ],
+   "example": "F-11: runbook could be easier to read.",
+   "takeaway": "Requirement met, idea offered."
+  },
+  {
+   "id": "E120",
+   "topic": "FND",
+   "track": "A",
+   "kind": "S",
+   "q": "The policy asks for a review every quarter. The last one was 14 months ago. The manager asks you to call it an \"opportunity\". You say:",
+   "options": [
+    "A written requirement was not met, so it is a nonconformity",
+    "Yes, to stay friendly",
+    "Yes, if the review is completed before the closing meeting",
+    "I will leave it out"
+   ],
+   "why": [
+    "The name follows the facts.",
+    "Not honest",
+    "Later action does not change it",
+    "Hides a fact"
+   ],
+   "example": "F-02 is a minor nonconformity.",
+   "takeaway": "Not met means nonconformity."
+  },
+  {
+   "id": "E121",
+   "topic": "FND",
+   "track": "A",
+   "kind": "Q",
+   "q": "Can several related minor nonconformities become a major one?",
+   "options": [
+    "Yes, if together they show a breakdown of a process",
+    "No, never",
+    "Only if they were found in the same department",
+    "Only in Stage 1"
+   ],
+   "why": [
+    "Look for a common cause.",
+    "It is possible",
+    "The process matters, not the department",
+    "Not limited"
+   ],
+   "example": "Late notice, late disable and no review in one process.",
+   "takeaway": "Look at the pattern."
+  },
+  {
+   "id": "E122",
+   "topic": "FND",
+   "track": "A",
+   "kind": "S",
+   "q": "The auditee shows proof that your criterion was wrong. What do you do?",
+   "options": [
+    "Withdraw the finding and record why",
+    "Keep it to protect your reputation",
+    "Change the criterion afterwards",
+    "Make it an observation in any case"
+   ],
+   "why": [
+    "Correcting yourself shows integrity.",
+    "Dishonest",
+    "Not fair",
+    "No gap exists"
+   ],
+   "example": "D-04: payments were below the limit.",
+   "takeaway": "Evidence wins, also against you."
+  },
+  {
+   "id": "E123",
+   "topic": "FND",
+   "track": "A",
+   "kind": "S",
+   "q": "The CEO wants a major finding changed to minor because of a visitor. There is no new evidence. You:",
+   "options": [
+    "Keep the classification and offer to include the action plan",
+    "Change it",
+    "Move it to the appendix so that visitors do not see it",
+    "Cancel the audit"
+   ],
+   "why": [
+    "Only evidence and criteria can change it.",
+    "Loss of independence",
+    "Hides the result",
+    "Not needed"
+   ],
+   "example": "D-05 shows a calm answer.",
+   "takeaway": "No new facts, no change."
+  },
+  {
+   "id": "E124",
+   "topic": "FND",
+   "track": "A",
+   "kind": "Q",
+   "q": "What is a conformity finding good for?",
+   "options": [
+    "It shows what works and gives a fair picture",
+    "It fills pages",
+    "It is forbidden",
+    "It balances the number of nonconformities"
+   ],
+   "why": [
+    "People see that you look at both sides.",
+    "Not the purpose",
+    "It is allowed",
+    "Numbers are not traded"
+   ],
+   "example": "F-05: 15 of 15 resets were correct.",
+   "takeaway": "Report what works too."
+  },
+  {
+   "id": "E125",
+   "topic": "FND",
+   "track": "A",
+   "kind": "Q",
+   "q": "Should the auditor prescribe the solution in a nonconformity?",
+   "options": [
+    "No, the auditee decides the action and the auditor evaluates it",
+    "Yes, a finding without a detailed solution has no value",
+    "Yes, with product names",
+    "Yes, if paid extra"
+   ],
+   "why": [
+    "Describe the gap, not the tool.",
+    "The auditor would later judge own advice",
+    "Conflict of interest",
+    "Worse"
+   ],
+   "example": "\"No end date in the exception register\" is enough.",
+   "takeaway": "Gap yes, solution no."
+  },
+  {
+   "id": "E126",
+   "topic": "FND",
+   "track": "A",
+   "kind": "S",
+   "q": "You interviewed one new employee, who did not know the policy. Which statement can you defend?",
+   "options": [
+    "One of one interviewed person, on day two of work, did not know the policy",
+    "Nobody knows the policy",
+    "Security training in Operations has failed, because staff do not know the policy",
+    "HR is not competent"
+   ],
+   "why": [
+    "Say only what evidence supports. Then collect more.",
+    "Too broad",
+    "One person cannot show that",
+    "Not shown"
+   ],
+   "example": "D-10 was rewritten.",
+   "takeaway": "Do not say more than you know."
+  },
+  {
+   "id": "E127",
+   "topic": "FND",
+   "track": "A",
+   "kind": "Q",
+   "q": "What does \"affected control\" in a finding help with?",
+   "options": [
+    "It links the finding to the SoA, risk and owner",
+    "It proves that the finding is a nonconformity",
+    "It sets the fine",
+    "It is decoration"
+   ],
+   "why": [
+    "Traceability helps follow-up.",
+    "Evidence does",
+    "There is none",
+    "It has a use"
+   ],
+   "example": "F-06 links to 8.8 and R-06.",
+   "takeaway": "Link everything."
+  },
+  {
+   "id": "E128",
+   "topic": "FND",
+   "track": "A",
+   "kind": "S",
+   "q": "IT fixed the problem during the audit. What happens to the finding?",
+   "options": [
+    "It stays, with a note that a correction was made; cause and corrective action are still needed",
+    "It is removed from the report, because the requirement is met at the time of the closing meeting",
+    "It becomes major",
+    "It moves to next year"
+   ],
+   "why": [
+    "Quick correction is good, but the cause remains.",
+    "It was not met when sampled",
+    "No reason",
+    "Not logical"
+   ],
+   "example": "D-09: six reviews written in one day.",
+   "takeaway": "Correction does not cancel."
+  },
+  {
+   "id": "E129",
+   "topic": "FND",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which word should you avoid in a finding?",
+   "options": [
+    "Always",
+    "Sampled",
+    "Dated",
+    "Exported"
+   ],
+   "why": [
+    "\"Always\" and \"never\" are hard to prove from a sample.",
+    "Exact and useful",
+    "Exact and useful",
+    "Exact and useful"
+   ],
+   "example": "Write \"in 4 of 10 cases\".",
+   "takeaway": "Avoid what a sample cannot prove."
+  },
+  {
+   "id": "E130",
+   "topic": "FND",
+   "track": "A",
+   "kind": "S",
+   "q": "You suspect that a record was created yesterday with an old date. What do you do?",
+   "options": [
+    "Check file history and source, stay neutral, and tell the audit leader",
+    "Ask the person in front of the team why the document was falsified",
+    "Ignore it",
+    "Accept it because it looks good"
+   ],
+   "why": [
+    "Possible falsification is serious and needs care.",
+    "Not professional and maybe wrong",
+    "Integrity of evidence is central",
+    "Not verified"
+   ],
+   "example": "File history shows yesterday at 18:40.",
+   "takeaway": "Verify quietly, then escalate."
+  },
+  {
+   "id": "E131",
+   "topic": "CAP",
+   "track": "B",
+   "kind": "Q",
+   "q": "What is correction?",
+   "options": [
+    "Action to remove a nonconformity that was found",
+    "Action to remove the cause of a nonconformity",
+    "A new policy",
+    "A penalty"
+   ],
+   "why": [
+    "Correction is the first aid.",
+    "This is corrective action",
+    "Not by itself",
+    "Not related"
+   ],
+   "example": "Disable three accounts.",
+   "takeaway": "Fix now."
+  },
+  {
+   "id": "E132",
+   "topic": "CAP",
+   "track": "B",
+   "kind": "Q",
+   "q": "What is corrective action?",
+   "options": [
+    "Action to remove the cause so that it does not happen again",
+    "Action to repair the affected item as quickly as possible",
+    "Saying sorry",
+    "Changing the auditor"
+   ],
+   "why": [
+    "It needs a cause.",
+    "This is correction",
+    "Not an action on the cause",
+    "No"
+   ],
+   "example": "HR system opens a ticket by itself.",
+   "takeaway": "Fix the cause."
+  },
+  {
+   "id": "E133",
+   "topic": "CAP",
+   "track": "I",
+   "kind": "S",
+   "q": "The root cause in a report says \"human error\". What is your comment?",
+   "options": [
+    "Ask why the process allowed the error or did not notice it",
+    "Accept, people make mistakes",
+    "Dismiss the person",
+    "Accept it and add security training for the whole department"
+   ],
+   "why": [
+    "People act inside a system.",
+    "Stops too early",
+    "Does not change the process",
+    "Often weak, the process stays the same"
+   ],
+   "example": "The notice depended on one e-mail.",
+   "takeaway": "Ask one more why."
+  },
+  {
+   "id": "E134",
+   "topic": "CAP",
+   "track": "I",
+   "kind": "Q",
+   "q": "What is the 5 Whys method for?",
+   "options": [
+    "Going from symptom to a cause that you can act on",
+    "Asking five people from different departments",
+    "Writing five actions",
+    "Rating risk from 1 to 5"
+   ],
+   "why": [
+    "Stop when you reach something that can be changed.",
+    "Wrong meaning",
+    "Wrong meaning",
+    "Different tool"
+   ],
+   "example": "CA-01 ends at \"no automatic trigger\".",
+   "takeaway": "Ask until you can act."
+  },
+  {
+   "id": "E135",
+   "topic": "CAP",
+   "track": "A",
+   "kind": "Q",
+   "q": "What does an auditor need to close a corrective action?",
+   "options": [
+    "Proof that it was done and that it works",
+    "A signed plan with owner and date",
+    "A purchase order",
+    "A friendly call"
+   ],
+   "why": [
+    "Re-test with samples from after the change.",
+    "Nothing done yet",
+    "Not a result",
+    "Not evidence"
+   ],
+   "example": "20 emergency changes with review.",
+   "takeaway": "Done and effective."
+  },
+  {
+   "id": "E136",
+   "topic": "CAP",
+   "track": "A",
+   "kind": "S",
+   "q": "A month after the change, there were no leavers at all. The owner asks for closure. You say:",
+   "options": [
+    "Effectiveness cannot be shown yet; extend until there are cases to test",
+    "Close it, because a month without failures shows that the new process works",
+    "Reject and raise a major",
+    "Close, but be sad"
+   ],
+   "why": [
+    "Zero cases is zero evidence.",
+    "No cases means no test",
+    "No reason",
+    "No"
+   ],
+   "example": "You set a new date in two months.",
+   "takeaway": "No cases, no conclusion."
+  },
+  {
+   "id": "E137",
+   "topic": "CAP",
+   "track": "I",
+   "kind": "Q",
+   "q": "What does \"extent\" mean in corrective action?",
+   "options": [
+    "Check if similar nonconformities exist or could occur elsewhere",
+    "How long the report is",
+    "How far the auditor travels",
+    "Estimate how much the nonconformity has cost the company"
+   ],
+   "why": [
+    "Clause 10.2 asks for this.",
+    "No",
+    "No",
+    "Useful, but not extent"
+   ],
+   "example": "After payroll, you also check contractors.",
+   "takeaway": "Where else could it be?"
+  },
+  {
+   "id": "E138",
+   "topic": "CAP",
+   "track": "A",
+   "kind": "S",
+   "q": "Finding: patches are late. Action: \"installed all missing patches\". Your decision?",
+   "options": [
+    "Not sufficient: correction was done but the cause was not addressed",
+    "Close it, because every missing patch has been installed and proven",
+    "Delete the finding",
+    "Ask for new hardware"
+   ],
+   "why": [
+    "F-06 came back because of this.",
+    "It will come back",
+    "It was true",
+    "You do not choose the solution"
+   ],
+   "example": "You ask who follows late items now.",
+   "takeaway": "Look for a change in the process."
+  },
+  {
+   "id": "E139",
+   "topic": "CAP",
+   "track": "I",
+   "kind": "Q",
+   "q": "When should the effectiveness test be defined?",
+   "options": [
+    "Before the action starts",
+    "After closure",
+    "Only if the auditor asks",
+    "Never"
+   ],
+   "why": [
+    "You know what success looks like.",
+    "Too late",
+    "Too passive",
+    "It is needed"
+   ],
+   "example": "\"95 percent on time for three months.\"",
+   "takeaway": "Define success first."
+  },
+  {
+   "id": "E140",
+   "topic": "CAP",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which area belongs to \"Governance\" in a cause analysis?",
+   "options": [
+    "Nobody receives the overdue report",
+    "The server is old",
+    "The engineer is new",
+    "A step is missing in the form"
+   ],
+   "why": [
+    "Governance is about direction, oversight and accountability.",
+    "Technology",
+    "People",
+    "Process"
+   ],
+   "example": "CA-05: no report to the IT Director.",
+   "takeaway": "Who watches?"
+  },
+  {
+   "id": "E141",
+   "topic": "CAP",
+   "track": "A",
+   "kind": "Q",
+   "q": "Who should verify effectiveness for an internal audit finding?",
+   "options": [
+    "Someone independent of the action, usually the auditor",
+    "The action owner, who knows the solution best",
+    "The vendor",
+    "Nobody"
+   ],
+   "why": [
+    "Independence matters here too.",
+    "Own work",
+    "Has an interest",
+    "It is required"
+   ],
+   "example": "Hassan tests CA-08.",
+   "takeaway": "Not the doer."
+  },
+  {
+   "id": "E142",
+   "topic": "CAP",
+   "track": "I",
+   "kind": "S",
+   "q": "A corrective action is 60 days late. What is the best step?",
+   "options": [
+    "Find the obstacle, agree a new date with a reason, escalate if risk is high",
+    "Move the date in the register, since the owner is clearly working on it",
+    "Close it",
+    "Wait for the auditor"
+   ],
+   "why": [
+    "Late actions mean open risk.",
+    "Hides delay",
+    "Not done",
+    "Passive"
+   ],
+   "example": "CA-05 goes to the IT Director this week.",
+   "takeaway": "Obstacle, date, escalation."
+  },
+  {
+   "id": "E143",
+   "topic": "CAP",
+   "track": "A",
+   "kind": "Q",
+   "q": "A finding from last year appears again. What does it suggest?",
+   "options": [
+    "Earlier corrective action was not effective",
+    "The auditor is unfair",
+    "The standard is wrong",
+    "The control should be excluded in the SoA"
+   ],
+   "why": [
+    "Repetition can raise the classification.",
+    "Not a conclusion",
+    "No",
+    "No reason for that"
+   ],
+   "example": "Late patches, third year.",
+   "takeaway": "Repeat means cause not found."
+  },
+  {
+   "id": "E144",
+   "topic": "CAP",
+   "track": "I",
+   "kind": "Q",
+   "q": "Fishbone analysis is used to",
+   "options": [
+    "group possible causes and then test them with facts",
+    "prove which single cause is the right one",
+    "plan holidays",
+    "score risks"
+   ],
+   "why": [
+    "It avoids jumping to the first idea.",
+    "It shows options only",
+    "No",
+    "Different tool"
+   ],
+   "example": "People, process, technology, governance.",
+   "takeaway": "Collect, then test."
+  },
+  {
+   "id": "E145",
+   "topic": "INC",
+   "track": "I",
+   "kind": "Q",
+   "q": "During active encryption by ransomware, what comes first?",
+   "options": [
+    "Containment",
+    "Restore",
+    "Final report",
+    "Finding someone to blame"
+   ],
+   "why": [
+    "Stop the spread, protect backups.",
+    "Files may be encrypted again",
+    "Too early",
+    "Not useful"
+   ],
+   "example": "INC-01: isolate servers.",
+   "takeaway": "Contain before restore."
+  },
+  {
+   "id": "E146",
+   "topic": "INC",
+   "track": "I",
+   "kind": "S",
+   "q": "An account was taken over. IT changed the password. What is still missing?",
+   "options": [
+    "Revoke sessions and check MFA methods and inbox rules",
+    "Nothing, a new password ends all access",
+    "A new laptop",
+    "A new e-mail address"
+   ],
+   "why": [
+    "Tokens can live longer than passwords.",
+    "Old sessions may still work",
+    "Not first",
+    "Not needed"
+   ],
+   "example": "INC-02: two more days of access.",
+   "takeaway": "Password alone is not enough."
+  },
+  {
+   "id": "E147",
+   "topic": "INC",
+   "track": "B",
+   "kind": "Q",
+   "q": "What is the difference between an event and an incident?",
+   "options": [
+    "An event may matter; an incident harms or is likely to harm",
+    "They are the same",
+    "An event is confirmed harm; an incident is only a suspicion",
+    "An incident is only physical"
+   ],
+   "why": [
+    "Control 5.25 asks for assessment and decision.",
+    "They are not",
+    "The opposite",
+    "Too narrow"
+   ],
+   "example": "One failed login is an event.",
+   "takeaway": "Assess, then decide."
+  },
+  {
+   "id": "E148",
+   "topic": "INC",
+   "track": "I",
+   "kind": "Q",
+   "q": "Why record the time at which you became aware of a breach?",
+   "options": [
+    "Legal and contract deadlines start from it",
+    "To calculate bonuses",
+    "ISO/IEC 27001 sets a fixed 24-hour limit",
+    "For decoration"
+   ],
+   "why": [
+    "Deadlines may be short.",
+    "No",
+    "It does not",
+    "No"
+   ],
+   "example": "PDPL and client contracts.",
+   "takeaway": "Note the time first."
+  },
+  {
+   "id": "E149",
+   "topic": "INC",
+   "track": "A",
+   "kind": "Q",
+   "q": "Which record shows best that lessons were used?",
+   "options": [
+    "A changed control or risk with a link to the incident",
+    "Minutes of a meeting where the incident was discussed",
+    "A thank-you mail",
+    "A longer policy"
+   ],
+   "why": [
+    "Control 5.27 is about use of knowledge.",
+    "Only a meeting",
+    "Kind but not proof",
+    "Not linked"
+   ],
+   "example": "R-01 was changed after INC-01.",
+   "takeaway": "From incident to change."
+  },
+  {
+   "id": "E150",
+   "topic": "INC",
+   "track": "I",
+   "kind": "Q",
+   "q": "RTO describes",
+   "options": [
+    "time within which a service must be back",
+    "largest acceptable loss of data, in time",
+    "how long logs are kept",
+    "how often you test"
+   ],
+   "why": [
+    "Agreed with the business.",
+    "This is RPO",
+    "Retention",
+    "Test frequency"
+   ],
+   "example": "ERP: 4 hours.",
+   "takeaway": "T is for time to return."
+  },
+  {
+   "id": "E151",
+   "topic": "INC",
+   "track": "I",
+   "kind": "Q",
+   "q": "RPO of one hour means",
+   "options": [
+    "losing up to one hour of data is acceptable",
+    "the service must be running again in one hour",
+    "backup once a day is enough",
+    "one test per hour"
+   ],
+   "why": [
+    "It drives backup frequency.",
+    "This is RTO",
+    "Up to 24 hours could be lost",
+    "No"
+   ],
+   "example": "A daily copy misses the target.",
+   "takeaway": "P is for the point you go back to."
+  },
+  {
+   "id": "E152",
+   "topic": "INC",
+   "track": "B",
+   "kind": "S",
+   "q": "Your scan shows no more malware. Is the incident closed?",
+   "options": [
+    "Not yet: confirm cause, scope, recovery, lessons and actions",
+    "Yes, because a clean scan shows that the attacker is gone",
+    "Yes, if it is Thursday",
+    "Yes, if users stop calling"
+   ],
+   "why": [
+    "Closure needs answers, not silence.",
+    "Scan is one part",
+    "No",
+    "Not enough"
+   ],
+   "example": "INC-06: search the logs before the patch.",
+   "takeaway": "Closed means understood."
+  },
+  {
+   "id": "E153",
+   "topic": "INC",
+   "track": "I",
+   "kind": "Q",
+   "q": "Why should security controls stay active during a disaster?",
+   "options": [
+    "Attackers use the confusion and rules still apply",
+    "They are part of the certification contract",
+    "Because auditors like it",
+    "They do not need to"
+   ],
+   "why": [
+    "Control 5.29.",
+    "Not the reason",
+    "Not the reason",
+    "They do"
+   ],
+   "example": "A shared emergency account must be closed later.",
+   "takeaway": "Emergency is not an exemption."
+  },
+  {
+   "id": "E154",
+   "topic": "INC",
+   "track": "A",
+   "kind": "Q",
+   "q": "What do zero reported incidents from a branch suggest?",
+   "options": [
+    "A question about reporting, to be checked",
+    "The best security culture in the company",
+    "A closed branch",
+    "A major finding"
+   ],
+   "why": [
+    "Compare with calls, logs and interviews.",
+    "Not proven",
+    "Not likely",
+    "No evidence yet"
+   ],
+   "example": "Jubail staff did not know the hotline.",
+   "takeaway": "Silence needs a check."
+  },
+  {
+   "id": "E155",
+   "topic": "INC",
+   "track": "I",
+   "kind": "S",
+   "q": "The press calls during an incident. You are the SOC lead. You:",
+   "options": [
+    "Pass it to the named spokesperson",
+    "Explain all technical details",
+    "Deny everything",
+    "Hang up and tell nobody"
+   ],
+   "why": [
+    "Communication roles are set before.",
+    "Not authorised",
+    "May be false",
+    "The company should know"
+   ],
+   "example": "Clause 7.4 and the incident plan.",
+   "takeaway": "One voice."
+  },
+  {
+   "id": "E156",
+   "topic": "INC",
+   "track": "B",
+   "kind": "Q",
+   "q": "Chain of custody is needed to",
+   "options": [
+    "show who had the evidence and that it was not changed",
+    "move goods by ship",
+    "decide which records may be deleted after a case",
+    "plan shifts"
+   ],
+   "why": [
+    "Needed for legal or disciplinary use.",
+    "No",
+    "Retention, not custody",
+    "No"
+   ],
+   "example": "INC-07: SIEM copy with hash.",
+   "takeaway": "Who, when, unchanged."
+  },
+  {
+   "id": "E157",
+   "topic": "SUP",
+   "track": "I",
+   "kind": "Q",
+   "q": "Which supplier should be assessed first?",
+   "options": [
+    "The one with remote access to critical systems",
+    "The one with the highest yearly contract value",
+    "The newest one",
+    "The one with the best website"
+   ],
+   "why": [
+    "Tier by data, access and dependency.",
+    "Money is not risk",
+    "Age is not risk",
+    "Not relevant"
+   ],
+   "example": "CoolAir has permanent access.",
+   "takeaway": "Access and data decide."
+  },
+  {
+   "id": "E158",
+   "topic": "SUP",
+   "track": "I",
+   "kind": "Q",
+   "q": "In shared responsibility, who configures access to your cloud storage?",
+   "options": [
+    "You, the customer",
+    "The cloud provider",
+    "The regulator",
+    "The auditor"
+   ],
+   "why": [
+    "The provider gives tools; you use them.",
+    "It secures the platform",
+    "No",
+    "No"
+   ],
+   "example": "INC-10: public container.",
+   "takeaway": "Platform theirs, configuration yours."
+  },
+  {
+   "id": "E159",
+   "topic": "SUP",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which clause helps most when a supplier is attacked?",
+   "options": [
+    "Duty to give notice of a breach within a set time",
+    "Right to a price reduction when service is late",
+    "Use of the logo",
+    "Delivery address"
+   ],
+   "why": [
+    "You can act only when you know.",
+    "Commercial",
+    "Marketing",
+    "Logistics"
+   ],
+   "example": "INC-08: news after 11 days.",
+   "takeaway": "Notice, audit right, data return."
+  },
+  {
+   "id": "E160",
+   "topic": "SUP",
+   "track": "A",
+   "kind": "S",
+   "q": "Procurement shows a supplier questionnaire with all answers \"yes\". What do you ask?",
+   "options": [
+    "Which answers were checked, and how?",
+    "Nothing, it is complete",
+    "Why does no answer say \"no\"?",
+    "Can I copy it?"
+   ],
+   "why": [
+    "Look for proof for the most important answers.",
+    "Claims need support",
+    "A sign, but it does not verify",
+    "Not the point"
+   ],
+   "example": "EV-18 has documents attached.",
+   "takeaway": "Yes needs proof."
+  },
+  {
+   "id": "E161",
+   "topic": "SUP",
+   "track": "I",
+   "kind": "S",
+   "q": "The contract with an unassessed backup supplier renews in 40 days. What do you do?",
+   "options": [
+    "Use the renewal: assess now, add clauses, prepare an alternative",
+    "Renew for one year to avoid a gap and plan the assessment for later",
+    "End backups",
+    "Wait for the audit"
+   ],
+   "why": [
+    "Influence is highest before signature.",
+    "You lose influence",
+    "Creates more risk",
+    "Passive"
+   ],
+   "example": "N-09 shows this talk.",
+   "takeaway": "Ask before you sign."
+  },
+  {
+   "id": "E162",
+   "topic": "SUP",
+   "track": "B",
+   "kind": "Q",
+   "q": "What does a SOC 2 or similar report need from you?",
+   "options": [
+    "Reading of scope, period, exceptions and duties of the customer",
+    "Filing it as proof that the supplier is certified",
+    "A stamp",
+    "A translation"
+   ],
+   "why": [
+    "The report may exclude the service you use.",
+    "It is a report, not a certificate, and must be read",
+    "No value",
+    "Not the main thing"
+   ],
+   "example": "Backup service was outside the scope of one report.",
+   "takeaway": "Read the exceptions."
+  },
+  {
+   "id": "E163",
+   "topic": "SUP",
+   "track": "I",
+   "kind": "Q",
+   "q": "Why plan the exit from a cloud service at the start?",
+   "options": [
+    "To get data back and avoid being locked in",
+    "To show the provider that you may leave",
+    "Because it is free",
+    "It is not needed"
+   ],
+   "why": [
+    "Exit is part of the service life.",
+    "Not the reason",
+    "Not the reason",
+    "It is part of 5.23"
+   ],
+   "example": "R-29: no exit plan.",
+   "takeaway": "Plan the end at the beginning."
+  },
+  {
+   "id": "E164",
+   "topic": "SUP",
+   "track": "A",
+   "kind": "Q",
+   "q": "What is a good starting point to audit supplier access?",
+   "options": [
+    "List of active remote connections",
+    "Procurement's favourite list",
+    "Phone book",
+    "Supplier brochures"
+   ],
+   "why": [
+    "Compare connections with contracts.",
+    "May be incomplete",
+    "Not useful",
+    "Marketing"
+   ],
+   "example": "One connection has no contract.",
+   "takeaway": "Start from access."
+  },
+  {
+   "id": "E165",
+   "topic": "CER",
+   "track": "B",
+   "kind": "Q",
+   "q": "What is the main purpose of a Stage 1 audit?",
+   "options": [
+    "Check documented ISMS and readiness for Stage 2",
+    "Issue the certificate",
+    "Test all controls with samples at each site",
+    "Train employees"
+   ],
+   "why": [
+    "It also helps to plan Stage 2.",
+    "Decided later",
+    "This is mainly Stage 2",
+    "Not the purpose"
+   ],
+   "example": "Scope and SoA are reviewed.",
+   "takeaway": "Stage 1: ready?"
+  },
+  {
+   "id": "E166",
+   "topic": "CER",
+   "track": "B",
+   "kind": "Q",
+   "q": "What is the main purpose of a Stage 2 audit?",
+   "options": [
+    "Evaluate implementation and effectiveness",
+    "Review scope and SoA documents",
+    "Sell consulting",
+    "Set salaries"
+   ],
+   "why": [
+    "Records, interviews and samples are used.",
+    "Stage 1 topic",
+    "Not allowed for the certification body",
+    "No"
+   ],
+   "example": "The auditor asks for a restore.",
+   "takeaway": "Stage 2: works?"
+  },
+  {
+   "id": "E167",
+   "topic": "CER",
+   "track": "B",
+   "kind": "Q",
+   "q": "Who takes the certification decision?",
+   "options": [
+    "Persons in the certification body who did not carry out the audit",
+    "The lead auditor alone during the closing meeting",
+    "The consultant together with top management of the client",
+    "ISO in Geneva"
+   ],
+   "why": [
+    "Separation supports impartiality.",
+    "The auditor recommends",
+    "They have no role in it",
+    "ISO does not certify"
+   ],
+   "example": "You wait some weeks after Stage 2.",
+   "takeaway": "Recommend and decide are separate."
+  },
+  {
+   "id": "E168",
+   "topic": "CER",
+   "track": "B",
+   "kind": "Q",
+   "q": "How long is a usual ISO/IEC 27001 certificate cycle?",
+   "options": [
+    "Three years",
+    "One year",
+    "Five years",
+    "No end"
+   ],
+   "why": [
+    "With surveillance audits in between.",
+    "Surveillance is yearly",
+    "Too long",
+    "It ends"
+   ],
+   "example": "Year 1 and 2 surveillance, then recertification.",
+   "takeaway": "Three years."
+  },
+  {
+   "id": "E169",
+   "topic": "CER",
+   "track": "A",
+   "kind": "Q",
+   "q": "Can a certification body give consulting on the ISMS it certifies?",
+   "options": [
+    "No, this threatens impartiality",
+    "Yes, if other persons do the audit",
+    "Yes, if cheap",
+    "Only on weekends"
+   ],
+   "why": [
+    "The body must not judge its own work.",
+    "Still a threat to impartiality of the body",
+    "Conflict",
+    "Conflict"
+   ],
+   "example": "GISC uses different firms.",
+   "takeaway": "Advise or certify, not both."
+  },
+  {
+   "id": "E170",
+   "topic": "CER",
+   "track": "I",
+   "kind": "S",
+   "q": "A major nonconformity is found in Stage 2. What follows?",
+   "options": [
+    "Correction and corrective action must be reviewed and verified before a positive decision",
+    "The certificate is issued with a note, and the finding is checked at the first surveillance audit",
+    "The company is closed",
+    "It is ignored for a year"
+   ],
+   "why": [
+    "Time limits are set by certification rules.",
+    "Not with an open major",
+    "No",
+    "Not for a major"
+   ],
+   "example": "You show the cause and proof for F-01.",
+   "takeaway": "Major blocks the certificate."
+  },
+  {
+   "id": "E171",
+   "topic": "CER",
+   "track": "I",
+   "kind": "Q",
+   "q": "What should be complete before Stage 2?",
+   "options": [
+    "Internal audit and management review with results",
+    "A party for staff",
+    "Implementation of all 93 Annex A controls",
+    "Zero risks"
+   ],
+   "why": [
+    "They show that the ISMS checks itself.",
+    "Not needed",
+    "Only necessary ones, by plan",
+    "Impossible"
+   ],
+   "example": "GISC finished four internal audits.",
+   "takeaway": "Audit and review first."
+  },
+  {
+   "id": "E172",
+   "topic": "CER",
+   "track": "B",
+   "kind": "Q",
+   "q": "What does the certificate say?",
+   "options": [
+    "The ISMS in the stated scope conforms to the standard",
+    "The company cannot be attacked",
+    "All products and services of the company are secure",
+    "All laws are met"
+   ],
+   "why": [
+    "Read scope and SoA version.",
+    "No certificate can",
+    "Not covered",
+    "Not covered"
+   ],
+   "example": "Riyadh and Dammam only.",
+   "takeaway": "Scope is part of the message."
+  },
+  {
+   "id": "E173",
+   "topic": "CER",
+   "track": "I",
+   "kind": "S",
+   "q": "Sales writes \"ISO 27001 certified products\" on the website. What do you do?",
+   "options": [
+    "Correct it: the management system is certified, not products",
+    "Leave it, because the products are made under the ISMS",
+    "Add a gold star",
+    "Ask the client"
+   ],
+   "why": [
+    "Wrong use of the mark can lead to action by the certification body.",
+    "Misleading",
+    "No",
+    "Not their task"
+   ],
+   "example": "New text names the scope.",
+   "takeaway": "System, not product."
+  },
+  {
+   "id": "E174",
+   "topic": "CER",
+   "track": "B",
+   "kind": "Q",
+   "q": "What is a surveillance audit?",
+   "options": [
+    "A regular audit between certification and recertification",
+    "A camera check",
+    "An audit by the police",
+    "A repeat of Stage 1 when documents have changed"
+   ],
+   "why": [
+    "It samples parts of the ISMS.",
+    "No",
+    "No",
+    "No"
+   ],
+   "example": "Internal audit and review are looked at each time.",
+   "takeaway": "Yearly check."
+  },
+  {
+   "id": "E175",
+   "topic": "CER",
+   "track": "A",
+   "kind": "Q",
+   "q": "What does accreditation of a certification body show?",
+   "options": [
+    "An accreditation body checked its competence and impartiality",
+    "It is cheap",
+    "It is large",
+    "It is owned by ISO and may use the ISO logo"
+   ],
+   "why": [
+    "Clients should check it.",
+    "No",
+    "No",
+    "ISO does not own them"
+   ],
+   "example": "You search the register before you sign.",
+   "takeaway": "Check who checks the checker."
+  },
+  {
+   "id": "E176",
+   "topic": "CER",
+   "track": "I",
+   "kind": "S",
+   "q": "Our internal readiness score is 90 percent. Can we tell clients that we will pass?",
+   "options": [
+    "No, it is an internal view; the decision belongs to the certification body",
+    "Yes, a score above 85 percent is accepted by most certification bodies",
+    "Yes, if the CEO agrees",
+    "Yes, but in small letters"
+   ],
+   "why": [
+    "Readiness helps you plan.",
+    "No such rule",
+    "Not his decision",
+    "Still misleading"
+   ],
+   "example": "You say: \"Stage 1 is planned in May.\"",
+   "takeaway": "Readiness is not certification."
+  },
+  {
+   "id": "E177",
+   "topic": "KSA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which authority issues the Essential Cybersecurity Controls?",
+   "options": [
+    "National Cybersecurity Authority",
+    "Saudi Central Bank (SAMA)",
+    "Saudi Aramco",
+    "ISO"
+   ],
+   "why": [
+    "Current edition: ECC-2:2024.",
+    "It issues the SAMA framework",
+    "It issues its supplier standard",
+    "International standards"
+   ],
+   "example": "Government entities use it.",
+   "takeaway": "NCA issues ECC."
+  },
+  {
+   "id": "E178",
+   "topic": "KSA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Does ECC-2:2024 apply directly to every private company in the Kingdom?",
+   "options": [
+    "No: to government entities, their companies, and private entities with critical national infrastructure",
+    "Yes, every company registered in the Kingdom must implement all 108 main controls",
+    "Only to banks",
+    "Only to foreign firms"
+   ],
+   "why": [
+    "Other private companies should look at NCNICC-1:2025.",
+    "Too broad",
+    "Wrong sector",
+    "Wrong"
+   ],
+   "example": "GISC checks NCNICC and client contracts.",
+   "takeaway": "Check who it is for."
+  },
+  {
+   "id": "E179",
+   "topic": "KSA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Who supervises the Personal Data Protection Law?",
+   "options": [
+    "SDAIA",
+    "SAMA",
+    "A certification body",
+    "The internal auditor"
+   ],
+   "why": [
+    "Fully enforceable since 14 September 2024.",
+    "Financial sector",
+    "No legal role",
+    "No legal role"
+   ],
+   "example": "Legal prepares the notice.",
+   "takeaway": "PDPL: SDAIA."
+  },
+  {
+   "id": "E180",
+   "topic": "KSA",
+   "track": "I",
+   "kind": "S",
+   "q": "A client in the oil sector asks for a CCC. What kind of requirement is it for GISC?",
+   "options": [
+    "Contractual",
+    "Law for all companies",
+    "Voluntary idea",
+    "ISO requirement"
+   ],
+   "why": [
+    "The current standard is SACS-210 of February 2026.",
+    "Applies through business with Aramco",
+    "Needed for that business",
+    "Not part of ISO"
+   ],
+   "example": "Sales checks the class with the client.",
+   "takeaway": "Who asks for it, and on what basis?"
+  },
+  {
+   "id": "E181",
+   "topic": "KSA",
+   "track": "B",
+   "kind": "Q",
+   "q": "Which statement about ISO 27001 and Saudi law is correct?",
+   "options": [
+    "A certificate helps but does not prove compliance with PDPL or NCA rules",
+    "A certificate is accepted in place of compliance with NCA controls",
+    "The law replaces the ISMS",
+    "They must not be used together"
+   ],
+   "why": [
+    "Mapping shows overlap and gaps.",
+    "It does not replace them",
+    "It does not",
+    "They fit together well"
+   ],
+   "example": "People's rights in PDPL need a legal process.",
+   "takeaway": "Overlap, not replacement."
+  },
+  {
+   "id": "E182",
+   "topic": "KSA",
+   "track": "A",
+   "kind": "Q",
+   "q": "Who must follow the SAMA Cyber Security Framework?",
+   "options": [
+    "Financial institutions regulated by SAMA",
+    "All companies that sell to banks",
+    "All IT firms",
+    "All schools"
+   ],
+   "why": [
+    "Members should reach at least maturity level 3.",
+    "Only through contract, not directly",
+    "Only through client contracts",
+    "Different sector"
+   ],
+   "example": "A bank as client may pass on requirements.",
+   "takeaway": "Regulated by SAMA."
+  },
+  {
+   "id": "E183",
+   "topic": "KSA",
+   "track": "I",
+   "kind": "S",
+   "q": "You read a blog that lists \"new NCA rules\". What do you do before changing the register?",
+   "options": [
+    "Check the official document, version, date and scope",
+    "Update the register now and check the source later",
+    "Ignore it",
+    "Ask the vendor who wrote it"
+   ],
+   "why": [
+    "Legal confirms how it applies.",
+    "May be wrong",
+    "May be right",
+    "Has an interest"
+   ],
+   "example": "SACS-002 was replaced; the old checklist was still online.",
+   "takeaway": "Source, version, scope."
+  },
+  {
+   "id": "E184",
+   "topic": "KSA",
+   "track": "I",
+   "kind": "Q",
+   "q": "What does a control mapping show?",
+   "options": [
+    "Where one control helps with several requirements",
+    "That all mapped requirements are already met",
+    "That laws are equal",
+    "That evidence is not needed"
+   ],
+   "why": [
+    "Differences must still be checked.",
+    "Mapping is not proof",
+    "They are not",
+    "It is"
+   ],
+   "example": "8.5 supports ECC 2-2 and SACS-210 MFA rules.",
+   "takeaway": "Mapping is a map, not proof."
+  },
+  {
+   "id": "E185",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "C1",
+   "q": "What should be decided first in this case?",
+   "options": [
+    "Whether the open bank rule and the shared account are a risk that needs action today",
+    "Which new ERP has better approval functions and how long a tender would take",
+    "The colour of the report",
+    "Who to dismiss"
+   ],
+   "why": [
+    "Exposure exists now, so contain it before you study it.",
+    "Not the urgent question",
+    "Not relevant",
+    "No facts yet"
+   ],
+   "example": "You close the shared account the same evening.",
+   "takeaway": "Reduce exposure, then analyse."
+  },
+  {
+   "id": "E186",
+   "topic": "FND",
+   "track": "A",
+   "kind": "C1",
+   "q": "Which finding can you support with the facts given?",
+   "options": [
+    "Bank details were changed 6 times with no call-back record, but the procedure requires one",
+    "Finance is corrupt",
+    "All supplier payments of the last quarter are wrong, because the clerks share one account",
+    "The ERP is insecure"
+   ],
+   "why": [
+    "Six cases, one rule, no record.",
+    "No evidence of intent",
+    "Not shown by the facts",
+    "Too general"
+   ],
+   "example": "You attach the six change numbers.",
+   "takeaway": "Only what the facts carry."
+  },
+  {
+   "id": "E187",
+   "topic": "RSK",
+   "track": "I",
+   "kind": "C1",
+   "q": "Who should own this risk?",
+   "options": [
+    "Finance Manager",
+    "ERP partner",
+    "SOC analyst",
+    "Internal auditor"
+   ],
+   "why": [
+    "He controls the payment process and budget.",
+    "Outside the company",
+    "No authority over payments",
+    "Must stay independent"
+   ],
+   "example": "He approves the call-back rule.",
+   "takeaway": "Business risk, business owner."
+  },
+  {
+   "id": "E188",
+   "topic": "CAP",
+   "track": "I",
+   "kind": "C1",
+   "q": "Which corrective action goes to the cause?",
+   "options": [
+    "Block the change in ERP until a call-back is recorded by a second person",
+    "Send all clerks a reminder of the procedure and ask them to sign it",
+    "Punish the clerk",
+    "Check once a year"
+   ],
+   "why": [
+    "The system now makes the right step necessary.",
+    "People forget",
+    "The process allowed it",
+    "Too late"
+   ],
+   "example": "No record, no change.",
+   "takeaway": "Build the rule into the tool."
+  },
+  {
+   "id": "E189",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "C1",
+   "q": "What shows that the action works?",
+   "options": [
+    "All changes of two months with call-back record, checked against ERP",
+    "New procedure signed",
+    "A written statement by the clerks that calls are made each time",
+    "One perfect case"
+   ],
+   "why": [
+    "Compare a full list with records.",
+    "Design only",
+    "A claim",
+    "Chosen, too few"
+   ],
+   "example": "14 of 14 changes match.",
+   "takeaway": "Full list, two sources."
+  },
+  {
+   "id": "E190",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "C2",
+   "q": "Which clause is the first problem in the rushed plan?",
+   "options": [
+    "4.3 and 4.1: scope and context were copied from another company",
+    "7.5: sixty documents were delivered in a very short time",
+    "10.1: no awards",
+    "7.1: old chairs"
+   ],
+   "why": [
+    "A copied scope describes someone else.",
+    "Speed alone is not a problem",
+    "Not a requirement",
+    "Not relevant"
+   ],
+   "example": "The text names a city where the company has no office.",
+   "takeaway": "Start with your own context."
+  },
+  {
+   "id": "E191",
+   "topic": "CER",
+   "track": "B",
+   "kind": "C2",
+   "q": "Can the company be ready for Stage 2 in three weeks?",
+   "options": [
+    "Unlikely, because records, internal audit and management review are missing",
+    "Yes, because sixty documents cover all clauses and Annex A controls",
+    "Yes, if the consultant answers",
+    "Yes, with old dates"
+   ],
+   "why": [
+    "Evidence of operation takes time.",
+    "Stage 2 needs operation",
+    "Staff must show it",
+    "Falsification"
+   ],
+   "example": "One quarter of records is a more honest start.",
+   "takeaway": "You cannot buy time."
+  },
+  {
+   "id": "E192",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "C2",
+   "q": "The consultant who wrote the ISMS offers to do the internal audit. What do you say?",
+   "options": [
+    "No, he would audit his own work",
+    "Yes, he knows the system best",
+    "Yes, if he is quick",
+    "Yes, if nobody asks"
+   ],
+   "why": [
+    "Impartiality is required by clause 9.2.",
+    "Not impartial",
+    "Not impartial",
+    "Hides the conflict"
+   ],
+   "example": "Another qualified person does it.",
+   "takeaway": "Not your own work."
+  },
+  {
+   "id": "E193",
+   "topic": "EVI",
+   "track": "I",
+   "kind": "C2",
+   "q": "The team wants to write minutes for meetings that never took place. You:",
+   "options": [
+    "Stop it and hold a real meeting now",
+    "Help, if the topics were really discussed",
+    "Change the font",
+    "Look away"
+   ],
+   "why": [
+    "A gap can be explained, a false record cannot.",
+    "Still falsification",
+    "Falsification",
+    "You share responsibility"
+   ],
+   "example": "The first real review happens next Tuesday.",
+   "takeaway": "Real and late is better than false."
+  },
+  {
+   "id": "E194",
+   "topic": "CLA",
+   "track": "I",
+   "kind": "C2",
+   "q": "What is the best message to the CEO?",
+   "options": [
+    "A realistic date, the reason and three decisions that would speed it up",
+    "A promise to try, with a warning that the consultant may need more time",
+    "Everything is fine",
+    "Ask the consultant"
+   ],
+   "why": [
+    "Leaders need options.",
+    "Avoids the real message",
+    "Untrue",
+    "Avoids your role"
+   ],
+   "example": "\"Stage 1 in May if we start audits in January.\"",
+   "takeaway": "Reality plus options."
+  },
+  {
+   "id": "E195",
+   "topic": "INC",
+   "track": "I",
+   "kind": "C3",
+   "q": "What is the right first action at 02:15?",
+   "options": [
+    "Isolate the server and stop the account through EDR and Entra ID",
+    "Wait for the manager at 8:00",
+    "Shut down and reinstall the server so that work can start in the morning",
+    "Write to all clients"
+   ],
+   "why": [
+    "Contain, keep evidence, then call the lead.",
+    "Six hours of damage",
+    "Destroys evidence",
+    "Facts are missing"
+   ],
+   "example": "Automatic isolation does it in one minute.",
+   "takeaway": "Contain with evidence in mind."
+  },
+  {
+   "id": "E196",
+   "topic": "SUP",
+   "track": "I",
+   "kind": "C3",
+   "q": "The attacker came through a supplier account. What do you do with the supplier?",
+   "options": [
+    "Close all its access, inform its contact and ask for facts with a deadline",
+    "Ask for a new engineer account so that the supplier can investigate",
+    "Tell the press",
+    "Do nothing until the invoice comes"
+   ],
+   "why": [
+    "Access opens again after agreed conditions.",
+    "Opens access again",
+    "Not your task",
+    "Too late"
+   ],
+   "example": "New accounts, named persons, MFA.",
+   "takeaway": "Close, ask, verify."
+  },
+  {
+   "id": "E197",
+   "topic": "KSA",
+   "track": "I",
+   "kind": "C3",
+   "q": "1,900 patient records may have been read. Who must be involved now?",
+   "options": [
+    "Legal and privacy lead, to assess duties under PDPL and client contracts",
+    "Only the SOC, until the exact number of records is confirmed",
+    "Nobody until it is certain",
+    "The certification body first"
+   ],
+   "why": [
+    "Time of awareness is recorded.",
+    "Legal duties need Legal, and time runs",
+    "Deadlines may pass",
+    "Not the first duty"
+   ],
+   "example": "Legal decides on the notice with the CEO.",
+   "takeaway": "Personal data: call Legal."
+  },
+  {
+   "id": "E198",
+   "topic": "CAP",
+   "track": "I",
+   "kind": "C3",
+   "q": "Which is the most likely root cause given the facts?",
+   "options": [
+    "No process ends supplier accounts when the project ends",
+    "The attacker used a valid account in the night",
+    "It happened at night",
+    "The supplier is bad"
+   ],
+   "why": [
+    "The account was 8 months without need.",
+    "Describes the event, not the cause",
+    "A condition, not the cause",
+    "Not something you can change"
+   ],
+   "example": "Link accounts to contract end date.",
+   "takeaway": "A cause is something you can change."
+  },
+  {
+   "id": "E199",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "C3",
+   "q": "You audit supplier access later. Which test is strongest?",
+   "options": [
+    "Compare all active supplier accounts with current contracts",
+    "Ask Procurement if all is fine",
+    "Read the supplier policy",
+    "Check five supplier accounts proposed by the IT team"
+   ],
+   "why": [
+    "Complete comparison finds orphans.",
+    "A statement",
+    "Design only",
+    "Bias"
+   ],
+   "example": "Seven accounts have no contract.",
+   "takeaway": "Two lists tell the truth."
+  },
+  {
+   "id": "E200",
+   "topic": "FND",
+   "track": "A",
+   "kind": "C4",
+   "q": "How do you classify the restore finding?",
+   "options": [
+    "Major: key control not performed for a year and claimed as done",
+    "Minor: tests were missed, but the daily jobs are successful",
+    "Conformity: jobs are green",
+    "Cannot be classified"
+   ],
+   "why": [
+    "Repeated miss, critical control, false status.",
+    "Repeated miss of a critical control",
+    "Jobs are not restores",
+    "Facts are clear"
+   ],
+   "example": "Four missing tests, SoA says implemented.",
+   "takeaway": "Extent, effect, repetition."
+  },
+  {
+   "id": "E201",
+   "topic": "AUD",
+   "track": "A",
+   "kind": "C4",
+   "q": "The IT Director says: \"If you write that, we will stop the audit.\" You:",
+   "options": [
+    "Stay calm, explain the evidence and route for disagreement, inform the audit programme manager",
+    "Offer to change the wording to an opportunity for improvement so that the audit can go on",
+    "Shout back",
+    "Leave without a word"
+   ],
+   "why": [
+    "Threats are recorded and escalated.",
+    "Loss of independence",
+    "Not professional",
+    "No solution"
+   ],
+   "example": "The CEO confirms that the audit goes on.",
+   "takeaway": "Calm, evidence, escalation."
+  },
+  {
+   "id": "E202",
+   "topic": "EVI",
+   "track": "A",
+   "kind": "C4",
+   "q": "He sends a restore report by mail. The date is today, but the text says March. What next?",
+   "options": [
+    "Check source data in the backup system for March",
+    "Accept it as proof for one of four quarters",
+    "Accuse him of fraud",
+    "Ignore it"
+   ],
+   "why": [
+    "The system log is harder to change.",
+    "Doubt remains",
+    "Not verified",
+    "Integrity matters"
+   ],
+   "example": "No restore job exists in March.",
+   "takeaway": "Go to the source."
+  },
+  {
+   "id": "E203",
+   "topic": "SOA",
+   "track": "A",
+   "kind": "C4",
+   "q": "What do you say about the SoA status \"Implemented\"?",
+   "options": [
+    "It is not supported by evidence and should be corrected",
+    "It can stay, because tests are planned again",
+    "Mark control as not applicable",
+    "Delete the row"
+   ],
+   "why": [
+    "A wrong status misleads readers.",
+    "Status must describe today",
+    "It is needed",
+    "Hides the control"
+   ],
+   "example": "New status: partially implemented.",
+   "takeaway": "SoA must match reality."
+  },
+  {
+   "id": "E204",
+   "topic": "CAP",
+   "track": "A",
+   "kind": "C4",
+   "q": "Two months later he shows one successful restore. Close?",
+   "options": [
+    "Extend: one test is a start, the rule asks for each quarter",
+    "Close it, because the restore was successful and complete",
+    "Reject for ever",
+    "Close and lower to OFI"
+   ],
+   "why": [
+    "Operation over time is needed.",
+    "Not enough time",
+    "Not fair",
+    "Mixes two things"
+   ],
+   "example": "You plan a check after the next quarter.",
+   "takeaway": "Once is not a routine."
+  }
+ ],
+ "cases": [
+  {
+   "id": "C1",
+   "title": "The changed bank account",
+   "text": "You review Finance. Six suppliers changed their bank details in the last quarter. The procedure asks for a call-back to a known number. There is no record for any of the six. The changes were entered with an account shared by three clerks. One payment of SAR 240,000 leaves tomorrow. The Finance Manager says: \"We know our suppliers.\" The ERP allows changes without approval."
+  },
+  {
+   "id": "C2",
+   "title": "Certification in three weeks",
+   "text": "A new client wants a certificate. A consultant delivered 60 documents in ten days. The scope text mentions a city where the company has no office. No internal audit and no management review took place. The consultant offers to do the audit and to write the minutes of past meetings. The CEO believes that Stage 2 can be done in three weeks."
+  },
+  {
+   "id": "C3",
+   "title": "A night visitor",
+   "text": "At 02:12 EDR raises an alert on the scheduling server. The account belongs to a supplier engineer whose project ended eight months ago. The account had no MFA. By 02:15 the attacker has opened a database with 1,900 patient records. No analyst is on shift. The supplier says in the morning that the engineer has left the company."
+  },
+  {
+   "id": "C4",
+   "title": "The restore that never was",
+   "text": "You are Lead Auditor. The SoA says that control 8.13 is implemented. Policy asks for a full restore test each quarter. You find no test for four quarters. The IT Director says that tests were done but not recorded, then threatens to stop the audit. In the evening he sends a report that describes a test in March."
+  }
+ ]
+}

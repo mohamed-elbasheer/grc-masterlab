@@ -1,0 +1,3347 @@
+[
+ {
+  "id": "5.1",
+  "title": "Policies for information security",
+  "theme": "Organizational",
+  "objective": "Give management direction for security that is written, approved and known.",
+  "explanation": "A top-level policy sets intent; topic-specific policies turn it into rules. They only work if people know them and they are kept current.",
+  "guidance": [
+   "Agree a short top policy with the CEO",
+   "Write topic policies only where a risk or law needs one",
+   "Publish, collect acknowledgement, review yearly or after major change"
+  ],
+  "measures": [
+   "Policy register with owner and next review date",
+   "Acknowledgement workflow in ServiceNow"
+  ],
+  "evidenceExpected": [
+   "Signed policy with version history",
+   "Acknowledgement report by department",
+   "Review minutes"
+  ],
+  "questions": [
+   "Who approved this version and when?",
+   "How do you know staff in Jubail have read it?"
+  ],
+  "owner": "CISO",
+  "policies": [
+   "ISP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Policy register with owner and next review date; Acknowledgement workflow in ServiceNow",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.2",
+  "title": "Information security roles and responsibilities",
+  "theme": "Organizational",
+  "objective": "Make sure every security duty has a named owner.",
+  "explanation": "Security fails quietly when two teams each assume the other is doing the job. Roles must be allocated, not implied.",
+  "guidance": [
+   "List security activities",
+   "Assign one accountable person for each",
+   "Put duties in job descriptions"
+  ],
+  "measures": [
+   "RACI matrix",
+   "Deputies for key roles"
+  ],
+  "evidenceExpected": [
+   "Approved RACI",
+   "Job descriptions",
+   "Organisation chart"
+  ],
+  "questions": [
+   "Who is accountable for access reviews in Finance?",
+   "What happens when that person is on leave?"
+  ],
+  "owner": "CISO",
+  "policies": [
+   "ISP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-26",
+  "details": "RACI matrix; Deputies for key roles",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.3",
+  "title": "Segregation of duties",
+  "theme": "Organizational",
+  "objective": "Stop one person from being able to both commit and hide an error or fraud.",
+  "explanation": "Conflicting duties such as requesting and approving access should sit with different people. Where a team is too small, use compensating review.",
+  "guidance": [
+   "Identify conflicting duty pairs",
+   "Separate them in role design",
+   "Add independent review where separation is impossible"
+  ],
+  "measures": [
+   "SoD conflict matrix for finance and IT admin roles",
+   "Quarterly conflict report"
+  ],
+  "evidenceExpected": [
+   "SoD matrix",
+   "Conflict report with resolutions",
+   "Compensating control records"
+  ],
+  "questions": [
+   "Can the same admin create an account and approve it?",
+   "Show me the last conflict you found."
+  ],
+  "owner": "IT Director",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Finance ERP conflicts are mapped, but IT administrator conflicts are not.",
+  "applicable": true,
+  "justification": "Needed to treat R-03, R-22",
+  "details": "Finance ERP conflicts are mapped, but IT administrator conflicts are not.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.4",
+  "title": "Management responsibilities",
+  "theme": "Organizational",
+  "objective": "Have managers require their own teams to follow security rules.",
+  "explanation": "Line managers set the real standard. If a manager shares a password, the policy is dead in that team.",
+  "guidance": [
+   "Brief managers on their duties",
+   "Include security in performance reviews",
+   "Report compliance by department"
+  ],
+  "measures": [
+   "Manager briefing pack",
+   "Department compliance scorecard"
+  ],
+  "evidenceExpected": [
+   "Briefing attendance",
+   "Appraisal template with security objective",
+   "Scorecards"
+  ],
+  "questions": [
+   "How do you check your own team follows the policy?",
+   "What did you do about the last breach of rules?"
+  ],
+  "owner": "HR Director",
+  "policies": [
+   "ISP",
+   "AUP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Security is not yet in the appraisal template.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Security is not yet in the appraisal template.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.5",
+  "title": "Contact with authorities",
+  "theme": "Organizational",
+  "objective": "Know who to call, and when, before an incident happens.",
+  "explanation": "Regulators and emergency services have reporting channels and deadlines. Searching for them during a crisis wastes hours.",
+  "guidance": [
+   "List relevant authorities",
+   "Name who may contact them",
+   "Test the contact list yearly"
+  ],
+  "measures": [
+   "Contact sheet for NCA, SDAIA, police and civil defence",
+   "Reporting deadline table"
+  ],
+  "evidenceExpected": [
+   "Contact register with last-checked date",
+   "Exercise record"
+  ],
+  "questions": [
+   "Who decides to notify the regulator?",
+   "When was this number last tested?"
+  ],
+  "owner": "Legal Counsel",
+  "policies": [
+   "IMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-17",
+  "details": "Contact sheet for NCA, SDAIA, police and civil defence; Reporting deadline table",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.6",
+  "title": "Contact with special interest groups",
+  "theme": "Organizational",
+  "objective": "Learn from outside specialists and peers.",
+  "explanation": "Security forums and vendor advisories give early warning and practical advice.",
+  "guidance": [
+   "Choose useful groups",
+   "Assign someone to follow them",
+   "Share what matters internally"
+  ],
+  "measures": [
+   "Membership of sector sharing groups",
+   "Monthly digest"
+  ],
+  "evidenceExpected": [
+   "Membership list",
+   "Digest e-mails",
+   "Actions raised from advisories"
+  ],
+  "questions": [
+   "Which group told you something you acted on this year?",
+   "Who reads the advisories?"
+  ],
+  "owner": "CISO",
+  "policies": [
+   "ISP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Membership of sector sharing groups; Monthly digest",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.7",
+  "title": "Threat intelligence",
+  "theme": "Organizational",
+  "objective": "Turn information about threats into decisions.",
+  "explanation": "Collecting feeds is not intelligence. The point is to change a control, a priority or a warning because of what you learned.",
+  "guidance": [
+   "Define what you need to know",
+   "Collect from a few reliable sources",
+   "Record analysis and resulting action"
+  ],
+  "measures": [
+   "Threat brief for management",
+   "Indicators loaded into EDR and SIEM"
+  ],
+  "evidenceExpected": [
+   "Threat reports",
+   "Tickets raised from intelligence",
+   "Updated detection rules"
+  ],
+  "questions": [
+   "Show one intelligence item and what changed because of it.",
+   "How do you judge a source as reliable?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "LMP",
+   "VMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Feeds are received but no analysis or action is recorded.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Feeds are received but no analysis or action is recorded.",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "5.8",
+  "title": "Information security in project management",
+  "theme": "Organizational",
+  "objective": "Consider security from the start of every project.",
+  "explanation": "Adding security after go-live costs more and is often refused. Projects need security checkpoints whatever their type.",
+  "guidance": [
+   "Add security questions to project initiation",
+   "Require a risk assessment before design sign-off",
+   "Block go-live without security approval"
+  ],
+  "measures": [
+   "Project security checklist",
+   "Gate review in the PMO process"
+  ],
+  "evidenceExpected": [
+   "Completed checklists",
+   "Risk assessments per project",
+   "Go-live approvals"
+  ],
+  "questions": [
+   "Pick a project finished this year: where is its security review?",
+   "Who can stop a go-live?"
+  ],
+  "owner": "PMO Manager",
+  "policies": [
+   "RMP",
+   "CMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "The checklist exists but two of six sampled projects skipped it.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "The checklist exists but two of six sampled projects skipped it.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.9",
+  "title": "Inventory of information and other associated assets",
+  "theme": "Organizational",
+  "objective": "Know what you have and who owns it.",
+  "explanation": "You cannot protect, patch or classify something nobody has recorded. The inventory covers information, not only hardware.",
+  "guidance": [
+   "Combine data from Entra ID, EDR, VMware and procurement",
+   "Assign an owner to each asset",
+   "Reconcile every quarter"
+  ],
+  "measures": [
+   "CMDB with owner and classification fields",
+   "Automated discovery compared with CMDB"
+  ],
+  "evidenceExpected": [
+   "Asset register",
+   "Reconciliation report",
+   "Owner confirmations"
+  ],
+  "questions": [
+   "Choose any laptop here: is it in the register?",
+   "How many assets have no owner?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "AMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Servers and laptops are recorded; cloud resources and information assets are incomplete.",
+  "applicable": true,
+  "justification": "Needed to treat R-23",
+  "details": "Servers and laptops are recorded; cloud resources and information assets are incomplete.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.10",
+  "title": "Acceptable use of information and other associated assets",
+  "theme": "Organizational",
+  "objective": "Tell people what they may and may not do with company assets.",
+  "explanation": "Clear rules make fair enforcement possible. They should cover handling as well as device use.",
+  "guidance": [
+   "Write rules in plain language, Arabic and English",
+   "Cover personal use, cloud storage and AI tools",
+   "Get acknowledgement on joining and yearly"
+  ],
+  "measures": [
+   "Acceptable use policy",
+   "Handling rules by classification"
+  ],
+  "evidenceExpected": [
+   "Signed acknowledgements",
+   "Policy",
+   "Breach records"
+  ],
+  "questions": [
+   "May I send a client list to my personal mail?",
+   "How are contractors told the rules?"
+  ],
+  "owner": "CISO",
+  "policies": [
+   "AUP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Acceptable use policy; Handling rules by classification",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.11",
+  "title": "Return of assets",
+  "theme": "Organizational",
+  "objective": "Get equipment and information back when someone leaves or moves.",
+  "explanation": "Unreturned laptops, tokens and data copies remain a route into the company.",
+  "guidance": [
+   "Link the HR leaver process to an asset checklist",
+   "Hold the clearance form until items are returned",
+   "Recover data on personal devices"
+  ],
+  "measures": [
+   "Clearance checklist",
+   "Remote wipe for unreturned devices"
+  ],
+  "evidenceExpected": [
+   "Leaver checklists",
+   "Asset return log",
+   "Wipe confirmations"
+  ],
+  "questions": [
+   "Take five leavers: where are their laptops now?",
+   "What about contractors?"
+  ],
+  "owner": "HR Director",
+  "policies": [
+   "AMP",
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Contractor leavers are not covered by the clearance form.",
+  "applicable": true,
+  "justification": "Needed to treat R-13",
+  "details": "Contractor leavers are not covered by the clearance form.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.12",
+  "title": "Classification of information",
+  "theme": "Organizational",
+  "objective": "Protect information in proportion to its value and sensitivity.",
+  "explanation": "A simple scheme that people actually use beats a perfect one they ignore.",
+  "guidance": [
+   "Agree three or four levels",
+   "Give examples from each department",
+   "Make the information owner responsible"
+  ],
+  "measures": [
+   "Public, Internal, Confidential and Restricted levels",
+   "Department examples guide"
+  ],
+  "evidenceExpected": [
+   "Classification policy",
+   "Sampled documents",
+   "Owner list"
+  ],
+  "questions": [
+   "Who decided this file is Confidential?",
+   "What would make it Restricted?"
+  ],
+  "owner": "CISO",
+  "policies": [
+   "ICP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-04",
+  "details": "Public, Internal, Confidential and Restricted levels; Department examples guide",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.13",
+  "title": "Labelling of information",
+  "theme": "Organizational",
+  "objective": "Make the classification visible so that people handle it correctly.",
+  "explanation": "A label tells both people and tools, such as DLP, how to treat a file.",
+  "guidance": [
+   "Deploy sensitivity labels in Microsoft 365",
+   "Set a default label",
+   "Define marking for paper"
+  ],
+  "measures": [
+   "Purview sensitivity labels",
+   "Printed footers"
+  ],
+  "evidenceExpected": [
+   "Label usage report",
+   "Sampled files",
+   "User guide"
+  ],
+  "questions": [
+   "What share of files is labelled?",
+   "What happens to an unlabelled file?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "ICP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Labels are published; adoption is 41 percent of new documents.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Labels are published; adoption is 41 percent of new documents.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.14",
+  "title": "Information transfer",
+  "theme": "Organizational",
+  "objective": "Protect information while it moves, by any route.",
+  "explanation": "E-mail, file sharing, courier and conversation all move information and need rules.",
+  "guidance": [
+   "Define approved transfer methods by classification",
+   "Agree rules with partners",
+   "Encrypt sensitive transfers"
+  ],
+  "measures": [
+   "TLS enforced with key partners",
+   "Secure file transfer service"
+  ],
+  "evidenceExpected": [
+   "Transfer rules",
+   "Partner agreements",
+   "Encryption configuration"
+  ],
+  "questions": [
+   "How do you send patient files to a client?",
+   "Show the agreement that covers it."
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "ICP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-22",
+  "details": "TLS enforced with key partners; Secure file transfer service",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.15",
+  "title": "Access control",
+  "theme": "Organizational",
+  "objective": "Base access on business need and security rules.",
+  "explanation": "Access rules decide who may reach what, on the principles of need-to-know and least privilege.",
+  "guidance": [
+   "Define access rules by role",
+   "Get owners to approve them",
+   "Deny by default"
+  ],
+  "measures": [
+   "Role-based access model",
+   "Conditional Access policies"
+  ],
+  "evidenceExpected": [
+   "Access policy",
+   "Role definitions",
+   "Owner approvals"
+  ],
+  "questions": [
+   "Who defined the access rules for payroll?",
+   "What is the default for a new system?"
+  ],
+  "owner": "IAM Lead",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-10",
+  "details": "Role-based access model; Conditional Access policies",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.16",
+  "title": "Identity management",
+  "theme": "Organizational",
+  "objective": "Manage each identity from creation to removal.",
+  "explanation": "One person should have one identity that can be traced. Shared accounts break accountability.",
+  "guidance": [
+   "Create accounts only from HR records",
+   "Use unique IDs",
+   "Remove or disable promptly"
+  ],
+  "measures": [
+   "HR-driven provisioning into AD and Entra ID",
+   "Shared account register with owners"
+  ],
+  "evidenceExpected": [
+   "Provisioning logs",
+   "Joiner-mover-leaver records",
+   "Shared account register"
+  ],
+  "questions": [
+   "Compare HR leavers with active accounts: any matches?",
+   "Who owns this service account?"
+  ],
+  "owner": "IAM Lead",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Leaver notices from HR arrive late; three leavers were still active when sampled.",
+  "applicable": true,
+  "justification": "Needed to treat R-13",
+  "details": "Leaver notices from HR arrive late; three leavers were still active when sampled.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.17",
+  "title": "Authentication information",
+  "theme": "Organizational",
+  "objective": "Protect passwords, keys and tokens throughout their life.",
+  "explanation": "Secrets are only useful when they stay secret, from first issue to reset and revocation.",
+  "guidance": [
+   "Verify identity before a reset",
+   "Force change of first password",
+   "Ban sharing and storage in plain text"
+  ],
+  "measures": [
+   "Password manager",
+   "Self-service reset with MFA",
+   "Banned password list"
+  ],
+  "evidenceExpected": [
+   "Reset procedure",
+   "Service desk tickets",
+   "Configuration export"
+  ],
+  "questions": [
+   "How does the service desk confirm who is calling?",
+   "Where are service account passwords kept?"
+  ],
+  "owner": "IAM Lead",
+  "policies": [
+   "AUTH"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-02, R-25",
+  "details": "Password manager; Self-service reset with MFA; Banned password list",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.18",
+  "title": "Access rights",
+  "theme": "Organizational",
+  "objective": "Grant, review and remove access in a controlled way.",
+  "explanation": "Rights build up as people change jobs. Periodic review by the owner is what removes them.",
+  "guidance": [
+   "Require approval before granting",
+   "Review rights on a fixed cycle",
+   "Remove on role change"
+  ],
+  "measures": [
+   "Quarterly access reviews in Entra ID",
+   "Mover process"
+  ],
+  "evidenceExpected": [
+   "Access requests with approval",
+   "Completed review records",
+   "Removal tickets"
+  ],
+  "questions": [
+   "Show the last review and what was removed.",
+   "Who confirmed the removals happened?"
+  ],
+  "owner": "IAM Lead",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Reviews cover Microsoft 365 only; ERP and file shares have not been reviewed for 14 months.",
+  "applicable": true,
+  "justification": "Needed to treat R-10, R-13",
+  "details": "Reviews cover Microsoft 365 only; ERP and file shares have not been reviewed for 14 months.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.19",
+  "title": "Information security in supplier relationships",
+  "theme": "Organizational",
+  "objective": "Manage risk that comes from using suppliers.",
+  "explanation": "Your data and service depend on companies you do not control. Decide what level of security each must show.",
+  "guidance": [
+   "Classify suppliers by risk",
+   "Set requirements per tier",
+   "Assess before signing"
+  ],
+  "measures": [
+   "Supplier tiering",
+   "Due diligence questionnaire"
+  ],
+  "evidenceExpected": [
+   "Supplier register with tiers",
+   "Assessments",
+   "Approval records"
+  ],
+  "questions": [
+   "Which suppliers can reach our network?",
+   "Who accepted the risk for this one?"
+  ],
+  "owner": "Procurement Manager",
+  "policies": [
+   "SSP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Only 6 of 10 key suppliers have been assessed.",
+  "applicable": true,
+  "justification": "Needed to treat R-08, R-19",
+  "details": "Only 6 of 10 key suppliers have been assessed.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.20",
+  "title": "Addressing information security within supplier agreements",
+  "theme": "Organizational",
+  "objective": "Put security duties into the contract.",
+  "explanation": "If it is not in the agreement, you cannot require it. Include incident notice, audit right and data return.",
+  "guidance": [
+   "Create standard clauses per tier",
+   "Have Legal check every renewal",
+   "Record exceptions"
+  ],
+  "measures": [
+   "Security schedule",
+   "Data processing agreement"
+  ],
+  "evidenceExpected": [
+   "Signed contracts with the schedule",
+   "Exception register"
+  ],
+  "questions": [
+   "Does this contract give you a right to audit?",
+   "How soon must they report a breach?"
+  ],
+  "owner": "Legal Counsel",
+  "policies": [
+   "SSP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Four older contracts have no breach notification clause.",
+  "applicable": true,
+  "justification": "Needed to treat R-08",
+  "details": "Four older contracts have no breach notification clause.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.21",
+  "title": "Managing information security in the ICT supply chain",
+  "theme": "Organizational",
+  "objective": "Address risk passed down through products and sub-suppliers.",
+  "explanation": "A trusted vendor can deliver a compromised component. Ask where products come from and who else is involved.",
+  "guidance": [
+   "Ask suppliers about their own suppliers",
+   "Require vulnerability notices",
+   "Verify software integrity"
+  ],
+  "measures": [
+   "Software bill of materials for key products",
+   "Signed update checks"
+  ],
+  "evidenceExpected": [
+   "Supplier answers",
+   "Component lists",
+   "Integrity check records"
+  ],
+  "questions": [
+   "Who are the sub-processors for our cloud backup?",
+   "How do you verify an update?"
+  ],
+  "owner": "Procurement Manager",
+  "policies": [
+   "SSP"
+  ],
+  "status": "Not Implemented",
+  "gap": "No sub-supplier information is collected.",
+  "applicable": true,
+  "justification": "Needed to treat R-08",
+  "details": "No sub-supplier information is collected.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.22",
+  "title": "Monitoring, review and change management of supplier services",
+  "theme": "Organizational",
+  "objective": "Check that suppliers keep doing what they promised.",
+  "explanation": "Assessment at signature goes stale. Service, security and ownership all change.",
+  "guidance": [
+   "Review performance and security on a cycle",
+   "Track issues to closure",
+   "Reassess after major change"
+  ],
+  "measures": [
+   "Quarterly service review",
+   "Annual assurance report review"
+  ],
+  "evidenceExpected": [
+   "Review minutes",
+   "Assurance reports with comments",
+   "Issue log"
+  ],
+  "questions": [
+   "When did you last read their SOC 2 report?",
+   "What did you do about its exceptions?"
+  ],
+  "owner": "Procurement Manager",
+  "policies": [
+   "SSP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Service levels are reviewed but security is not on the agenda.",
+  "applicable": true,
+  "justification": "Needed to treat R-08, R-29",
+  "details": "Service levels are reviewed but security is not on the agenda.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.23",
+  "title": "Information security for use of cloud services",
+  "theme": "Organizational",
+  "objective": "Manage cloud services from selection to exit.",
+  "explanation": "The provider secures its part; you configure and secure yours. Shared responsibility must be written down.",
+  "guidance": [
+   "Approve cloud services before use",
+   "Document who does what",
+   "Plan exit and data return"
+  ],
+  "measures": [
+   "Cloud register",
+   "Azure Policy baseline",
+   "Shared responsibility matrix"
+  ],
+  "evidenceExpected": [
+   "Cloud approvals",
+   "Policy compliance report",
+   "Exit plan"
+  ],
+  "questions": [
+   "What is our responsibility in this service?",
+   "How would we get our data back?"
+  ],
+  "owner": "Cloud Architect",
+  "policies": [
+   "SSP",
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "The Azure baseline is defined but not enforced on two subscriptions.",
+  "applicable": true,
+  "justification": "Needed to treat R-12, R-29",
+  "details": "The Azure baseline is defined but not enforced on two subscriptions.",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "5.24",
+  "title": "Information security incident management planning and preparation",
+  "theme": "Organizational",
+  "objective": "Be ready before an incident.",
+  "explanation": "Roles, severity levels and contacts must be agreed in advance and practised.",
+  "guidance": [
+   "Define roles and severity levels",
+   "Write playbooks",
+   "Exercise twice a year"
+  ],
+  "measures": [
+   "Incident plan",
+   "Playbooks for ransomware and account compromise"
+  ],
+  "evidenceExpected": [
+   "Approved plan",
+   "Exercise reports",
+   "On-call list"
+  ],
+  "questions": [
+   "Who leads at 2 a.m. on a Friday?",
+   "What did the last exercise change?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "IMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-17",
+  "details": "Incident plan; Playbooks for ransomware and account compromise",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.25",
+  "title": "Assessment and decision on information security events",
+  "theme": "Organizational",
+  "objective": "Decide consistently whether an event is an incident.",
+  "explanation": "Without criteria, serious events get closed as noise and minor ones cause panic.",
+  "guidance": [
+   "Set triage criteria",
+   "Record each decision and reason",
+   "Review samples"
+  ],
+  "measures": [
+   "Severity matrix in ServiceNow",
+   "Triage checklist"
+  ],
+  "evidenceExpected": [
+   "Event records with decision",
+   "Matrix",
+   "Quality review"
+  ],
+  "questions": [
+   "Show an event you decided was not an incident. Why?",
+   "Who may downgrade severity?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "IMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Severity matrix in ServiceNow; Triage checklist",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.26",
+  "title": "Response to information security incidents",
+  "theme": "Organizational",
+  "objective": "Respond according to the plan.",
+  "explanation": "Contain first, keep evidence, communicate and recover in order.",
+  "guidance": [
+   "Follow playbooks",
+   "Log actions with times",
+   "Coordinate with Legal and communications"
+  ],
+  "measures": [
+   "Incident timeline template",
+   "Isolation through EDR"
+  ],
+  "evidenceExpected": [
+   "Incident records",
+   "Timelines",
+   "Communications log"
+  ],
+  "questions": [
+   "Walk me through this incident minute by minute.",
+   "Where did you depart from the playbook?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "IMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Containment is good; action logs are incomplete in 4 of 10 sampled incidents.",
+  "applicable": true,
+  "justification": "Needed to treat R-15",
+  "details": "Containment is good; action logs are incomplete in 4 of 10 sampled incidents.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.27",
+  "title": "Learning from information security incidents",
+  "theme": "Organizational",
+  "objective": "Use incidents to improve controls.",
+  "explanation": "An incident with no change afterwards is likely to return.",
+  "guidance": [
+   "Hold a review after significant incidents",
+   "Raise tracked actions",
+   "Look for patterns quarterly"
+  ],
+  "measures": [
+   "Post-incident review template",
+   "Trend report"
+  ],
+  "evidenceExpected": [
+   "Review reports",
+   "Linked actions",
+   "Updated risks"
+  ],
+  "questions": [
+   "Which risk score changed because of an incident?",
+   "Are any incidents repeats?"
+  ],
+  "owner": "CISO",
+  "policies": [
+   "IMP",
+   "CAP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Reviews are held but actions are not always tracked.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Reviews are held but actions are not always tracked.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.28",
+  "title": "Collection of evidence",
+  "theme": "Organizational",
+  "objective": "Gather evidence so that it can be relied on later.",
+  "explanation": "For discipline, insurance or court, you must show where evidence came from and that it was not altered.",
+  "guidance": [
+   "Define who may collect",
+   "Record chain of custody",
+   "Hash and store copies securely"
+  ],
+  "measures": [
+   "Evidence kit",
+   "Chain-of-custody form"
+  ],
+  "evidenceExpected": [
+   "Custody forms",
+   "Hash records",
+   "Trained staff list"
+  ],
+  "questions": [
+   "Who handled this disk image?",
+   "How do you prove it is unchanged?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "IMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "There is a form, but no trained person outside Riyadh.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "There is a form, but no trained person outside Riyadh.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.29",
+  "title": "Information security during disruption",
+  "theme": "Organizational",
+  "objective": "Keep security working when operations are not normal.",
+  "explanation": "Emergency shortcuts such as shared accounts and open firewalls are what attackers hope for.",
+  "guidance": [
+   "Include security needs in continuity plans",
+   "Define minimum controls",
+   "Reverse emergency changes afterwards"
+  ],
+  "measures": [
+   "Emergency access procedure",
+   "Post-event reversal checklist"
+  ],
+  "evidenceExpected": [
+   "Continuity plan sections",
+   "Exercise records",
+   "Reversal log"
+  ],
+  "questions": [
+   "Which controls may be relaxed in a disaster?",
+   "Who switches them back on?"
+  ],
+  "owner": "BCM Manager",
+  "policies": [
+   "BCP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Plans cover availability but not confidentiality.",
+  "applicable": true,
+  "justification": "Needed to treat R-14",
+  "details": "Plans cover availability but not confidentiality.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.30",
+  "title": "ICT readiness for business continuity",
+  "theme": "Organizational",
+  "objective": "Make sure IT can recover within the time the business needs.",
+  "explanation": "Recovery targets come from the business impact analysis. Only a test shows that IT can meet them.",
+  "guidance": [
+   "Agree RTO and RPO with owners",
+   "Design recovery to match",
+   "Test and record actual times"
+  ],
+  "measures": [
+   "DR site for critical systems",
+   "Recovery runbooks"
+  ],
+  "evidenceExpected": [
+   "BIA",
+   "Test results against RTO",
+   "Runbooks"
+  ],
+  "questions": [
+   "What is the RTO for ServiceNow and what did the test achieve?",
+   "Which system failed last time?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "BCP",
+   "BKP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "The last test recovered ERP in 11 hours against an RTO of 4.",
+  "applicable": true,
+  "justification": "Needed to treat R-01, R-07, R-14",
+  "details": "The last test recovered ERP in 11 hours against an RTO of 4.",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "5.31",
+  "title": "Legal, statutory, regulatory and contractual requirements",
+  "theme": "Organizational",
+  "objective": "Know and meet the obligations that apply.",
+  "explanation": "Requirements differ by country, sector and contract. They must be identified, assigned and kept current.",
+  "guidance": [
+   "Build an obligations register",
+   "Name an owner per item",
+   "Review when law or contracts change"
+  ],
+  "measures": [
+   "Obligations register covering PDPL, NCA and client contracts",
+   "Legal update service"
+  ],
+  "evidenceExpected": [
+   "Register",
+   "Review records",
+   "Mapping to controls"
+  ],
+  "questions": [
+   "Which NCA document applies to this company, and why?",
+   "When was the register last updated?"
+  ],
+  "owner": "Legal Counsel",
+  "policies": [
+   "ISP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "The register was not updated after recent Saudi regulatory changes.",
+  "applicable": true,
+  "justification": "Needed to treat R-18",
+  "details": "The register was not updated after recent Saudi regulatory changes.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.32",
+  "title": "Intellectual property rights",
+  "theme": "Organizational",
+  "objective": "Respect licences and copyright and protect our own.",
+  "explanation": "Unlicensed software brings legal cost and often malware.",
+  "guidance": [
+   "Keep a licence register",
+   "Block unapproved software",
+   "Protect company material"
+  ],
+  "measures": [
+   "Licence reconciliation",
+   "Application control"
+  ],
+  "evidenceExpected": [
+   "Licence register",
+   "Reconciliation report"
+  ],
+  "questions": [
+   "Are you over-deployed on any product?",
+   "Who approves freeware?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "AUP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Licence reconciliation; Application control",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.33",
+  "title": "Protection of records",
+  "theme": "Organizational",
+  "objective": "Keep records complete, readable and available for as long as required.",
+  "explanation": "Records may be needed as proof years later. They need retention rules and protection from change.",
+  "guidance": [
+   "Create a retention schedule with Legal",
+   "Store in protected locations",
+   "Dispose on time"
+  ],
+  "measures": [
+   "Retention labels in Microsoft 365",
+   "Controlled archive"
+  ],
+  "evidenceExpected": [
+   "Retention schedule",
+   "Label configuration",
+   "Disposal records"
+  ],
+  "questions": [
+   "How long are HR files kept and why?",
+   "Can someone delete this record early?"
+  ],
+  "owner": "Legal Counsel",
+  "policies": [
+   "ICP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "A schedule exists; paper archives in Dammam are not covered.",
+  "applicable": true,
+  "justification": "Needed to treat R-28",
+  "details": "A schedule exists; paper archives in Dammam are not covered.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.34",
+  "title": "Privacy and protection of PII",
+  "theme": "Organizational",
+  "objective": "Protect personal data and meet privacy law.",
+  "explanation": "Employee and patient-related data carry legal duties, including the Saudi PDPL. Security is only one part of privacy.",
+  "guidance": [
+   "Record processing activities",
+   "Set a lawful basis",
+   "Handle requests and breaches"
+  ],
+  "measures": [
+   "Record of processing",
+   "Privacy notice",
+   "Breach notification procedure"
+  ],
+  "evidenceExpected": [
+   "Processing register",
+   "Impact assessments",
+   "Request log"
+  ],
+  "questions": [
+   "What personal data does this system hold?",
+   "How would you meet a 72-hour notice?"
+  ],
+  "owner": "Legal Counsel",
+  "policies": [
+   "ICP",
+   "IMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "The processing record covers HR but not healthcare support.",
+  "applicable": true,
+  "justification": "Needed to treat R-04, R-17",
+  "details": "The processing record covers HR but not healthcare support.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.35",
+  "title": "Independent review of information security",
+  "theme": "Organizational",
+  "objective": "Get an objective view of whether security is suitable and working.",
+  "explanation": "People do not see their own gaps. Reviews must be done by someone independent of the area.",
+  "guidance": [
+   "Plan reviews at intervals and after major change",
+   "Use independent reviewers",
+   "Report to management"
+  ],
+  "measures": [
+   "Internal audit programme",
+   "External assessment every two years"
+  ],
+  "evidenceExpected": [
+   "Review reports",
+   "Independence declarations",
+   "Management response"
+  ],
+  "questions": [
+   "Who reviewed the CISO's own processes?",
+   "What happened to the last recommendations?"
+  ],
+  "owner": "Internal Audit Manager",
+  "policies": [
+   "IAP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Internal audit programme; External assessment every two years",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.36",
+  "title": "Compliance with policies, rules and standards for information security",
+  "theme": "Organizational",
+  "objective": "Check that rules are really followed.",
+  "explanation": "A policy tells you what should happen. Compliance checks tell you what does.",
+  "guidance": [
+   "Have managers check their areas",
+   "Automate technical checks",
+   "Act on deviations"
+  ],
+  "measures": [
+   "Configuration compliance dashboard",
+   "Manager self-assessment"
+  ],
+  "evidenceExpected": [
+   "Compliance reports",
+   "Deviation tickets",
+   "Exception approvals"
+  ],
+  "questions": [
+   "How many devices fail the baseline today?",
+   "Who approved the exceptions?"
+  ],
+  "owner": "CISO",
+  "policies": [
+   "ISP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Technical checks run; managers do not self-assess.",
+  "applicable": true,
+  "justification": "Needed to treat R-18",
+  "details": "Technical checks run; managers do not self-assess.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "5.37",
+  "title": "Documented operating procedures",
+  "theme": "Organizational",
+  "objective": "Make sure important tasks are done correctly and the same way each time.",
+  "explanation": "When one engineer holds the knowledge, his resignation becomes an outage.",
+  "guidance": [
+   "List critical activities",
+   "Write short usable procedures",
+   "Keep them where people work"
+  ],
+  "measures": [
+   "Knowledge base in ServiceNow",
+   "Yearly walk-through"
+  ],
+  "evidenceExpected": [
+   "Procedures",
+   "Review dates",
+   "Observation notes"
+  ],
+  "questions": [
+   "Show me the restore procedure, then do it.",
+   "When was this last changed?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "CMP",
+   "BKP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Backup and patching are documented; firewall changes are not.",
+  "applicable": true,
+  "justification": "Needed to treat R-24, R-26",
+  "details": "Backup and patching are documented; firewall changes are not.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "6.1",
+  "title": "Screening",
+  "theme": "People",
+  "objective": "Check people before giving them trust.",
+  "explanation": "Checks should fit the role and the law, and continue where the role becomes more sensitive.",
+  "guidance": [
+   "Define checks per role risk",
+   "Complete before start",
+   "Apply to contractors"
+  ],
+  "measures": [
+   "Screening matrix",
+   "Agency contract clause"
+  ],
+  "evidenceExpected": [
+   "Screening records",
+   "Matrix",
+   "Contractor confirmations"
+  ],
+  "questions": [
+   "Was this administrator screened before day one?",
+   "What if a check comes back late?"
+  ],
+  "owner": "HR Director",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Screening matrix; Agency contract clause",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "6.2",
+  "title": "Terms and conditions of employment",
+  "theme": "People",
+  "objective": "Put security duties into the employment contract.",
+  "explanation": "Staff must know their duties before they get access, and that some continue after leaving.",
+  "guidance": [
+   "Add a security clause",
+   "Refer to the policies",
+   "Sign before access"
+  ],
+  "measures": [
+   "Contract template",
+   "Onboarding gate"
+  ],
+  "evidenceExpected": [
+   "Signed contracts",
+   "Template with clause"
+  ],
+  "questions": [
+   "Show the clause in this contract.",
+   "Do older contracts have it?"
+  ],
+  "owner": "HR Director",
+  "policies": [
+   "AUP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Contract template; Onboarding gate",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "6.3",
+  "title": "Information security awareness, education and training",
+  "theme": "People",
+  "objective": "Give people the knowledge their role needs.",
+  "explanation": "One yearly video for everyone is weak. Role-based content and measured results show value.",
+  "guidance": [
+   "Train on joining and yearly",
+   "Add role-specific modules",
+   "Measure behaviour"
+  ],
+  "measures": [
+   "Phishing simulations",
+   "Arabic and English modules",
+   "Administrator training"
+  ],
+  "evidenceExpected": [
+   "Completion records",
+   "Phishing results over time",
+   "Training content"
+  ],
+  "questions": [
+   "What was the click rate and what did you do next?",
+   "What extra training do admins get?"
+  ],
+  "owner": "HR Director",
+  "policies": [
+   "ISP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Completion is 78 percent; field teams in Jubail are at 52 percent.",
+  "applicable": true,
+  "justification": "Needed to treat R-02, R-22, R-27",
+  "details": "Completion is 78 percent; field teams in Jubail are at 52 percent.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "6.4",
+  "title": "Disciplinary process",
+  "theme": "People",
+  "objective": "Deal with violations fairly and predictably.",
+  "explanation": "A known, fair process deters abuse and protects the company legally.",
+  "guidance": [
+   "Agree the process with Legal",
+   "Grade by severity and intent",
+   "Communicate it"
+  ],
+  "measures": [
+   "Disciplinary matrix",
+   "HR and Security joint review"
+  ],
+  "evidenceExpected": [
+   "Process document",
+   "Anonymised case log"
+  ],
+  "questions": [
+   "How do you treat a first mistake compared with intent?",
+   "Has it been used?"
+  ],
+  "owner": "HR Director",
+  "policies": [
+   "AUP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Disciplinary matrix; HR and Security joint review",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "6.5",
+  "title": "Responsibilities after termination or change of employment",
+  "theme": "People",
+  "objective": "Protect the company when people leave or move.",
+  "explanation": "Some duties, such as confidentiality, continue. Access from the old role must not.",
+  "guidance": [
+   "Notify IT on the same day",
+   "Remind leavers of continuing duties",
+   "Treat moves like leave and join"
+  ],
+  "measures": [
+   "Leaver workflow",
+   "Exit interview checklist"
+  ],
+  "evidenceExpected": [
+   "Leaver tickets with times",
+   "Exit forms"
+  ],
+  "questions": [
+   "How long between last day and disabled account?",
+   "What happens on an internal move?"
+  ],
+  "owner": "HR Director",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Average delay from HR notice to IT is four days.",
+  "applicable": true,
+  "justification": "Needed to treat R-11, R-13",
+  "details": "Average delay from HR notice to IT is four days.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "6.6",
+  "title": "Confidentiality or non-disclosure agreements",
+  "theme": "People",
+  "objective": "Make confidentiality duties legally binding.",
+  "explanation": "Agreements should match the information and the party, and be reviewed.",
+  "guidance": [
+   "Keep templates",
+   "Sign before sharing",
+   "Track expiry"
+  ],
+  "measures": [
+   "NDA register",
+   "Supplier NDA template"
+  ],
+  "evidenceExpected": [
+   "Signed NDAs",
+   "Register"
+  ],
+  "questions": [
+   "Was the NDA signed before the data was shared?",
+   "When does it end?"
+  ],
+  "owner": "Legal Counsel",
+  "policies": [
+   "SSP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-11",
+  "details": "NDA register; Supplier NDA template",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "6.7",
+  "title": "Remote working",
+  "theme": "People",
+  "objective": "Protect information used outside the office.",
+  "explanation": "Home networks, shared rooms and lost devices change the risk.",
+  "guidance": [
+   "Set conditions for remote work",
+   "Require managed devices",
+   "Secure the connection"
+  ],
+  "measures": [
+   "VPN with MFA",
+   "Device compliance in Conditional Access"
+  ],
+  "evidenceExpected": [
+   "Policy",
+   "Compliance report",
+   "Connection logs"
+  ],
+  "questions": [
+   "Can I log in from a personal laptop?",
+   "How do you handle work in public places?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "AUP",
+   "ACP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "VPN with MFA; Device compliance in Conditional Access",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "6.8",
+  "title": "Information security event reporting",
+  "theme": "People",
+  "objective": "Make it easy to report something suspicious quickly.",
+  "explanation": "People report when it is simple and nobody is blamed.",
+  "guidance": [
+   "Provide one channel",
+   "Promise no blame for honest mistakes",
+   "Thank and follow up"
+  ],
+  "measures": [
+   "Report button in Outlook",
+   "Hotline"
+  ],
+  "evidenceExpected": [
+   "Report statistics",
+   "User guidance",
+   "Response times"
+  ],
+  "questions": [
+   "How would you report a strange e-mail?",
+   "How many reports came from Operations?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "IMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Few reports come from branches; staff there did not know the hotline.",
+  "applicable": true,
+  "justification": "Needed to treat R-27",
+  "details": "Few reports come from branches; staff there did not know the hotline.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.1",
+  "title": "Physical security perimeters",
+  "theme": "Physical",
+  "objective": "Define and protect the boundary around sensitive areas.",
+  "explanation": "A perimeter is only as strong as its weakest door, ceiling or loading bay.",
+  "guidance": [
+   "Map areas and set zones",
+   "Match strength to risk",
+   "Test alarms"
+  ],
+  "measures": [
+   "Zoned floor plan",
+   "Reinforced data centre door"
+  ],
+  "evidenceExpected": [
+   "Floor plans",
+   "Inspection records",
+   "Alarm tests"
+  ],
+  "questions": [
+   "Show me the zone map.",
+   "Is the wall full height above the ceiling?"
+  ],
+  "owner": "Facilities Manager",
+  "policies": [
+   "ISP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Zoned floor plan; Reinforced data centre door",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.2",
+  "title": "Physical entry",
+  "theme": "Physical",
+  "objective": "Let in only authorised people.",
+  "explanation": "Entry control must cover staff, visitors and deliveries, and leave a record.",
+  "guidance": [
+   "Issue badges by role",
+   "Escort visitors",
+   "Review logs and rights"
+  ],
+  "measures": [
+   "Access control system",
+   "Visitor register"
+  ],
+  "evidenceExpected": [
+   "Badge access list",
+   "Visitor log",
+   "Review records"
+  ],
+  "questions": [
+   "Who can enter the data centre and who approved each?",
+   "Are leavers' badges disabled?"
+  ],
+  "owner": "Facilities Manager",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Data centre badge rights have not been reviewed for a year.",
+  "applicable": true,
+  "justification": "Needed to treat R-21",
+  "details": "Data centre badge rights have not been reviewed for a year.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.3",
+  "title": "Securing offices, rooms and facilities",
+  "theme": "Physical",
+  "objective": "Protect rooms where sensitive work happens.",
+  "explanation": "HR and Finance rooms often hold more sensitive paper than the server room.",
+  "guidance": [
+   "Identify sensitive rooms",
+   "Lock when empty",
+   "Avoid signs that advertise content"
+  ],
+  "measures": [
+   "Room locks",
+   "Discreet signage"
+  ],
+  "evidenceExpected": [
+   "Inspection checklist",
+   "Key register"
+  ],
+  "questions": [
+   "Who holds keys to the HR archive?",
+   "What did your last walk-round find?"
+  ],
+  "owner": "Facilities Manager",
+  "policies": [
+   "ISP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-28",
+  "details": "Room locks; Discreet signage",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.4",
+  "title": "Physical security monitoring",
+  "theme": "Physical",
+  "objective": "Detect unauthorised physical access.",
+  "explanation": "Cameras that nobody checks and that do not record are decoration.",
+  "guidance": [
+   "Cover entry points",
+   "Set retention with Legal",
+   "Test recording"
+  ],
+  "measures": [
+   "CCTV",
+   "Intrusion alarm to security desk"
+  ],
+  "evidenceExpected": [
+   "Coverage map",
+   "Test records",
+   "Retention settings"
+  ],
+  "questions": [
+   "Show footage from ten days ago.",
+   "Who may view it?"
+  ],
+  "owner": "Facilities Manager",
+  "policies": [
+   "LMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-21",
+  "details": "CCTV; Intrusion alarm to security desk",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "7.5",
+  "title": "Protecting against physical and environmental threats",
+  "theme": "Physical",
+  "objective": "Reduce damage from fire, flood, heat and similar events.",
+  "explanation": "In the Gulf, heat, dust and cooling failure matter as much as fire.",
+  "guidance": [
+   "Assess site threats",
+   "Install suitable protection",
+   "Maintain and test"
+  ],
+  "measures": [
+   "Fire suppression",
+   "Temperature and leak sensors"
+  ],
+  "evidenceExpected": [
+   "Site assessment",
+   "Maintenance certificates",
+   "Sensor logs"
+  ],
+  "questions": [
+   "What happens if cooling fails at midnight?",
+   "When was suppression last serviced?"
+  ],
+  "owner": "Facilities Manager",
+  "policies": [
+   "BCP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-20",
+  "details": "Fire suppression; Temperature and leak sensors",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.6",
+  "title": "Working in secure areas",
+  "theme": "Physical",
+  "objective": "Control what people do inside secure areas.",
+  "explanation": "Getting in is one control. Behaviour inside is another: no lone work by vendors, no photos.",
+  "guidance": [
+   "Write simple rules",
+   "Supervise third parties",
+   "Display the rules"
+  ],
+  "measures": [
+   "Secure area rules",
+   "Escort log"
+  ],
+  "evidenceExpected": [
+   "Rules",
+   "Escort records",
+   "Observation"
+  ],
+  "questions": [
+   "Was the vendor alone here yesterday?",
+   "Are phones allowed?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "ISP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Rules exist for Riyadh only.",
+  "applicable": true,
+  "justification": "Needed to treat R-21",
+  "details": "Rules exist for Riyadh only.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.7",
+  "title": "Clear desk and clear screen",
+  "theme": "Physical",
+  "objective": "Keep information from being seen or taken when people step away.",
+  "explanation": "It is a cheap control that shows real security culture.",
+  "guidance": [
+   "Set the rule",
+   "Auto-lock screens",
+   "Walk the floor"
+  ],
+  "measures": [
+   "Five-minute lock policy",
+   "Locked print release"
+  ],
+  "evidenceExpected": [
+   "Lock policy export",
+   "Walk-round results"
+  ],
+  "questions": [
+   "What did the last floor walk find?",
+   "Are printouts left overnight?"
+  ],
+  "owner": "Department Managers",
+  "policies": [
+   "AUP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Screen lock is enforced; desk checks are not done in branches.",
+  "applicable": true,
+  "justification": "Needed to treat R-28",
+  "details": "Screen lock is enforced; desk checks are not done in branches.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.8",
+  "title": "Equipment siting and protection",
+  "theme": "Physical",
+  "objective": "Place equipment to reduce damage and unwanted access.",
+  "explanation": "A network switch under a coffee counter is a risk that nobody recorded.",
+  "guidance": [
+   "Site equipment away from public areas",
+   "Protect branch cabinets",
+   "Consider heat and dust"
+  ],
+  "measures": [
+   "Locked cabinets",
+   "Site survey"
+  ],
+  "evidenceExpected": [
+   "Survey reports",
+   "Photos with dates"
+  ],
+  "questions": [
+   "Who can open this cabinet?",
+   "Is any equipment in a public area?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "AMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Locked cabinets; Site survey",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.9",
+  "title": "Security of assets off-premises",
+  "theme": "Physical",
+  "objective": "Protect devices and media outside company sites.",
+  "explanation": "Laptops in cars and tools at client sites need rules and technical protection.",
+  "guidance": [
+   "Authorise removal",
+   "Encrypt",
+   "Tell staff what to do if lost"
+  ],
+  "measures": [
+   "Full disk encryption",
+   "Remote wipe"
+  ],
+  "evidenceExpected": [
+   "Encryption report",
+   "Removal authorisations",
+   "Loss reports"
+  ],
+  "questions": [
+   "What share of laptops is encrypted?",
+   "Show the last lost device record."
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "AMP",
+   "AUP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Encryption is confirmed on 91 percent of laptops.",
+  "applicable": true,
+  "justification": "Needed to treat R-05",
+  "details": "Encryption is confirmed on 91 percent of laptops.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.10",
+  "title": "Storage media",
+  "theme": "Physical",
+  "objective": "Manage media from purchase to disposal.",
+  "explanation": "USB drives, backup tapes and disks carry data out of controlled systems.",
+  "guidance": [
+   "Restrict removable media",
+   "Encrypt",
+   "Track sensitive media"
+  ],
+  "measures": [
+   "USB blocking with exceptions",
+   "Media register"
+  ],
+  "evidenceExpected": [
+   "Policy export",
+   "Exception list",
+   "Register"
+  ],
+  "questions": [
+   "Who may use USB drives and why?",
+   "Where are the backup tapes?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "AMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "USB blocking with exceptions; Media register",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.11",
+  "title": "Supporting utilities",
+  "theme": "Physical",
+  "objective": "Keep power, cooling and connectivity working.",
+  "explanation": "Utilities fail. Capacity, testing and alternatives decide whether that matters.",
+  "guidance": [
+   "Size UPS and generator",
+   "Test under load",
+   "Add diverse links"
+  ],
+  "measures": [
+   "UPS and generator",
+   "Dual internet links"
+  ],
+  "evidenceExpected": [
+   "Load test records",
+   "Maintenance logs"
+  ],
+  "questions": [
+   "When was the generator last run under load?",
+   "How long does the UPS last?"
+  ],
+  "owner": "Facilities Manager",
+  "policies": [
+   "BCP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-20",
+  "details": "UPS and generator; Dual internet links",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.12",
+  "title": "Cabling security",
+  "theme": "Physical",
+  "objective": "Protect cables from damage and interception.",
+  "explanation": "A cut or tapped cable is simple and hard to see.",
+  "guidance": [
+   "Route in protected paths",
+   "Separate power and data",
+   "Label and inspect"
+  ],
+  "measures": [
+   "Locked risers",
+   "Cable plan"
+  ],
+  "evidenceExpected": [
+   "Cable plan",
+   "Inspection records"
+  ],
+  "questions": [
+   "Who can enter the riser?",
+   "Is the plan current?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "AMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Locked risers; Cable plan",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.13",
+  "title": "Equipment maintenance",
+  "theme": "Physical",
+  "objective": "Keep equipment reliable and safe during servicing.",
+  "explanation": "Maintenance visitors may see data and introduce faults.",
+  "guidance": [
+   "Follow maker schedules",
+   "Supervise visitors",
+   "Check before return to use"
+  ],
+  "measures": [
+   "Maintenance plan",
+   "Visitor supervision"
+  ],
+  "evidenceExpected": [
+   "Service records",
+   "Supervision log"
+  ],
+  "questions": [
+   "Which equipment is overdue?",
+   "What happens to data on a repaired disk?"
+  ],
+  "owner": "Facilities Manager",
+  "policies": [
+   "AMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-20",
+  "details": "Maintenance plan; Visitor supervision",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "7.14",
+  "title": "Secure disposal or re-use of equipment",
+  "theme": "Physical",
+  "objective": "Remove data before equipment leaves control or changes hands.",
+  "explanation": "Deleted files are recoverable. Disposal needs proof, item by item.",
+  "guidance": [
+   "Sanitise by approved method",
+   "Get certificates with serial numbers",
+   "Reconcile to register"
+  ],
+  "measures": [
+   "Certified wiping",
+   "Contracted destruction"
+  ],
+  "evidenceExpected": [
+   "Destruction certificates",
+   "Reconciliation"
+  ],
+  "questions": [
+   "Match this certificate to your asset list.",
+   "Who checked the vendor?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "AMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Certificates do not list serial numbers.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Certificates do not list serial numbers.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.1",
+  "title": "User endpoint devices",
+  "theme": "Technological",
+  "objective": "Protect information on laptops, phones and tablets.",
+  "explanation": "The endpoint is where people, data and attackers meet.",
+  "guidance": [
+   "Enrol all devices",
+   "Apply a baseline",
+   "Define rules for personal devices"
+  ],
+  "measures": [
+   "Intune enrolment",
+   "EDR agent",
+   "Compliance policy"
+  ],
+  "evidenceExpected": [
+   "Enrolment and compliance report",
+   "Baseline",
+   "Exceptions"
+  ],
+  "questions": [
+   "How many devices have no EDR agent?",
+   "What can a personal phone reach?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "AUP",
+   "AMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "64 endpoints have no EDR agent.",
+  "applicable": true,
+  "justification": "Needed to treat R-05",
+  "details": "64 endpoints have no EDR agent.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.2",
+  "title": "Privileged access rights",
+  "theme": "Technological",
+  "objective": "Limit and watch powerful accounts.",
+  "explanation": "One stolen administrator account can defeat most other controls.",
+  "guidance": [
+   "Separate admin accounts",
+   "Give rights only when needed",
+   "Review and log use"
+  ],
+  "measures": [
+   "Entra PIM",
+   "Privileged workstations",
+   "Monthly review"
+  ],
+  "evidenceExpected": [
+   "Privileged account list",
+   "PIM logs",
+   "Review records"
+  ],
+  "questions": [
+   "How many Global Administrators exist and why?",
+   "Show approval for this activation."
+  ],
+  "owner": "IAM Lead",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Nine standing Global Administrators against a target of four.",
+  "applicable": true,
+  "justification": "Needed to treat R-03",
+  "details": "Nine standing Global Administrators against a target of four.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.3",
+  "title": "Information access restriction",
+  "theme": "Technological",
+  "objective": "Restrict access to information as the policy says.",
+  "explanation": "Access control is a rule until the system enforces it.",
+  "guidance": [
+   "Configure permissions from roles",
+   "Avoid open shares",
+   "Test as a normal user"
+  ],
+  "measures": [
+   "Group-based permissions",
+   "Open share scan"
+  ],
+  "evidenceExpected": [
+   "Permission exports",
+   "Scan results",
+   "Test records"
+  ],
+  "questions": [
+   "Which folders are open to Everyone?",
+   "Who approved this group's members?"
+  ],
+  "owner": "IAM Lead",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Legacy file shares still allow broad access.",
+  "applicable": true,
+  "justification": "Needed to treat R-10, R-12",
+  "details": "Legacy file shares still allow broad access.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.4",
+  "title": "Access to source code",
+  "theme": "Technological",
+  "objective": "Control who can read and change code, scripts and build tools.",
+  "explanation": "GISC writes integration scripts. A changed script can do as much harm as a hacked server.",
+  "guidance": [
+   "Keep code in a repository",
+   "Limit write access",
+   "Require review"
+  ],
+  "measures": [
+   "Azure DevOps with branch protection",
+   "Secret scanning"
+  ],
+  "evidenceExpected": [
+   "Access list",
+   "Pull request history"
+  ],
+  "questions": [
+   "Who can change production scripts without review?",
+   "Are secrets in the code?"
+  ],
+  "owner": "Development Lead",
+  "policies": [
+   "ACP",
+   "CMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-25",
+  "details": "Azure DevOps with branch protection; Secret scanning",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.5",
+  "title": "Secure authentication",
+  "theme": "Technological",
+  "objective": "Prove identity with a strength that fits the risk.",
+  "explanation": "MFA stops most password attacks, unless legacy protocols or exceptions bypass it.",
+  "guidance": [
+   "Require MFA",
+   "Block legacy authentication",
+   "Manage exceptions with expiry"
+  ],
+  "measures": [
+   "Conditional Access",
+   "Phishing-resistant methods for admins"
+  ],
+  "evidenceExpected": [
+   "Policy export",
+   "MFA coverage report",
+   "Exception register"
+  ],
+  "questions": [
+   "How many accounts are excluded from MFA?",
+   "Can you log in with only a password?"
+  ],
+  "owner": "IAM Lead",
+  "policies": [
+   "AUTH"
+  ],
+  "status": "Partially Implemented",
+  "gap": "MFA covers 88 percent of users; 37 exclusions have no expiry.",
+  "applicable": true,
+  "justification": "Needed to treat R-02, R-09",
+  "details": "MFA covers 88 percent of users; 37 exclusions have no expiry.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.6",
+  "title": "Capacity management",
+  "theme": "Technological",
+  "objective": "Have enough capacity before it runs out.",
+  "explanation": "Full disks stop logs, backups and business.",
+  "guidance": [
+   "Monitor use",
+   "Set thresholds",
+   "Forecast"
+  ],
+  "measures": [
+   "Capacity dashboard",
+   "Alerts at 80 percent"
+  ],
+  "evidenceExpected": [
+   "Reports",
+   "Alert tickets",
+   "Forecast"
+  ],
+  "questions": [
+   "Which system will run out first?",
+   "Did a capacity problem cause any outage?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "LMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Capacity dashboard; Alerts at 80 percent",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.7",
+  "title": "Protection against malware",
+  "theme": "Technological",
+  "objective": "Prevent, detect and recover from malware.",
+  "explanation": "Tools matter, but so do user awareness and fast isolation.",
+  "guidance": [
+   "Deploy EDR everywhere",
+   "Block risky files and macros",
+   "Practise isolation"
+  ],
+  "measures": [
+   "EDR",
+   "E-mail filtering",
+   "Macro blocking"
+  ],
+  "evidenceExpected": [
+   "Coverage report",
+   "Detection records",
+   "Exercise"
+  ],
+  "questions": [
+   "Which servers are excluded and why?",
+   "How fast can you isolate a device?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "VMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Three legacy servers cannot run the EDR agent.",
+  "applicable": true,
+  "justification": "Needed to treat R-01, R-16",
+  "details": "Three legacy servers cannot run the EDR agent.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.8",
+  "title": "Management of technical vulnerabilities",
+  "theme": "Technological",
+  "objective": "Find and fix weaknesses before they are used.",
+  "explanation": "Scanning is easy. Ownership, priority and on-time closure are the control.",
+  "guidance": [
+   "Scan regularly",
+   "Set deadlines by risk",
+   "Track exceptions"
+  ],
+  "measures": [
+   "Authenticated scans",
+   "Patch deadlines",
+   "Weekly review"
+  ],
+  "evidenceExpected": [
+   "Scan reports over time",
+   "Patch records",
+   "Exceptions"
+  ],
+  "questions": [
+   "Show three critical items from detection to closure.",
+   "What is overdue?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "VMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "31 percent of critical items exceed the 14-day deadline.",
+  "applicable": true,
+  "justification": "Needed to treat R-06, R-16, R-23",
+  "details": "31 percent of critical items exceed the 14-day deadline.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.9",
+  "title": "Configuration management",
+  "theme": "Technological",
+  "objective": "Set secure configurations and keep them that way.",
+  "explanation": "Systems drift. A baseline is only useful when you compare against it.",
+  "guidance": [
+   "Define baselines",
+   "Build from templates",
+   "Detect drift"
+  ],
+  "measures": [
+   "CIS-based baselines",
+   "Azure Policy",
+   "Drift alerts"
+  ],
+  "evidenceExpected": [
+   "Baselines",
+   "Drift reports",
+   "Approved deviations"
+  ],
+  "questions": [
+   "Which baseline applies to this server?",
+   "When did it last drift?"
+  ],
+  "owner": "Cloud Architect",
+  "policies": [
+   "CMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "There are no baselines for network devices.",
+  "applicable": true,
+  "justification": "Needed to treat R-06, R-12",
+  "details": "There are no baselines for network devices.",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "8.10",
+  "title": "Information deletion",
+  "theme": "Technological",
+  "objective": "Delete information when it is no longer needed.",
+  "explanation": "Data you no longer hold cannot leak. Privacy law also limits keeping it.",
+  "guidance": [
+   "Link to the retention schedule",
+   "Automate",
+   "Keep proof"
+  ],
+  "measures": [
+   "Retention policies",
+   "Supplier deletion confirmation"
+  ],
+  "evidenceExpected": [
+   "Deletion logs",
+   "Policy configuration"
+  ],
+  "questions": [
+   "Show something deleted under the schedule.",
+   "How do suppliers prove deletion?"
+  ],
+  "owner": "Legal Counsel",
+  "policies": [
+   "ICP"
+  ],
+  "status": "Not Implemented",
+  "gap": "The schedule exists but nothing is deleted under it.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "The schedule exists but nothing is deleted under it.",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "8.11",
+  "title": "Data masking",
+  "theme": "Technological",
+  "objective": "Hide sensitive data from people who do not need to see it.",
+  "explanation": "Masking and pseudonymisation let teams work without full personal data.",
+  "guidance": [
+   "Find where full data is not needed",
+   "Choose a method",
+   "Test that it cannot be reversed"
+  ],
+  "measures": [
+   "Dynamic masking",
+   "Masked test data"
+  ],
+  "evidenceExpected": [
+   "Rules",
+   "Sample screens",
+   "Test results"
+  ],
+  "questions": [
+   "Does support staff need the full ID number?",
+   "Why is this control excluded?"
+  ],
+  "owner": "Development Lead",
+  "policies": [
+   "ICP"
+  ],
+  "status": "Not Applicable",
+  "gap": "",
+  "applicable": false,
+  "justification": "Not required",
+  "details": "",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "8.12",
+  "title": "Data leakage prevention",
+  "theme": "Technological",
+  "objective": "Detect and stop unauthorised disclosure.",
+  "explanation": "DLP works only when information is labelled and alerts are handled.",
+  "guidance": [
+   "Start with the most sensitive data",
+   "Run in audit mode",
+   "Tune then block"
+  ],
+  "measures": [
+   "Purview DLP",
+   "USB control"
+  ],
+  "evidenceExpected": [
+   "Policy",
+   "Alert handling records",
+   "Tuning log"
+  ],
+  "questions": [
+   "What was the last true alert?",
+   "Who reviews alerts daily?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "ICP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Policies run in audit mode only.",
+  "applicable": true,
+  "justification": "Needed to treat R-04, R-11",
+  "details": "Policies run in audit mode only.",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "8.13",
+  "title": "Information backup",
+  "theme": "Technological",
+  "objective": "Recover information and systems after loss.",
+  "explanation": "A backup job that says success is not proof. A restore is.",
+  "guidance": [
+   "Set schedule from RPO",
+   "Keep offline or immutable copy",
+   "Test restores"
+  ],
+  "measures": [
+   "Immutable copy",
+   "Quarterly restore test"
+  ],
+  "evidenceExpected": [
+   "Job reports",
+   "Restore test records",
+   "Configuration"
+  ],
+  "questions": [
+   "Show the last full restore and its time.",
+   "Could ransomware delete the backups?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "BKP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Jobs run daily; the last full restore test was 11 months ago.",
+  "applicable": true,
+  "justification": "Needed to treat R-01, R-07, R-29",
+  "details": "Jobs run daily; the last full restore test was 11 months ago.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.14",
+  "title": "Redundancy of information processing facilities",
+  "theme": "Technological",
+  "objective": "Meet availability needs by avoiding single points of failure.",
+  "explanation": "Redundancy that has never failed over is a guess.",
+  "guidance": [
+   "Find single points of failure",
+   "Add redundancy where justified",
+   "Test failover"
+  ],
+  "measures": [
+   "VMware HA",
+   "Firewall pair",
+   "Second site"
+  ],
+  "evidenceExpected": [
+   "Design",
+   "Failover tests"
+  ],
+  "questions": [
+   "When did you last fail over the firewall?",
+   "What has no spare?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "BCP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-14",
+  "details": "VMware HA; Firewall pair; Second site",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.15",
+  "title": "Logging",
+  "theme": "Technological",
+  "objective": "Record events so that you can investigate.",
+  "explanation": "Logs must be complete, protected and kept long enough to be useful.",
+  "guidance": [
+   "Decide what to log",
+   "Centralise",
+   "Protect from administrators"
+  ],
+  "measures": [
+   "SIEM collection",
+   "Read-only log storage"
+  ],
+  "evidenceExpected": [
+   "Log source list",
+   "Retention setting",
+   "Access list"
+  ],
+  "questions": [
+   "Can an administrator delete his own logs?",
+   "Which critical system is not logging?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "LMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "ERP logs are not sent to the SIEM.",
+  "applicable": true,
+  "justification": "Needed to treat R-03, R-15",
+  "details": "ERP logs are not sent to the SIEM.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.16",
+  "title": "Monitoring activities",
+  "theme": "Technological",
+  "objective": "Notice unusual behaviour and act.",
+  "explanation": "Collecting logs is not monitoring. Someone must look and respond.",
+  "guidance": [
+   "Define use cases",
+   "Set response times",
+   "Review quality"
+  ],
+  "measures": [
+   "Detection rules",
+   "SOC shifts"
+  ],
+  "evidenceExpected": [
+   "Alert records",
+   "Use case list",
+   "Response metrics"
+  ],
+  "questions": [
+   "Show an alert from last week from start to finish.",
+   "What is not monitored at night?"
+  ],
+  "owner": "SOC Lead",
+  "policies": [
+   "LMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "There is no monitoring from midnight to 6 a.m.",
+  "applicable": true,
+  "justification": "Needed to treat R-09, R-11, R-15",
+  "details": "There is no monitoring from midnight to 6 a.m.",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "8.17",
+  "title": "Clock synchronization",
+  "theme": "Technological",
+  "objective": "Make times agree so that events can be compared.",
+  "explanation": "A five-minute difference can ruin an investigation.",
+  "guidance": [
+   "Choose reference sources",
+   "Point all systems to them",
+   "Monitor drift"
+  ],
+  "measures": [
+   "Two NTP sources",
+   "Drift alert"
+  ],
+  "evidenceExpected": [
+   "NTP configuration",
+   "Drift check"
+  ],
+  "questions": [
+   "Compare the time on these three systems.",
+   "What is the reference?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "LMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Two NTP sources; Drift alert",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.18",
+  "title": "Use of privileged utility programs",
+  "theme": "Technological",
+  "objective": "Restrict tools that can bypass controls.",
+  "explanation": "Tools for password reset, disk editing or remote execution are useful to attackers too.",
+  "guidance": [
+   "List them",
+   "Limit and log use",
+   "Remove when not needed"
+  ],
+  "measures": [
+   "Application control",
+   "Use log"
+  ],
+  "evidenceExpected": [
+   "Approved list",
+   "Logs"
+  ],
+  "questions": [
+   "Who may use PsExec here?",
+   "Show its use last month."
+  ],
+  "owner": "IAM Lead",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Usage is not logged.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Usage is not logged.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.19",
+  "title": "Installation of software on operational systems",
+  "theme": "Technological",
+  "objective": "Control what is installed on live systems.",
+  "explanation": "Unapproved software brings instability, licence cost and malware.",
+  "guidance": [
+   "Restrict install rights",
+   "Use approved sources",
+   "Record installs"
+  ],
+  "measures": [
+   "Software centre",
+   "No local admin rights"
+  ],
+  "evidenceExpected": [
+   "Approved list",
+   "Local admin report"
+  ],
+  "questions": [
+   "How many users are local administrators?",
+   "How do you roll back?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "CMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Software centre; No local admin rights",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.20",
+  "title": "Networks security",
+  "theme": "Technological",
+  "objective": "Protect networks and the devices that run them.",
+  "explanation": "Firewall rules pile up. Management interfaces are favourite targets.",
+  "guidance": [
+   "Harden devices",
+   "Review rules",
+   "Protect management access"
+  ],
+  "measures": [
+   "FortiGate baseline",
+   "Rule review twice a year"
+  ],
+  "evidenceExpected": [
+   "Rule review records",
+   "Diagrams",
+   "Configuration backup"
+  ],
+  "questions": [
+   "Who asked for this any-any rule?",
+   "Is the management page reachable from the internet?"
+  ],
+  "owner": "Network Manager",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "The last firewall rule review was 15 months ago.",
+  "applicable": true,
+  "justification": "Needed to treat R-06, R-19",
+  "details": "The last firewall rule review was 15 months ago.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.21",
+  "title": "Security of network services",
+  "theme": "Technological",
+  "objective": "Agree and monitor security of network services.",
+  "explanation": "Internet, SD-WAN and VPN services need stated security features and levels.",
+  "guidance": [
+   "Define requirements",
+   "Put into contracts",
+   "Monitor"
+  ],
+  "measures": [
+   "Carrier SLA",
+   "VPN standard"
+  ],
+  "evidenceExpected": [
+   "Agreements",
+   "Service reports"
+  ],
+  "questions": [
+   "What security does the carrier provide?",
+   "Who checks it?"
+  ],
+  "owner": "Network Manager",
+  "policies": [
+   "SSP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Carrier SLA; VPN standard",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.22",
+  "title": "Segregation of networks",
+  "theme": "Technological",
+  "objective": "Limit how far an attacker can move.",
+  "explanation": "A flat network turns one infected laptop into a company-wide event.",
+  "guidance": [
+   "Group by trust and need",
+   "Filter between groups",
+   "Test"
+  ],
+  "measures": [
+   "VLANs with firewall between",
+   "Guest network separate"
+  ],
+  "evidenceExpected": [
+   "Diagram",
+   "Rules",
+   "Segmentation test"
+  ],
+  "questions": [
+   "Can a guest reach a server?",
+   "Is facilities equipment on the office network?"
+  ],
+  "owner": "Network Manager",
+  "policies": [
+   "ACP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Building management systems share the office network in Khobar.",
+  "applicable": true,
+  "justification": "Needed to treat R-01, R-16, R-19, R-30",
+  "details": "Building management systems share the office network in Khobar.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.23",
+  "title": "Web filtering",
+  "theme": "Technological",
+  "objective": "Reduce exposure to harmful websites.",
+  "explanation": "Filtering blocks known bad sites and supports acceptable use.",
+  "guidance": [
+   "Set categories",
+   "Apply off-network too",
+   "Manage exceptions"
+  ],
+  "measures": [
+   "FortiGate filter",
+   "Endpoint filter"
+  ],
+  "evidenceExpected": [
+   "Policy",
+   "Block reports",
+   "Exceptions"
+  ],
+  "questions": [
+   "Does it work at home?",
+   "Who approves unblocking?"
+  ],
+  "owner": "Network Manager",
+  "policies": [
+   "AUP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-30",
+  "details": "FortiGate filter; Endpoint filter",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "8.24",
+  "title": "Use of cryptography",
+  "theme": "Technological",
+  "objective": "Use encryption properly, including keys.",
+  "explanation": "Strong encryption with badly kept keys gives false comfort.",
+  "guidance": [
+   "Set approved algorithms",
+   "Manage key life",
+   "Record certificates"
+  ],
+  "measures": [
+   "Azure Key Vault",
+   "Certificate register"
+  ],
+  "evidenceExpected": [
+   "Crypto rules",
+   "Key inventory",
+   "Expiry alerts"
+  ],
+  "questions": [
+   "Who can read this key?",
+   "Did a certificate ever expire by surprise?"
+  ],
+  "owner": "Cloud Architect",
+  "policies": [
+   "ICP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "There is no certificate register for on-premises systems.",
+  "applicable": true,
+  "justification": "Needed to treat R-05",
+  "details": "There is no certificate register for on-premises systems.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.25",
+  "title": "Secure development life cycle",
+  "theme": "Technological",
+  "objective": "Build security into development.",
+  "explanation": "Small integration projects need simple rules as much as large products.",
+  "guidance": [
+   "Define rules per stage",
+   "Train developers",
+   "Check at release"
+  ],
+  "measures": [
+   "Secure development checklist",
+   "Pipeline checks"
+  ],
+  "evidenceExpected": [
+   "Checklist",
+   "Pipeline results"
+  ],
+  "questions": [
+   "Show security steps for the last release.",
+   "Who can skip them?"
+  ],
+  "owner": "Development Lead",
+  "policies": [
+   "CMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Checks are manual and not recorded.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Checks are manual and not recorded.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.26",
+  "title": "Application security requirements",
+  "theme": "Technological",
+  "objective": "Define security needs before building or buying.",
+  "explanation": "Requirements missed at purchase become expensive changes later.",
+  "guidance": [
+   "Write requirements from risk",
+   "Include in tenders",
+   "Verify before acceptance"
+  ],
+  "measures": [
+   "Requirement template",
+   "Tender annex"
+  ],
+  "evidenceExpected": [
+   "Requirements",
+   "Acceptance results"
+  ],
+  "questions": [
+   "What were the security requirements for ServiceNow?",
+   "Were they tested?"
+  ],
+  "owner": "Development Lead",
+  "policies": [
+   "CMP",
+   "SSP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "The template is not used in purchases.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "The template is not used in purchases.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.27",
+  "title": "Secure system architecture and engineering principles",
+  "theme": "Technological",
+  "objective": "Design systems on sound security principles.",
+  "explanation": "Defence in depth, least privilege and secure defaults should be written and applied.",
+  "guidance": [
+   "Agree principles",
+   "Review designs",
+   "Update"
+  ],
+  "measures": [
+   "Architecture review board",
+   "Reference designs"
+  ],
+  "evidenceExpected": [
+   "Principles",
+   "Review records"
+  ],
+  "questions": [
+   "Show a design you rejected.",
+   "How do you apply zero trust here?"
+  ],
+  "owner": "Cloud Architect",
+  "policies": [
+   "CMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Architecture review board; Reference designs",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.28",
+  "title": "Secure coding",
+  "theme": "Technological",
+  "objective": "Write code that avoids common weaknesses.",
+  "explanation": "Scripts with hard-coded passwords are a frequent finding.",
+  "guidance": [
+   "Set coding rules",
+   "Review code",
+   "Scan"
+  ],
+  "measures": [
+   "Secret scanning",
+   "Peer review"
+  ],
+  "evidenceExpected": [
+   "Coding standard",
+   "Scan results",
+   "Reviews"
+  ],
+  "questions": [
+   "Any passwords found in code this year?",
+   "Who reviews the reviewer?"
+  ],
+  "owner": "Development Lead",
+  "policies": [
+   "CMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Needed to treat R-25",
+  "details": "Secret scanning; Peer review",
+  "comments": [],
+  "isNew": true
+ },
+ {
+  "id": "8.29",
+  "title": "Security testing in development and acceptance",
+  "theme": "Technological",
+  "objective": "Test security before go-live.",
+  "explanation": "Functional tests show it works. Security tests show it cannot be misused.",
+  "guidance": [
+   "Plan tests by risk",
+   "Fix before release",
+   "Retest"
+  ],
+  "measures": [
+   "Vulnerability scan at release",
+   "Penetration test for exposed systems"
+  ],
+  "evidenceExpected": [
+   "Test reports",
+   "Fix records",
+   "Sign-off"
+  ],
+  "questions": [
+   "What was open when this went live?",
+   "Who accepted it?"
+  ],
+  "owner": "Development Lead",
+  "policies": [
+   "CMP",
+   "VMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Only internet-facing systems are tested.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Only internet-facing systems are tested.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.30",
+  "title": "Outsourced development",
+  "theme": "Technological",
+  "objective": "Direct and check development done by others.",
+  "explanation": "You remain responsible for code that someone else writes.",
+  "guidance": [
+   "Set requirements in contract",
+   "Check code",
+   "Own the rights"
+  ],
+  "measures": [
+   "Contract clauses",
+   "Acceptance testing"
+  ],
+  "evidenceExpected": [
+   "Contracts",
+   "Test results"
+  ],
+  "questions": [
+   "Who owns this code?",
+   "How was it tested?"
+  ],
+  "owner": "Development Lead",
+  "policies": [
+   "SSP"
+  ],
+  "status": "Not Applicable",
+  "gap": "",
+  "applicable": false,
+  "justification": "No development is outsourced. Confirmed by the Development Lead and Procurement. Review if this changes.",
+  "details": "",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.31",
+  "title": "Separation of development, test and production environments",
+  "theme": "Technological",
+  "objective": "Keep testing from harming live systems.",
+  "explanation": "Shared environments lead to outages and exposed data.",
+  "guidance": [
+   "Separate environments",
+   "Limit developer rights in production",
+   "Control moves"
+  ],
+  "measures": [
+   "Separate Azure subscriptions",
+   "Deployment pipeline"
+  ],
+  "evidenceExpected": [
+   "Architecture",
+   "Access lists"
+  ],
+  "questions": [
+   "Can developers change production?",
+   "Is there real data in test?"
+  ],
+  "owner": "Cloud Architect",
+  "policies": [
+   "CMP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Separate Azure subscriptions; Deployment pipeline",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.32",
+  "title": "Change management",
+  "theme": "Technological",
+  "objective": "Make changes without breaking security or service.",
+  "explanation": "Most outages follow a change. Emergency changes need review too.",
+  "guidance": [
+   "Assess, approve, test and plan rollback",
+   "Record",
+   "Review emergency changes"
+  ],
+  "measures": [
+   "Change process in ServiceNow",
+   "Weekly change board"
+  ],
+  "evidenceExpected": [
+   "Change records",
+   "Emergency review",
+   "Failed change analysis"
+  ],
+  "questions": [
+   "Take this firewall change: who approved it?",
+   "What share are emergency changes?"
+  ],
+  "owner": "IT Operations Manager",
+  "policies": [
+   "CMP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "Emergency changes are not reviewed afterwards.",
+  "applicable": true,
+  "justification": "Needed to treat R-24",
+  "details": "Emergency changes are not reviewed afterwards.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.33",
+  "title": "Test information",
+  "theme": "Technological",
+  "objective": "Protect data used for testing.",
+  "explanation": "Copying live data into test moves it to a weaker place.",
+  "guidance": [
+   "Avoid live data",
+   "Mask when needed",
+   "Delete after"
+  ],
+  "measures": [
+   "Synthetic data",
+   "Approval for live copies"
+  ],
+  "evidenceExpected": [
+   "Approvals",
+   "Deletion records"
+  ],
+  "questions": [
+   "Where did this test data come from?",
+   "When will it be deleted?"
+  ],
+  "owner": "Development Lead",
+  "policies": [
+   "ICP"
+  ],
+  "status": "Partially Implemented",
+  "gap": "An HR test database holds live employee data.",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "An HR test database holds live employee data.",
+  "comments": [],
+  "isNew": false
+ },
+ {
+  "id": "8.34",
+  "title": "Protection of information systems during audit testing",
+  "theme": "Technological",
+  "objective": "Audit without causing harm.",
+  "explanation": "A scan at the wrong time can stop a production system.",
+  "guidance": [
+   "Agree scope and time",
+   "Use read-only access",
+   "Monitor"
+  ],
+  "measures": [
+   "Test agreement",
+   "Out-of-hours window"
+  ],
+  "evidenceExpected": [
+   "Agreements",
+   "Access logs"
+  ],
+  "questions": [
+   "Who approved the last penetration test window?",
+   "Was auditor access removed?"
+  ],
+  "owner": "Internal Audit Manager",
+  "policies": [
+   "IAP"
+  ],
+  "status": "Implemented",
+  "gap": "",
+  "applicable": true,
+  "justification": "Baseline control needed by policy, client contracts or law",
+  "details": "Test agreement; Out-of-hours window",
+  "comments": [],
+  "isNew": false
+ }
+]

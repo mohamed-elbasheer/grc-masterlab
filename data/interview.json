@@ -1,0 +1,902 @@
+[
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "How would you start an ISO 27001 project in your first 30 days?",
+  "answer": "I find out why the company wants it and who sponsors it. I meet the main departments, collect what exists and agree a first scope. By day 30 I present gaps, a realistic plan and the decisions I need.",
+  "example": "At GISC I would start with the services that hospital clients buy, and with IT, HR and Legal.",
+  "weak": "I would write all the policies first.",
+  "assess": "Structure, business focus"
+ },
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "How do you define the ISMS scope?",
+  "answer": "I begin with services and client needs, then add the people, sites, systems and suppliers behind them. I describe interfaces and justify each limit. Top management approves it.",
+  "example": "Khobar is outside, but its network link is described as an interface.",
+  "weak": "I include only IT.",
+  "assess": "Understanding of clause 4.3"
+ },
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "Explain the link between risk assessment, treatment and SoA.",
+  "answer": "Risks show what can go wrong. Treatment decides what to do and which controls are necessary. I compare those with Annex A so that nothing is forgotten, and the SoA records need, reason and status.",
+  "example": "Phishing leads to MFA (8.5) and awareness (6.3).",
+  "weak": "The SoA is a list of 93 controls that we fill in.",
+  "assess": "Logic from risk to control"
+ },
+ {
+  "role": "LI",
+  "level": "Hard",
+  "question": "Management does not support the project. What do you do?",
+  "answer": "I look for a business reason that matters to them: a client, a cost or a past incident. I ask for small decisions with clear options, and I show quick results. If a high risk stays open, I ask for a formal decision.",
+  "example": "A 31-hour outage with real costs opened the door to the restore tests.",
+  "weak": "I would complain to the auditor.",
+  "assess": "Influence, patience"
+ },
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "How do you choose risk owners?",
+  "answer": "The owner must have authority over the process and feel the effect. This is usually a business manager, not the security team. I check that they can explain the risk.",
+  "example": "The HR Director owns late leaver removal.",
+  "weak": "The CISO owns all risks.",
+  "assess": "Accountability"
+ },
+ {
+  "role": "LI",
+  "level": "Hard",
+  "question": "HR refuses to take part in access management. How do you handle it?",
+  "answer": "I ask about their workload first. Then I show the facts and offer a process that saves them time. We agree who does what and one shared measure. I escalate only if this does not work.",
+  "example": "HR system opens a ticket, and both sides see the notice time.",
+  "weak": "I would do it without HR.",
+  "assess": "Cooperation skills"
+ },
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "What would you do with a control that is needed but cannot be implemented now?",
+  "answer": "I mark it as applicable and not or partly implemented. I add temporary measures, a plan and a formal acceptance with an end date.",
+  "example": "Old servers are isolated until they are replaced.",
+  "weak": "I would mark it as not applicable.",
+  "assess": "Honesty, SoA knowledge"
+ },
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "How do you measure if the ISMS works?",
+  "answer": "With a few measures that lead to decisions: patches on time, access removed on time, restore results, overdue actions. I look at trends and at what we changed because of them.",
+  "example": "Leaver notice time fell from four days to one.",
+  "weak": "By the number of policies.",
+  "assess": "Focus on results"
+ },
+ {
+  "role": "LI",
+  "level": "Hard",
+  "question": "The CEO wants a certificate in two months. What do you say?",
+  "answer": "I share the goal, then explain what must exist first: records, internal audit, management review. I offer a realistic date, what could speed it up, and something useful for the client now.",
+  "example": "A letter with scope and roadmap for the client.",
+  "weak": "Yes, no problem.",
+  "assess": "Integrity under pressure"
+ },
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "How do you write a policy that people follow?",
+  "answer": "Short, clear, with rules that are possible. I test it with the people who must follow it, and I check it after some months.",
+  "example": "Clear desk worked after we gave lockers.",
+  "weak": "I copy a good template.",
+  "assess": "Practical sense"
+ },
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "How do you prepare staff for a certification audit?",
+  "answer": "I explain what will happen, and ask them to answer honestly, show real records and say when they don't know. We practise with sample questions.",
+  "example": "An engineer shows the last restore without help.",
+  "weak": "I give them answers to learn by heart.",
+  "assess": "Integrity, preparation"
+ },
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "What is the difference between correction and corrective action?",
+  "answer": "Correction fixes the case. Corrective action removes the cause so that it does not come back. Most cases need both.",
+  "example": "Disable three accounts, then connect HR with ServiceNow.",
+  "weak": "They are the same thing.",
+  "assess": "Basic knowledge"
+ },
+ {
+  "role": "LI",
+  "level": "Hard",
+  "question": "You find that a control reported as implemented does not exist. What now?",
+  "answer": "I check the facts, tell the owner and the CISO, correct the status, and assess the risk. I also ask how the wrong status came about.",
+  "example": "SoA said that masking was not required, but ID numbers were visible.",
+  "weak": "I wait until the audit is over.",
+  "assess": "Honesty, courage"
+ },
+ {
+  "role": "LI",
+  "level": "Core",
+  "question": "How do you keep the ISMS alive after certification?",
+  "answer": "With a yearly calendar, owners for each process and monthly reports. Incidents and changes update the risks. I plan small improvements each quarter.",
+  "example": "Access reviews grow from one system to three.",
+  "weak": "We wait for the next audit.",
+  "assess": "Long-term thinking"
+ },
+ {
+  "role": "LI",
+  "level": "Hard",
+  "question": "How do you work with a small budget?",
+  "answer": "I rank by risk reduced for the money. Many strong steps cost time only, such as restore tests or clean-up of exceptions. What is not funded gets a formal decision.",
+  "example": "Two days of restore testing lowered one of the top risks.",
+  "weak": "Without budget nothing is possible.",
+  "assess": "Priorities"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "What makes a good audit finding?",
+  "answer": "A clear requirement, evidence that others can check, and the gap between them. Then effect and class. No opinions.",
+  "example": "3 of 25 leavers active 6, 9 and 21 days after leaving; policy says same day.",
+  "weak": "It finds many mistakes.",
+  "assess": "Precision"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "How do you decide between major and minor?",
+  "answer": "I use the written rules. I look at extent, effect and repetition: does it affect the ability of the ISMS to reach its results, or is it a limited lapse?",
+  "example": "Two contracts without a clause: minor. A process that failed again: major.",
+  "weak": "Major if it is about security.",
+  "assess": "Judgement"
+ },
+ {
+  "role": "LA",
+  "level": "Hard",
+  "question": "The CEO asks you to downgrade a finding. What do you do?",
+  "answer": "I listen and ask for new evidence. Without it the class stays. I offer to include the action plan, and I record the disagreement. If pressure goes on, I use the escalation route.",
+  "example": "An investor visit is not a criterion.",
+  "weak": "I would downgrade it a little.",
+  "assess": "Independence"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "How do you choose a sample?",
+  "answer": "I get the complete list, define the aim, choose random items for a general view and add risky items separately. I write down method and limits.",
+  "example": "25 of 96 leavers at random plus all administrators.",
+  "weak": "I ask IT for a few examples.",
+  "assess": "Method"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "How do you test a control that is described in a policy?",
+  "answer": "I ask how it works, watch it, check records over time and test some cases myself. I separate design from operation.",
+  "example": "I ask for a restore of a file that I choose.",
+  "weak": "I read the policy.",
+  "assess": "Depth of testing"
+ },
+ {
+  "role": "LA",
+  "level": "Hard",
+  "question": "An auditee proves that your finding is wrong. How do you react?",
+  "answer": "I check it, thank them and withdraw or change the finding. I record why and look for the same mistake in other findings.",
+  "example": "Payments were below the approval limit.",
+  "weak": "I keep it so that I don't look weak.",
+  "assess": "Maturity"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "How do you stay independent as an internal auditor?",
+  "answer": "I don't audit my own work, I declare conflicts and I report to a level that can protect the result. My conclusions follow evidence.",
+  "example": "I pass the topic to a colleague if I designed the process.",
+  "weak": "I am independent because I am honest.",
+  "assess": "Knowledge of impartiality"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "What do you do in the opening meeting?",
+  "answer": "I confirm scope, criteria, plan, contacts, confidentiality, how findings are graded and how to disagree. I keep it short and friendly.",
+  "example": "People know that they can add evidence until the closing meeting.",
+  "weak": "I introduce myself and start.",
+  "assess": "Professional conduct"
+ },
+ {
+  "role": "LA",
+  "level": "Hard",
+  "question": "The auditee is hostile and says that audits are useless. How do you go on?",
+  "answer": "I stay calm, ask what went badly last time and explain the plan. I respect their time and return to facts. I involve their manager only if I can't do the work.",
+  "example": "We move the interview to a quiet hour, and it goes well.",
+  "weak": "I write a bad report.",
+  "assess": "Communication"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "How do you check a corrective action?",
+  "answer": "I look at the cause first. Then I check that the action fits it, that it was done, and with new samples that it works. If there were no cases, I extend.",
+  "example": "20 emergency changes after the update all have a review.",
+  "weak": "I check that the task is closed.",
+  "assess": "Effectiveness"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "What is the difference between Stage 1 and Stage 2?",
+  "answer": "Stage 1 checks if the ISMS is designed and ready. Stage 2 checks if it is implemented and effective, with records, interviews and samples. The decision comes later from other persons.",
+  "example": "In Stage 1 I read the SoA, in Stage 2 I test it.",
+  "weak": "Stage 1 is easy, Stage 2 is hard.",
+  "assess": "Certification knowledge"
+ },
+ {
+  "role": "LA",
+  "level": "Hard",
+  "question": "You think that a record was created after the fact. What do you do?",
+  "answer": "I check the history and compare with other sources. I stay neutral, protect the evidence and inform the audit lead. I report what I can prove.",
+  "example": "File created yesterday, date in the text is March.",
+  "weak": "I accuse them in the meeting.",
+  "assess": "Care, integrity"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "What do you do when evidence is not provided?",
+  "answer": "I repeat the request with a date and reason, and look for other sources. If it stays missing, I report a limitation or a finding, depending on the requirement.",
+  "example": "Two reviews are confirmed by system logs, one is not.",
+  "weak": "I assume that it does not exist.",
+  "assess": "Fairness"
+ },
+ {
+  "role": "LA",
+  "level": "Hard",
+  "question": "You have two days for an audit that needs four. What do you do?",
+  "answer": "I tell the client, set priorities by risk, reduce scope with agreement and state what was not covered.",
+  "example": "IAM in depth, cabling next year.",
+  "weak": "I work faster and check less without telling anyone.",
+  "assess": "Planning, transparency"
+ },
+ {
+  "role": "LA",
+  "level": "Core",
+  "question": "Can an auditor give advice?",
+  "answer": "An internal auditor can share ideas in general, but should not design what will be audited later. In certification audits, consulting is not allowed.",
+  "example": "I say \"end dates are missing\", not \"buy this tool\".",
+  "weak": "Yes, that is why they pay us.",
+  "assess": "Knowledge of limits"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "What does a GRC analyst do each day?",
+  "answer": "Updates risks and actions, collects and checks evidence, answers client questions, follows deadlines and prepares short reports. Most of it is talking to people and checking facts.",
+  "example": "In the morning I follow three overdue actions.",
+  "weak": "I fill in Excel files.",
+  "assess": "Realistic view of the job"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "How do you answer a security questionnaire from a client?",
+  "answer": "I use approved answers, check that they are still true and attach suitable proof. If something is not in place, I say so with the plan. Legal checks promises.",
+  "example": "\"Monitoring 06:00 to 24:00, night service planned.\"",
+  "weak": "I answer yes to win the deal.",
+  "assess": "Honesty, care"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "How do you write a risk well?",
+  "answer": "Cause, event, effect. It names an asset and an owner, and has a reason for the score.",
+  "example": "A server without EDR is encrypted and payroll stops.",
+  "weak": "Ransomware - high.",
+  "assess": "Clarity"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "What is inherent and residual risk?",
+  "answer": "Inherent is before controls, residual is with controls as they work today. I compare residual with the appetite.",
+  "example": "Lost laptop 12, with encryption 4.",
+  "weak": "Residual is what we feel.",
+  "assess": "Basics"
+ },
+ {
+  "role": "GA",
+  "level": "Hard",
+  "question": "Ten departments don't send evidence. What do you do?",
+  "answer": "I look at my own request first: is it clear, small and early? I take what I can from systems, agree dates with a contact and show the status to the manager. Then I escalate the critical ones.",
+  "example": "A one-page list with dates raised delivery.",
+  "weak": "I send reminders every day.",
+  "assess": "Practical persistence"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "How do you keep a risk register current?",
+  "answer": "Monthly talks with owners, triggers from incidents and changes, and a full review each year. I write why a score changed.",
+  "example": "INC-08 raised the supplier risk.",
+  "weak": "I update it before the audit.",
+  "assess": "Discipline"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "How do you map one control to several frameworks?",
+  "answer": "I use one control with one owner and one set of evidence, and link requirements to it. I note where a framework asks for more.",
+  "example": "MFA helps with ISO 8.5 and ECC 2-2.",
+  "weak": "I keep a separate list for each framework.",
+  "assess": "Efficiency"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "What makes a dashboard useful for managers?",
+  "answer": "Few figures that ask for a decision, with trend and owner. I explain where the data comes from.",
+  "example": "Overdue critical patches by system owner.",
+  "weak": "Many colours and charts.",
+  "assess": "Focus"
+ },
+ {
+  "role": "GA",
+  "level": "Hard",
+  "question": "You find that a figure you reported last month was wrong. What do you do?",
+  "answer": "I correct it at once, tell the people who used it, explain the cause and add a check.",
+  "example": "MFA coverage did not count shared accounts.",
+  "weak": "I correct it quietly next month.",
+  "assess": "Integrity"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "What is the difference between a policy exception and a risk acceptance?",
+  "answer": "An exception allows a departure from a rule for a time. A risk acceptance is the decision to live with a risk. An exception often needs one.",
+  "example": "MFA exception for a printer for 30 days.",
+  "weak": "No difference.",
+  "assess": "Concepts"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "How do you learn a new framework quickly?",
+  "answer": "I read the original, not only summaries. I look at who it is for, structure and what is really different. Then I map it to what we have.",
+  "example": "SACS-210 replaced SACS-002, so I start from the new text.",
+  "weak": "I look for a checklist online.",
+  "assess": "Learning method"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "Which tools have you used for GRC?",
+  "answer": "I name what I really used and what I did with it. Tools help, but method and clean data matter more.",
+  "example": "I ran an ISO 27001 practice project in an open-source GRC tool.",
+  "weak": "I know all tools.",
+  "assess": "Honesty about experience"
+ },
+ {
+  "role": "GA",
+  "level": "Hard",
+  "question": "Two managers disagree about who owns a risk. How do you solve it?",
+  "answer": "I ask who can decide and who pays if it happens. I bring both together with one page of facts. If needed, their director decides, and I record it.",
+  "example": "Leaver risk: HR owns the notice, IT the removal.",
+  "weak": "I make the CISO the owner.",
+  "assess": "Mediation"
+ },
+ {
+  "role": "GA",
+  "level": "Core",
+  "question": "What do you do when an action is overdue?",
+  "answer": "I ask what blocks it, check the risk, agree a new date with a reason, and escalate if the risk is high.",
+  "example": "Patch action goes to the IT Director within the week.",
+  "weak": "I change the date.",
+  "assess": "Follow-up"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "How do you connect technical findings with business risk?",
+  "answer": "I say what could happen to which service, how likely it is and what it would cost. I leave out technical words.",
+  "example": "\"The portal could be closed for a day\" and not only a CVE number.",
+  "weak": "I send the scan report.",
+  "assess": "Translation skill"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "How would you review Microsoft 365 security for ISO 27001?",
+  "answer": "I check MFA coverage and exceptions, admin roles, legacy protocols, sharing, labels and DLP, logs and alert handling. I link each to a control and a risk.",
+  "example": "37 MFA exceptions without end date.",
+  "weak": "I look at the Secure Score.",
+  "assess": "Technical depth with GRC"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "What is least privilege and how do you prove it?",
+  "answer": "People have only the rights they need. I prove it with role definitions, approvals, reviews with removals and samples.",
+  "example": "PIM gives four hours with a reason.",
+  "weak": "Everybody signs a policy.",
+  "assess": "Control and proof"
+ },
+ {
+  "role": "CS",
+  "level": "Hard",
+  "question": "Admins refuse to give up permanent rights. What do you do?",
+  "answer": "I listen to the cases they fear, show PIM in practice, keep an emergency account and start with one group. I show the numbers after a month.",
+  "example": "From nine to four Global Administrators.",
+  "weak": "I remove the rights on Friday evening.",
+  "assess": "Change management"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "How do you set priority for vulnerabilities?",
+  "answer": "By severity, exposure, active use by attackers and value of the system. Then owner and date. Exceptions need approval.",
+  "example": "An exposed portal comes before an inner test server.",
+  "weak": "By CVSS only.",
+  "assess": "Risk thinking"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "How do you use an incident to improve GRC?",
+  "answer": "I update risk, check failed controls, raise actions with owners and look at whether evidence was good enough.",
+  "example": "INC-01 led to night monitoring.",
+  "weak": "I file the report.",
+  "assess": "Learning loop"
+ },
+ {
+  "role": "CS",
+  "level": "Hard",
+  "question": "The business wants to go live with an open critical issue. What do you do?",
+  "answer": "I explain the effect in one sentence and offer options such as going live without the affected module. If they insist, the right person decides in writing.",
+  "example": "Patients visible to other clients: decision goes to the CEO.",
+  "weak": "I block it.",
+  "assess": "Balance"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "What do you check in an Azure environment first?",
+  "answer": "Identity and admin roles, public exposure, policies that enforce, logs, backup and who owns which subscription.",
+  "example": "Two subscriptions had policy in audit mode.",
+  "weak": "The price.",
+  "assess": "Cloud basics"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "What is the difference between design and operating effectiveness?",
+  "answer": "Design asks if the control could work. Operation asks if it did, over time. I need different evidence for each.",
+  "example": "Policy on paper, six months of reviews.",
+  "weak": "If it is configured, it works.",
+  "assess": "Assurance concept"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "How do you deal with shared accounts?",
+  "answer": "I remove them where possible. If not, I name an owner, store the password in a vault, log the use and set an end date.",
+  "example": "Three clerks shared one ERP account.",
+  "weak": "We change the password each year.",
+  "assess": "IAM practice"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "What does Zero Trust mean for GRC?",
+  "answer": "Access is checked each time by identity, device and context. For GRC this needs clear rules, exceptions and logs.",
+  "example": "Conditional Access with compliant devices.",
+  "weak": "It is a product.",
+  "assess": "Clear concept"
+ },
+ {
+  "role": "CS",
+  "level": "Hard",
+  "question": "You must explain MFA fatigue to a board. How?",
+  "answer": "Attackers send approval requests until someone says yes. We change to a method that asks for more than one tap, first for those who approve payments.",
+  "example": "Finance gets passkeys.",
+  "weak": "I show the protocol.",
+  "assess": "Simple language"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "How do you check that logs are useful?",
+  "answer": "I compare critical systems with sources, check time and retention, and follow one alert to the end.",
+  "example": "ERP was missing in the list.",
+  "weak": "We have a SIEM.",
+  "assess": "Verification"
+ },
+ {
+  "role": "CS",
+  "level": "Core",
+  "question": "How would you prepare for a CCC audit for Aramco?",
+  "answer": "I check the current standard, the class of the supplier, compare controls, collect evidence and choose an authorised audit firm.",
+  "example": "SACS-210 since February 2026.",
+  "weak": "I use my ISO certificate.",
+  "assess": "Local knowledge"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "What are the main duties of an information security officer?",
+  "answer": "Advise management, run the ISMS, coordinate risk and incidents, check compliance and report. I don't own all risks.",
+  "example": "Monthly page to the CEO.",
+  "weak": "Protect everything.",
+  "assess": "Role clarity"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "How do you report to top management?",
+  "answer": "One page: what changed, top risks, overdue items and the decisions I need. I speak in money, time and clients.",
+  "example": "\"Approve night monitoring or accept the risk until June.\"",
+  "weak": "A 40-page report.",
+  "assess": "Executive communication"
+ },
+ {
+  "role": "IS",
+  "level": "Hard",
+  "question": "A director breaks the rules. What do you do?",
+  "answer": "I talk to him in private, ask why and offer a safe way. If it goes on, I follow the same process as for everyone.",
+  "example": "MFA with a passkey for the traveller.",
+  "weak": "I ignore it, he is a director.",
+  "assess": "Fairness, courage"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "How do you build security awareness?",
+  "answer": "Short, by role, repeated, with a simple way to report. I measure behaviour.",
+  "example": "Five minutes at shift start in Jubail.",
+  "weak": "A yearly video.",
+  "assess": "Practical ideas"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "How do you handle a personal data breach?",
+  "answer": "Contain, record the time of awareness, call Legal, assess harm, and decide on notices in time. Then find the cause.",
+  "example": "List sent to a wrong address: decision by Legal the same day.",
+  "weak": "I inform the newspaper.",
+  "assess": "Order and roles"
+ },
+ {
+  "role": "IS",
+  "level": "Hard",
+  "question": "You have three major risks and one budget. How do you choose?",
+  "answer": "I compare risk reduction, cost, time and dependencies. I show two options and ask for a decision, including what stays open.",
+  "example": "Monitoring first, because it helps with two risks.",
+  "weak": "I take the cheapest one.",
+  "assess": "Decision support"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "How do you work with IT when you disagree?",
+  "answer": "I start with the shared aim, bring facts, ask for their options and agree on a test. If it stays open, the risk owner decides.",
+  "example": "Block old protocol except for four printers.",
+  "weak": "Security has the last word.",
+  "assess": "Partnership"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "What would you do in your first week after a big incident at a new company?",
+  "answer": "I make sure that it is contained, read the timeline, talk to people without blame, list urgent gaps and protect evidence.",
+  "example": "Night alerts nobody saw.",
+  "weak": "I replace the team.",
+  "assess": "Calm leadership"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "How do you make sure that suppliers are secure?",
+  "answer": "I tier them by data and access, assess, set contract duties, review yearly and limit access.",
+  "example": "Four key suppliers never assessed.",
+  "weak": "They have certificates.",
+  "assess": "Third-party risk"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "What belongs in an incident response plan?",
+  "answer": "Roles, severity, contacts, first steps, communication, evidence, recovery and learning. It must be practised.",
+  "example": "Exercise at 2 a.m. with the deputy.",
+  "weak": "The phone number of IT.",
+  "assess": "Preparedness"
+ },
+ {
+  "role": "IS",
+  "level": "Hard",
+  "question": "An employee reports his own mistake. How do you react?",
+  "answer": "I thank him, act on the facts and keep blame out of it. Later we look at the process. Intent is handled differently.",
+  "example": "25 minutes from error to report.",
+  "weak": "I report him to HR first.",
+  "assess": "Culture"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "How do you keep up with changes in regulation?",
+  "answer": "I follow the official sites, keep a register with owner and date, and ask Legal how it applies.",
+  "example": "NCNICC for private companies.",
+  "weak": "I read LinkedIn.",
+  "assess": "Reliable sources"
+ },
+ {
+  "role": "IS",
+  "level": "Core",
+  "question": "How do you decide who may accept a risk?",
+  "answer": "By level. Low risks are for managers, high risks for the CEO. It is written down, with an end date.",
+  "example": "15 or more goes to the CEO.",
+  "weak": "Whoever signs first.",
+  "assess": "Governance"
+ },
+ {
+  "role": "IS",
+  "level": "Hard",
+  "question": "What is a security decision that you got wrong?",
+  "answer": "I describe a real case, what I missed, how I corrected it and what I do differently now. Short and honest.",
+  "example": "I blocked a protocol without asking about printers.",
+  "weak": "I can't think of one.",
+  "assess": "Self-reflection"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "How do you build a compliance obligations register?",
+  "answer": "I list laws, contracts and standards that apply, with source, version, owner, control and review date. Legal confirms what applies.",
+  "example": "PDPL, NCNICC, client contracts.",
+  "weak": "I download a list.",
+  "assess": "Accuracy"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "What is the difference between a legal, industry and contractual requirement?",
+  "answer": "Law applies because of who you are and what you do. Industry rules come from a sector regulator. Contract duties apply because you signed.",
+  "example": "PDPL, SAMA framework, Aramco standard.",
+  "weak": "All are compulsory for everyone.",
+  "assess": "Regulatory clarity"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "How do you explain risk appetite to managers?",
+  "answer": "With examples in money, time and clients. Then we agree on limits and who decides above them.",
+  "example": "One day without ERP is too much.",
+  "weak": "It is a formula.",
+  "assess": "Clear communication"
+ },
+ {
+  "role": "RC",
+  "level": "Hard",
+  "question": "A manager hides a risk. How do you deal with it?",
+  "answer": "I ask what he fears, show that an open risk brings support, and add it with facts. If he refuses, I report it to the risk committee.",
+  "example": "Cooling unit past its service life.",
+  "weak": "I let it go.",
+  "assess": "Courage and tact"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "How do you review a risk acceptance?",
+  "answer": "Authority, reason, alternatives, conditions, monitoring and end date. Then I check whether conditions are really met.",
+  "example": "Isolation of old servers tested.",
+  "weak": "I check the signature.",
+  "assess": "Thoroughness"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "What are key risk indicators?",
+  "answer": "Early signs that a risk is growing. They need a limit and an action.",
+  "example": "Leaver notice time above one day.",
+  "weak": "The number of risks.",
+  "assess": "Useful measures"
+ },
+ {
+  "role": "RC",
+  "level": "Hard",
+  "question": "ISO is in place. Does the company comply with PDPL?",
+  "answer": "Not automatically. ISO helps with security, but PDPL also asks for a legal basis, rights of people, records and rules for transfers.",
+  "example": "Requests for access need a legal process.",
+  "weak": "Yes, ISO covers privacy.",
+  "assess": "Limits of frameworks"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "How do you do a business impact analysis?",
+  "answer": "I ask owners what happens after one hour, one day and one week without the service. From that we get RTO and RPO.",
+  "example": "ERP: 4 hours and 1 hour.",
+  "weak": "IT decides the times.",
+  "assess": "Method"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "How do you follow up on treatment plans?",
+  "answer": "By risk level, monthly, with proof. The score changes only when the control works.",
+  "example": "R-07 remains 15 until two good tests.",
+  "weak": "I ask if it is done.",
+  "assess": "Discipline"
+ },
+ {
+  "role": "RC",
+  "level": "Hard",
+  "question": "The score of a risk is disputed. What do you do?",
+  "answer": "I go back to criteria and facts, show similar cases and rate again with the owner. I write down the reason.",
+  "example": "Facilities wanted \"medium\" for appearance.",
+  "weak": "I take the average.",
+  "assess": "Consistency"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "How would you report third-party risk?",
+  "answer": "Number by tier, not assessed, open issues, contracts ending soon and decisions needed.",
+  "example": "SafeVault renews in 40 days.",
+  "weak": "A list of all suppliers.",
+  "assess": "Relevance"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "What is a control gap and how do you rate it?",
+  "answer": "The distance between what is needed and what works. I rate it by the risk it leaves open.",
+  "example": "No night monitoring leaves R-15 at 16.",
+  "weak": "Every gap is critical.",
+  "assess": "Proportion"
+ },
+ {
+  "role": "RC",
+  "level": "Core",
+  "question": "How do you use maturity models?",
+  "answer": "To see direction and choose improvements, not as a certificate. I base levels on evidence.",
+  "example": "Supplier security at level 2, target 3.",
+  "weak": "Level 5 for everything.",
+  "assess": "Realism"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "How do you plan an annual IT audit programme?",
+  "answer": "I list areas, rate them by risk, change and earlier results, check resources and independence, and get approval. I leave time for the unexpected.",
+  "example": "IAM, suppliers and backup first.",
+  "weak": "The same as last year.",
+  "assess": "Risk-based planning"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "How do you audit user access?",
+  "answer": "I get HR and system lists from the source and compare them. I test joiners, movers, leavers, reviews and privileged accounts.",
+  "example": "3 of 25 leavers were active.",
+  "weak": "I ask for the access policy.",
+  "assess": "Practical audit skill"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "How do you audit change management?",
+  "answer": "I take the full change list from the system, pick normal and emergency changes, and follow request, approval, test, result and review. I also look for changes without a ticket.",
+  "example": "Six emergency changes had no review.",
+  "weak": "I check five changes from IT.",
+  "assess": "Completeness"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "How do you audit backup?",
+  "answer": "Coverage against critical systems, protection from deletion, key access and restore tests with times against RTO.",
+  "example": "Green jobs, but no restore for 11 months.",
+  "weak": "I check that backup runs.",
+  "assess": "Focus on restore"
+ },
+ {
+  "role": "IA",
+  "level": "Hard",
+  "question": "IT says your sample is too small. What do you answer?",
+  "answer": "I explain aim, method and what it can show. For a clear breach of a rule even few cases matter. If they have more data, I look at it.",
+  "example": "30 of 410 critical items, chosen at random.",
+  "weak": "It is always 25.",
+  "assess": "Defending the method"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "What are IT general controls?",
+  "answer": "Controls that support all systems: access, change, operations, backup and development. If they fail, you cannot rely on what the system does.",
+  "example": "Shared ERP account weakens payment control.",
+  "weak": "Antivirus and firewall.",
+  "assess": "Audit basics"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "How do you use data in an audit?",
+  "answer": "I compare complete lists instead of small samples where I can: HR with Entra ID, assets with EDR, contracts with connections.",
+  "example": "64 devices without an agent.",
+  "weak": "I make charts.",
+  "assess": "Modern method"
+ },
+ {
+  "role": "IA",
+  "level": "Hard",
+  "question": "You find a sign of fraud. What do you do?",
+  "answer": "I don't investigate alone. I protect evidence, tell the audit head and follow the procedure with Legal and HR. I speak to nobody else.",
+  "example": "Bank changes with a shared account.",
+  "weak": "I ask the person directly.",
+  "assess": "Caution"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "How do you write an executive summary?",
+  "answer": "Conclusion first, then the three most important findings with effect, what works, and what is needed. One page.",
+  "example": "\"Access is designed well but not removed on time.\"",
+  "weak": "A list of all tests.",
+  "assess": "Writing for leaders"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "How do you follow up on audit recommendations?",
+  "answer": "By risk and date, with new evidence and re-test. Overdue items go to the Audit Committee.",
+  "example": "CA-08: test of 20 changes.",
+  "weak": "I ask by mail.",
+  "assess": "Follow-through"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "Difference between internal audit and compliance check?",
+  "answer": "Internal audit is independent and looks at the system and its risks. A compliance check tests rules and is often done by the second line.",
+  "example": "IT checks settings weekly, Internal Audit looks at the process.",
+  "weak": "Same work, other name.",
+  "assess": "Three lines idea"
+ },
+ {
+  "role": "IA",
+  "level": "Hard",
+  "question": "Your former team is on the audit plan. What do you do?",
+  "answer": "I declare it. For the agreed period someone else does this part. I can explain the background, but I don't judge.",
+  "example": "Hassan audits my old process.",
+  "weak": "No problem, I know them.",
+  "assess": "Impartiality"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "How do you test a cloud control?",
+  "answer": "I check who is responsible, export settings, compare with the baseline, test one resource and look at alerts over time.",
+  "example": "Storage policy was in audit mode.",
+  "weak": "I read the provider's report.",
+  "assess": "Cloud audit"
+ },
+ {
+  "role": "IA",
+  "level": "Core",
+  "question": "How do you give bad news in a closing meeting?",
+  "answer": "No surprises: people know the facts before. I start with what works, then state the finding, the effect and the next step.",
+  "example": "\"The review works for one system, two are missing.\"",
+  "weak": "I send the report and leave.",
+  "assess": "Communication"
+ },
+ {
+  "role": "RC",
+  "level": "Hard",
+  "question": "Two frameworks ask for different values, for example 24 and 72 hours for notices. What do you do?",
+  "answer": "I keep each duty separate, because the receiver and the reason differ. The internal process is built on the shortest time, and Legal confirms each case.",
+  "example": "Aramco notice within 24 hours, authority notice under PDPL within its own time.",
+  "weak": "I use 72 hours for all.",
+  "assess": "Accuracy across frameworks"
+ }
+]

@@ -1,0 +1,338 @@
+[
+ {
+  "id": "CH-01",
+  "title": "Management resistance",
+  "situation": "Directors skip the ISMS steering meeting and send junior staff who cannot decide.",
+  "root": "Security is presented as a technical topic with no business choice to make.",
+  "impact": "Decisions wait for months and risks stay open.",
+  "implementer": "Ask for 20 minutes with the CEO. Bring three decisions, each with cost and consequence.",
+  "auditor": "Check clause 5.1 through minutes and interviews, not through the signature on the policy.",
+  "evidence": "Attendance, decisions, resources approved",
+  "docs": "Steering terms of reference; decision log",
+  "resolution": "Reduce the meeting to 30 minutes, decisions only, with a named deputy who has authority.",
+  "lessons": "Leaders come when a decision needs them.",
+  "controls": [
+   "5.4",
+   "5.1"
+  ]
+ },
+ {
+  "id": "CH-02",
+  "title": "Limited budget",
+  "situation": "Finance approves 40 percent of the security request.",
+  "root": "The request listed tools, not risks.",
+  "impact": "Wrong items may be cut and high risks remain.",
+  "implementer": "Rank requests by risk reduced per riyal. Offer a low-cost option and ask for a signed decision on what is not funded.",
+  "auditor": "Look at whether unfunded risks were formally treated or accepted.",
+  "evidence": "Budget paper, risk ranking, acceptances",
+  "docs": "Business case; treatment plan",
+  "resolution": "Fund restore tests and MFA clean-up first because they need time, not money.",
+  "lessons": "A cut budget is acceptable. An unrecorded risk is not.",
+  "controls": [
+   "5.4"
+  ]
+ },
+ {
+  "id": "CH-03",
+  "title": "Departments refuse to give evidence",
+  "situation": "Operations says that audit requests slow down client work.",
+  "root": "Requests arrive late, are too broad and are repeated.",
+  "impact": "Controls that work cannot be shown to work.",
+  "implementer": "Agree an evidence calendar. Take records from systems where possible and ask once for many uses.",
+  "auditor": "State the request, reason and date. Record what was not provided as a limitation or finding.",
+  "evidence": "Request list with dates, access granted",
+  "docs": "Evidence plan; escalation record",
+  "resolution": "One-page list, ten days notice, one contact in each department.",
+  "lessons": "Collect evidence as a by-product of work.",
+  "controls": [
+   "5.36",
+   "5.4"
+  ]
+ },
+ {
+  "id": "CH-04",
+  "title": "Incomplete asset inventory",
+  "situation": "A scan finds 46 cloud resources that nobody recorded.",
+  "root": "Teams create resources without a step that updates the CMDB.",
+  "impact": "Unknown systems are not patched or backed up.",
+  "implementer": "Reconcile sources, name owners, and require tags at creation.",
+  "auditor": "Pick items from the floor and the cloud and trace them to the register, then the reverse.",
+  "evidence": "Discovery results, reconciliation, owner list",
+  "docs": "Asset policy; tagging standard",
+  "resolution": "Block creation of resources without owner tag.",
+  "lessons": "An inventory is a process, not a project.",
+  "controls": [
+   "5.9",
+   "8.9"
+  ]
+ },
+ {
+  "id": "CH-05",
+  "title": "Unclear risk ownership",
+  "situation": "Every risk in the register belongs to the CISO.",
+  "root": "People confuse writing the risk with owning it.",
+  "impact": "No business leader feels the effect of the decision.",
+  "implementer": "Move each risk to the person who can fund treatment and who suffers the impact.",
+  "auditor": "Interview three owners. Ask them to explain their risk without help.",
+  "evidence": "Owner acceptance, interview notes",
+  "docs": "Risk method; RACI",
+  "resolution": "Reassign 30 risks in one workshop with directors.",
+  "lessons": "The CISO advises. The business owns.",
+  "controls": [
+   "5.2"
+  ]
+ },
+ {
+  "id": "CH-06",
+  "title": "MFA resistance",
+  "situation": "Senior managers ask for exemption because MFA is annoying on trips.",
+  "root": "They met a poor first design and no explanation.",
+  "impact": "The most attractive targets have the weakest protection.",
+  "implementer": "Offer security keys or passkeys, and set up personally in five minutes.",
+  "auditor": "Check who is excluded and who approved it.",
+  "evidence": "Coverage report, exception register",
+  "docs": "Authentication policy; exception form",
+  "resolution": "Exceptions need approval and end after 90 days. The CEO goes first.",
+  "lessons": "Convenience problems need design answers, not exemptions.",
+  "controls": [
+   "8.5",
+   "5.17"
+  ]
+ },
+ {
+  "id": "CH-07",
+  "title": "Poor HR and IT coordination",
+  "situation": "IT learns about leavers from the payroll list at month end.",
+  "root": "There is no shared process or measure.",
+  "impact": "Former staff keep access for weeks.",
+  "implementer": "Bring both managers together, map the process on one page and agree one measure.",
+  "auditor": "Compare HR and Entra ID data. Do not rely on either side's description.",
+  "evidence": "Tickets with times, comparison report",
+  "docs": "Joiner-mover-leaver procedure",
+  "resolution": "Automatic ticket from HR system on last-day entry.",
+  "lessons": "A process that crosses departments needs one owner.",
+  "controls": [
+   "6.5",
+   "5.16",
+   "5.18"
+  ]
+ },
+ {
+  "id": "CH-08",
+  "title": "Legacy infrastructure",
+  "situation": "An old billing server cannot be patched and is still needed for a year.",
+  "root": "Replacement was delayed three times.",
+  "impact": "One weak machine can open the way to others.",
+  "implementer": "Isolate, restrict access, monitor, set an end date and get formal acceptance.",
+  "auditor": "Test the isolation. Check the acceptance and its expiry date.",
+  "evidence": "Firewall rules, test, acceptance record",
+  "docs": "Risk acceptance; replacement plan",
+  "resolution": "Separate network with one allowed connection and weekly log review.",
+  "lessons": "Compensating controls buy time. They do not remove the risk.",
+  "controls": [
+   "8.8",
+   "8.22"
+  ]
+ },
+ {
+  "id": "CH-09",
+  "title": "Incomplete policies",
+  "situation": "There is no rule for cloud services or for AI tools.",
+  "root": "Policies were bought as a set and never matched to the business.",
+  "impact": "Staff make their own choices with company data.",
+  "implementer": "Compare policy topics with risks and services. Write only what is missing.",
+  "auditor": "Check whether the missing rule leads to a real gap in a needed control.",
+  "evidence": "Policy register, gap list",
+  "docs": "Topic policy; exception rule",
+  "resolution": "Two short pages on cloud and AI use, approved in three weeks.",
+  "lessons": "Fewer, better, current.",
+  "controls": [
+   "5.1",
+   "5.10"
+  ]
+ },
+ {
+  "id": "CH-10",
+  "title": "Policies are not followed",
+  "situation": "The clear desk rule is ignored in the branches.",
+  "root": "The rule was sent by e-mail and never checked.",
+  "impact": "Papers with personal data are open to visitors.",
+  "implementer": "Ask why. Give locked storage, then check monthly.",
+  "auditor": "Observe on site. Report what was seen, when and where.",
+  "evidence": "Walk-round results, photos without personal data",
+  "docs": "Policy; check sheet",
+  "resolution": "Lockers for two branches and a monthly walk by the branch manager.",
+  "lessons": "If a rule is hard to follow, fix the conditions first.",
+  "controls": [
+   "7.7",
+   "5.36"
+  ]
+ },
+ {
+  "id": "CH-11",
+  "title": "Excessive permissions",
+  "situation": "A finance clerk can still open HR folders from an earlier job.",
+  "root": "Moves are not treated as leave and join.",
+  "impact": "Private data is visible without need.",
+  "implementer": "Remove old rights at each move. Run a review with data owners.",
+  "auditor": "Sample movers, not only leavers.",
+  "evidence": "Mover sample, removal tickets",
+  "docs": "Access procedure",
+  "resolution": "New role starts with a clean set of rights.",
+  "lessons": "Rights grow by themselves; they only shrink by process.",
+  "controls": [
+   "5.18",
+   "8.3"
+  ]
+ },
+ {
+  "id": "CH-12",
+  "title": "Missing access reviews",
+  "situation": "Owners approve everything in two minutes.",
+  "root": "Lists contain technical group names that owners do not understand.",
+  "impact": "The review exists on paper but removes nothing.",
+  "implementer": "Translate names, show last use and mark unusual items.",
+  "auditor": "Look at removal rate and time spent. Ask the owner to explain one approval.",
+  "evidence": "Review with decisions, removals",
+  "docs": "Review procedure",
+  "resolution": "Reviewers see job title, last login and a plain description.",
+  "lessons": "A review that never removes anything deserves a question.",
+  "controls": [
+   "5.18"
+  ]
+ },
+ {
+  "id": "CH-13",
+  "title": "Unclear ISMS scope",
+  "situation": "Sales tells clients that the whole company will be certified, but the scope is Riyadh only.",
+  "root": "Scope was agreed in the project team and not communicated.",
+  "impact": "Clients may be misled and contracts may be at risk.",
+  "implementer": "Publish the scope statement and brief Sales.",
+  "auditor": "Compare scope, SoA, certificate wording and marketing.",
+  "evidence": "Approved scope, sales material",
+  "docs": "Scope statement",
+  "resolution": "Standard wording for tenders, approved by Legal.",
+  "lessons": "Scope is a promise. Say exactly what it covers.",
+  "controls": [
+   "5.31"
+  ]
+ },
+ {
+  "id": "CH-14",
+  "title": "Weak supplier governance",
+  "situation": "A supplier has had remote access for three years with no contract clause.",
+  "root": "The purchase was urgent and nobody returned to it.",
+  "impact": "An attacker at the supplier could enter GISC.",
+  "implementer": "Limit access now, assess, then add the clause at renewal or earlier.",
+  "auditor": "Start from the list of remote connections, not from the procurement list.",
+  "evidence": "Connection list, assessment, contract",
+  "docs": "Supplier policy; security schedule",
+  "resolution": "Time-limited access opened on request.",
+  "lessons": "Suppliers with access matter more than suppliers with large invoices.",
+  "controls": [
+   "5.19",
+   "5.20",
+   "5.22"
+  ]
+ },
+ {
+  "id": "CH-15",
+  "title": "Poor incident reporting",
+  "situation": "Branches report nothing for six months.",
+  "root": "Staff fear blame and do not know the channel.",
+  "impact": "Problems grow until a client notices.",
+  "implementer": "Visit, explain, give a simple channel and thank the first reporters in public.",
+  "auditor": "Zero reports is a question, not a good result. Interview staff.",
+  "evidence": "Report numbers by site, interviews",
+  "docs": "Reporting guide",
+  "resolution": "One phone number and a promise of no blame for honest mistakes.",
+  "lessons": "Silence is not security.",
+  "controls": [
+   "6.8",
+   "5.25"
+  ]
+ },
+ {
+  "id": "CH-16",
+  "title": "Repeated audit findings",
+  "situation": "Late patching appears for the third year.",
+  "root": "Each year the late patches were installed but the process was not changed.",
+  "impact": "Trust falls and certification is at risk.",
+  "implementer": "Do a proper root cause analysis and change ownership and escalation.",
+  "auditor": "Check whether earlier corrective action was effective. Repetition can raise the classification.",
+  "evidence": "Earlier reports, effectiveness checks",
+  "docs": "Corrective action procedure",
+  "resolution": "Named owner for each server and a weekly escalation to the IT Director.",
+  "lessons": "If it came back, the cause was never found.",
+  "controls": [
+   "8.8",
+   "5.27"
+  ]
+ },
+ {
+  "id": "CH-17",
+  "title": "Incomplete vulnerability remediation",
+  "situation": "The team closes easy items and leaves hard ones.",
+  "root": "The target counts closed tickets, not risk.",
+  "impact": "Exposed critical systems stay weak.",
+  "implementer": "Measure by severity, exposure and age.",
+  "auditor": "Select the oldest and most critical, not a random set only.",
+  "evidence": "Ageing report, exceptions, rescans",
+  "docs": "Vulnerability procedure",
+  "resolution": "Report the ten oldest critical items by name each week.",
+  "lessons": "People do what you measure.",
+  "controls": [
+   "8.8"
+  ]
+ },
+ {
+  "id": "CH-18",
+  "title": "Unjustified risk acceptance",
+  "situation": "A manager accepts a critical risk by e-mail with one word: ok.",
+  "root": "No rule says who may accept what.",
+  "impact": "The company carries a risk that leaders do not know.",
+  "implementer": "Set levels of authority. Return the request with the missing information.",
+  "auditor": "Check authority, reason, conditions, expiry and fit with risk criteria.",
+  "evidence": "Acceptance form, authority matrix",
+  "docs": "Acceptance procedure",
+  "resolution": "Scores of 15 or more go to the CEO, with an end date.",
+  "lessons": "Acceptance is a decision, not a way to close a ticket.",
+  "controls": [
+   "5.4"
+  ]
+ },
+ {
+  "id": "CH-19",
+  "title": "Corrective action closed too early",
+  "situation": "An action is closed because the task was finished.",
+  "root": "Nobody checks if the problem stopped.",
+  "impact": "The finding returns next year.",
+  "implementer": "Set the effectiveness test and waiting period at the start.",
+  "auditor": "Re-test with new samples from after the change.",
+  "evidence": "New samples, test result",
+  "docs": "Corrective action record",
+  "resolution": "Close only after two clean cycles.",
+  "lessons": "Done is not the same as effective.",
+  "controls": [
+   "5.36",
+   "5.27"
+  ]
+ },
+ {
+  "id": "CH-20",
+  "title": "Weak management review",
+  "situation": "The yearly review lasts 15 minutes and has no decisions.",
+  "root": "Inputs arrive as 60 slides.",
+  "impact": "Leaders do not steer and clause 9.3 is not met.",
+  "implementer": "Send a two-page paper with all required inputs and five decisions.",
+  "auditor": "Compare minutes with the required inputs and follow decisions to results.",
+  "evidence": "Minutes, actions, results",
+  "docs": "Management review procedure",
+  "resolution": "Ninety minutes, decisions first, information second.",
+  "lessons": "No decision means no review.",
+  "controls": [
+   "5.35",
+   "5.4"
+  ]
+ }
+]

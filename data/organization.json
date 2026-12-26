@@ -1,0 +1,1117 @@
+{
+ "profile": {
+  "name": "Gulf Integrated Services Company",
+  "short": "GISC",
+  "industry": "IT Services, Healthcare Support, Facilities Management and Enterprise Operations",
+  "employees": 1200,
+  "hq": "Riyadh",
+  "branches": [
+   "Khobar",
+   "Jeddah",
+   "Dammam",
+   "Jubail"
+  ],
+  "technology": [
+   "Microsoft 365",
+   "Microsoft Entra ID",
+   "On-premises Active Directory",
+   "Azure",
+   "VMware",
+   "Fortinet firewalls",
+   "Endpoint protection and EDR",
+   "ServiceNow ITSM",
+   "Third-party cloud services"
+  ],
+  "mission": "Reliable support services for hospitals, companies and public sites across the Kingdom."
+ },
+ "departments": [
+  {
+   "id": "IT",
+   "name": "IT",
+   "head": "Khalid Al-Otaibi",
+   "staff": 64,
+   "site": "Riyadh",
+   "role": "Runs Microsoft 365, Azure, VMware, network and service desk"
+  },
+  {
+   "id": "SEC",
+   "name": "Information Security",
+   "head": "Sara Al-Harbi",
+   "staff": 14,
+   "site": "Riyadh",
+   "role": "Owns the ISMS, SOC, IAM and vulnerability management"
+  },
+  {
+   "id": "HR",
+   "name": "Human Resources",
+   "head": "Noura Al-Qahtani",
+   "staff": 22,
+   "site": "Riyadh",
+   "role": "Hiring, leavers, training and staff records"
+  },
+  {
+   "id": "FIN",
+   "name": "Finance",
+   "head": "Faisal Al-Dossari",
+   "staff": 31,
+   "site": "Riyadh",
+   "role": "Budget, payroll, ERP and invoicing"
+  },
+  {
+   "id": "PROC",
+   "name": "Procurement",
+   "head": "Omar Siddiq",
+   "staff": 16,
+   "site": "Riyadh",
+   "role": "Supplier selection, contracts and renewals"
+  },
+  {
+   "id": "LEG",
+   "name": "Legal",
+   "head": "Reem Al-Shammari",
+   "staff": 7,
+   "site": "Riyadh",
+   "role": "Contracts, privacy, regulatory duties"
+  },
+  {
+   "id": "OPS",
+   "name": "Operations",
+   "head": "Tariq Mansour",
+   "staff": 870,
+   "site": "Dammam",
+   "role": "Healthcare support and field services at client sites"
+  },
+  {
+   "id": "FAC",
+   "name": "Facilities",
+   "head": "Yousef Al-Zahrani",
+   "staff": 158,
+   "site": "Khobar",
+   "role": "Buildings, power, cooling, physical access"
+  },
+  {
+   "id": "EXEC",
+   "name": "Executive Management",
+   "head": "Abdulrahman Al-Saleh",
+   "staff": 9,
+   "site": "Riyadh",
+   "role": "Direction, budget and risk decisions"
+  },
+  {
+   "id": "IA",
+   "name": "Internal Audit",
+   "head": "Huda Al-Mutairi",
+   "staff": 9,
+   "site": "Riyadh",
+   "role": "Independent assurance to the Audit Committee"
+  }
+ ],
+ "people": [
+  {
+   "id": "P01",
+   "name": "Abdulrahman Al-Saleh",
+   "title": "Chief Executive Officer",
+   "dept": "EXEC"
+  },
+  {
+   "id": "P02",
+   "name": "Sara Al-Harbi",
+   "title": "CISO",
+   "dept": "SEC"
+  },
+  {
+   "id": "P03",
+   "name": "Khalid Al-Otaibi",
+   "title": "IT Director",
+   "dept": "IT"
+  },
+  {
+   "id": "P04",
+   "name": "Noura Al-Qahtani",
+   "title": "HR Director",
+   "dept": "HR"
+  },
+  {
+   "id": "P05",
+   "name": "Faisal Al-Dossari",
+   "title": "Finance Manager",
+   "dept": "FIN"
+  },
+  {
+   "id": "P06",
+   "name": "Omar Siddiq",
+   "title": "Procurement Manager",
+   "dept": "PROC"
+  },
+  {
+   "id": "P07",
+   "name": "Reem Al-Shammari",
+   "title": "Legal Counsel",
+   "dept": "LEG"
+  },
+  {
+   "id": "P08",
+   "name": "Tariq Mansour",
+   "title": "Operations Director",
+   "dept": "OPS"
+  },
+  {
+   "id": "P09",
+   "name": "Yousef Al-Zahrani",
+   "title": "Facilities Manager",
+   "dept": "FAC"
+  },
+  {
+   "id": "P10",
+   "name": "Huda Al-Mutairi",
+   "title": "Internal Audit Manager",
+   "dept": "IA"
+  },
+  {
+   "id": "P11",
+   "name": "Bilal Rahman",
+   "title": "IAM Lead",
+   "dept": "SEC"
+  },
+  {
+   "id": "P12",
+   "name": "Lina Haddad",
+   "title": "SOC Lead",
+   "dept": "SEC"
+  },
+  {
+   "id": "P13",
+   "name": "Imran Qureshi",
+   "title": "IT Operations Manager",
+   "dept": "IT"
+  },
+  {
+   "id": "P14",
+   "name": "Maha Al-Ghamdi",
+   "title": "Cloud Architect",
+   "dept": "IT"
+  },
+  {
+   "id": "P15",
+   "name": "Sami Nasser",
+   "title": "Network Manager",
+   "dept": "IT"
+  },
+  {
+   "id": "P16",
+   "name": "Dana Khoury",
+   "title": "Development Lead",
+   "dept": "IT"
+  },
+  {
+   "id": "P17",
+   "name": "Ahmed Bakri",
+   "title": "BCM Manager",
+   "dept": "OPS"
+  },
+  {
+   "id": "P18",
+   "name": "Hassan Idris",
+   "title": "Senior Internal Auditor",
+   "dept": "IA"
+  },
+  {
+   "id": "P19",
+   "name": "Fatimah Al-Juhani",
+   "title": "PMO Manager",
+   "dept": "IT"
+  },
+  {
+   "id": "P20",
+   "name": "You",
+   "title": "Lead Implementer / Lead Auditor (learner)",
+   "dept": "SEC"
+  }
+ ],
+ "assets": [
+  {
+   "id": "AS-01",
+   "name": "Microsoft 365 tenant",
+   "type": "Cloud service",
+   "owner": "IT Director",
+   "dept": "IT",
+   "site": "Cloud",
+   "classification": "Confidential",
+   "C": 5,
+   "I": 4,
+   "A": 5,
+   "supplier": "",
+   "supports": "E-mail, Teams and SharePoint for all staff"
+  },
+  {
+   "id": "AS-02",
+   "name": "Microsoft Entra ID",
+   "type": "Cloud service",
+   "owner": "IAM Lead",
+   "dept": "SEC",
+   "site": "Cloud",
+   "classification": "Restricted",
+   "C": 5,
+   "I": 5,
+   "A": 5,
+   "supplier": "",
+   "supports": "Sign-in to nearly every system"
+  },
+  {
+   "id": "AS-03",
+   "name": "On-premises Active Directory",
+   "type": "System",
+   "owner": "IAM Lead",
+   "dept": "SEC",
+   "site": "Riyadh",
+   "classification": "Restricted",
+   "C": 5,
+   "I": 5,
+   "A": 5,
+   "supplier": "",
+   "supports": "Sign-in for servers and older applications"
+  },
+  {
+   "id": "AS-04",
+   "name": "ERP system",
+   "type": "Application",
+   "owner": "Finance Manager",
+   "dept": "FIN",
+   "site": "Riyadh",
+   "classification": "Confidential",
+   "C": 4,
+   "I": 5,
+   "A": 5,
+   "supplier": "SUP-04",
+   "supports": "Payroll, invoicing and purchasing"
+  },
+  {
+   "id": "AS-05",
+   "name": "Azure production subscription",
+   "type": "Cloud service",
+   "owner": "Cloud Architect",
+   "dept": "IT",
+   "site": "Cloud",
+   "classification": "Confidential",
+   "C": 4,
+   "I": 4,
+   "A": 5,
+   "supplier": "",
+   "supports": "Client portal and integration services"
+  },
+  {
+   "id": "AS-06",
+   "name": "VMware cluster",
+   "type": "Infrastructure",
+   "owner": "IT Operations Manager",
+   "dept": "IT",
+   "site": "Riyadh",
+   "classification": "Internal",
+   "C": 3,
+   "I": 4,
+   "A": 5,
+   "supplier": "SUP-07",
+   "supports": "Hosts 140 virtual servers"
+  },
+  {
+   "id": "AS-07",
+   "name": "Fortinet firewall pair",
+   "type": "Infrastructure",
+   "owner": "Network Manager",
+   "dept": "IT",
+   "site": "Riyadh",
+   "classification": "Restricted",
+   "C": 4,
+   "I": 5,
+   "A": 5,
+   "supplier": "SUP-06",
+   "supports": "Internet edge and branch VPN"
+  },
+  {
+   "id": "AS-08",
+   "name": "ServiceNow ITSM",
+   "type": "Application",
+   "owner": "IT Operations Manager",
+   "dept": "IT",
+   "site": "Cloud",
+   "classification": "Internal",
+   "C": 3,
+   "I": 4,
+   "A": 4,
+   "supplier": "SUP-05",
+   "supports": "Incidents, changes and access requests"
+  },
+  {
+   "id": "AS-09",
+   "name": "Healthcare scheduling application",
+   "type": "Application",
+   "owner": "Operations Director",
+   "dept": "OPS",
+   "site": "Riyadh",
+   "classification": "Restricted",
+   "C": 5,
+   "I": 5,
+   "A": 5,
+   "supplier": "SUP-02",
+   "supports": "Patient appointment support for clients"
+  },
+  {
+   "id": "AS-10",
+   "name": "Human resources database",
+   "type": "Database",
+   "owner": "HR Director",
+   "dept": "HR",
+   "site": "Riyadh",
+   "classification": "Restricted",
+   "C": 5,
+   "I": 4,
+   "A": 3,
+   "supplier": "",
+   "supports": "Employee records and medical leave files"
+  },
+  {
+   "id": "AS-11",
+   "name": "Backup platform",
+   "type": "System",
+   "owner": "IT Operations Manager",
+   "dept": "IT",
+   "site": "Riyadh",
+   "classification": "Restricted",
+   "C": 4,
+   "I": 5,
+   "A": 5,
+   "supplier": "SUP-03",
+   "supports": "Recovery of servers and databases"
+  },
+  {
+   "id": "AS-12",
+   "name": "SIEM platform",
+   "type": "System",
+   "owner": "SOC Lead",
+   "dept": "SEC",
+   "site": "Riyadh",
+   "classification": "Confidential",
+   "C": 4,
+   "I": 5,
+   "A": 4,
+   "supplier": "SUP-08",
+   "supports": "Detection and investigation"
+  },
+  {
+   "id": "AS-13",
+   "name": "Corporate laptops",
+   "type": "Hardware",
+   "owner": "IT Operations Manager",
+   "dept": "IT",
+   "site": "All sites",
+   "classification": "Confidential",
+   "C": 4,
+   "I": 3,
+   "A": 3,
+   "supplier": "",
+   "supports": "Daily work of 780 users"
+  },
+  {
+   "id": "AS-14",
+   "name": "Corporate mobile phones",
+   "type": "Hardware",
+   "owner": "IT Operations Manager",
+   "dept": "IT",
+   "site": "All sites",
+   "classification": "Internal",
+   "C": 3,
+   "I": 2,
+   "A": 3,
+   "supplier": "",
+   "supports": "Field teams and managers"
+  },
+  {
+   "id": "AS-15",
+   "name": "Riyadh data centre",
+   "type": "Facility",
+   "owner": "Facilities Manager",
+   "dept": "FAC",
+   "site": "Riyadh",
+   "classification": "Restricted",
+   "C": 4,
+   "I": 4,
+   "A": 5,
+   "supplier": "",
+   "supports": "Hosts on-premises systems"
+  },
+  {
+   "id": "AS-16",
+   "name": "Branch network rooms",
+   "type": "Facility",
+   "owner": "Facilities Manager",
+   "dept": "FAC",
+   "site": "Branches",
+   "classification": "Internal",
+   "C": 2,
+   "I": 3,
+   "A": 4,
+   "supplier": "",
+   "supports": "Connectivity in Khobar, Jeddah, Dammam and Jubail"
+  },
+  {
+   "id": "AS-17",
+   "name": "Legacy file server",
+   "type": "System",
+   "owner": "IT Operations Manager",
+   "dept": "IT",
+   "site": "Riyadh",
+   "classification": "Confidential",
+   "C": 4,
+   "I": 3,
+   "A": 3,
+   "supplier": "",
+   "supports": "Shared folders for Finance, HR and Operations"
+  },
+  {
+   "id": "AS-18",
+   "name": "Azure storage accounts",
+   "type": "Cloud service",
+   "owner": "Cloud Architect",
+   "dept": "IT",
+   "site": "Cloud",
+   "classification": "Confidential",
+   "C": 5,
+   "I": 4,
+   "A": 3,
+   "supplier": "",
+   "supports": "Reports and exports for clients"
+  },
+  {
+   "id": "AS-19",
+   "name": "Client contracts archive",
+   "type": "Information",
+   "owner": "Legal Counsel",
+   "dept": "LEG",
+   "site": "Riyadh",
+   "classification": "Confidential",
+   "C": 4,
+   "I": 4,
+   "A": 2,
+   "supplier": "",
+   "supports": "Contract obligations and disputes"
+  },
+  {
+   "id": "AS-20",
+   "name": "Building management system",
+   "type": "System",
+   "owner": "Facilities Manager",
+   "dept": "FAC",
+   "site": "Khobar",
+   "classification": "Internal",
+   "C": 2,
+   "I": 4,
+   "A": 4,
+   "supplier": "SUP-09",
+   "supports": "Cooling and door control"
+  },
+  {
+   "id": "AS-21",
+   "name": "Integration scripts repository",
+   "type": "Information",
+   "owner": "Development Lead",
+   "dept": "IT",
+   "site": "Cloud",
+   "classification": "Confidential",
+   "C": 4,
+   "I": 5,
+   "A": 3,
+   "supplier": "",
+   "supports": "Data exchange between ERP, HR and ServiceNow"
+  },
+  {
+   "id": "AS-22",
+   "name": "Client portal",
+   "type": "Application",
+   "owner": "Operations Director",
+   "dept": "OPS",
+   "site": "Cloud",
+   "classification": "Confidential",
+   "C": 4,
+   "I": 4,
+   "A": 5,
+   "supplier": "SUP-02",
+   "supports": "Client reports and requests"
+  },
+  {
+   "id": "AS-23",
+   "name": "Privileged admin workstations",
+   "type": "Hardware",
+   "owner": "IAM Lead",
+   "dept": "SEC",
+   "site": "Riyadh",
+   "classification": "Restricted",
+   "C": 5,
+   "I": 5,
+   "A": 3,
+   "supplier": "",
+   "supports": "Administration of critical systems"
+  },
+  {
+   "id": "AS-24",
+   "name": "Disaster recovery site",
+   "type": "Facility",
+   "owner": "IT Operations Manager",
+   "dept": "IT",
+   "site": "Dammam",
+   "classification": "Restricted",
+   "C": 4,
+   "I": 4,
+   "A": 5,
+   "supplier": "SUP-10",
+   "supports": "Recovery of critical services"
+  }
+ ],
+ "suppliers": [
+  {
+   "id": "SUP-01",
+   "name": "Najd Payroll Bureau",
+   "service": "Payroll processing support",
+   "tier": "High",
+   "dataAccess": "Employee personal and pay data",
+   "contractEnd": "D+95",
+   "assessed": "D-420",
+   "score": 58,
+   "clauses": "No breach notice clause",
+   "note": "Assessment is out of date"
+  },
+  {
+   "id": "SUP-02",
+   "name": "CarePath Software",
+   "service": "Healthcare scheduling and portal software",
+   "tier": "High",
+   "dataAccess": "Patient appointment data",
+   "contractEnd": "D+210",
+   "assessed": "D-120",
+   "score": 74,
+   "clauses": "Complete",
+   "note": "Penetration test summary received"
+  },
+  {
+   "id": "SUP-03",
+   "name": "SafeVault Backup Services",
+   "service": "Off-site backup storage",
+   "tier": "High",
+   "dataAccess": "Encrypted backups",
+   "contractEnd": "D+40",
+   "assessed": "Never",
+   "score": 0,
+   "clauses": "No breach notice clause",
+   "note": "Never assessed; renewal is close"
+  },
+  {
+   "id": "SUP-04",
+   "name": "Tamkeen ERP Partners",
+   "service": "ERP support with remote access",
+   "tier": "High",
+   "dataAccess": "Finance data through remote access",
+   "contractEnd": "D+300",
+   "assessed": "D-60",
+   "score": 66,
+   "clauses": "Complete",
+   "note": "Shared remote account found"
+  },
+  {
+   "id": "SUP-05",
+   "name": "FlowDesk Consulting",
+   "service": "ServiceNow configuration",
+   "tier": "Medium",
+   "dataAccess": "Ticket data",
+   "contractEnd": "D+150",
+   "assessed": "D-200",
+   "score": 81,
+   "clauses": "Complete",
+   "note": "No open issue"
+  },
+  {
+   "id": "SUP-06",
+   "name": "Gulf NetSecure",
+   "service": "Firewall support",
+   "tier": "High",
+   "dataAccess": "Network configuration",
+   "contractEnd": "D+365",
+   "assessed": "D-90",
+   "score": 79,
+   "clauses": "Complete",
+   "note": "Two staff left, access removed late"
+  },
+  {
+   "id": "SUP-07",
+   "name": "VirtuCore Arabia",
+   "service": "VMware support",
+   "tier": "Medium",
+   "dataAccess": "Infrastructure metadata",
+   "contractEnd": "D+30",
+   "assessed": "Never",
+   "score": 0,
+   "clauses": "No audit right",
+   "note": "Never assessed"
+  },
+  {
+   "id": "SUP-08",
+   "name": "WatchPoint SOC",
+   "service": "After-hours monitoring proposal",
+   "tier": "High",
+   "dataAccess": "Security logs",
+   "contractEnd": "D+20",
+   "assessed": "D-15",
+   "score": 70,
+   "clauses": "Draft",
+   "note": "Contract under negotiation"
+  },
+  {
+   "id": "SUP-09",
+   "name": "CoolAir Building Systems",
+   "service": "Building management maintenance",
+   "tier": "Medium",
+   "dataAccess": "Building network access",
+   "contractEnd": "D+180",
+   "assessed": "Never",
+   "score": 0,
+   "clauses": "No breach notice clause",
+   "note": "Has permanent remote access"
+  },
+  {
+   "id": "SUP-10",
+   "name": "Eastern Colocation",
+   "service": "Disaster recovery hosting",
+   "tier": "High",
+   "dataAccess": "Hosted replicas",
+   "contractEnd": "D+500",
+   "assessed": "Never",
+   "score": 0,
+   "clauses": "No breach notice clause",
+   "note": "Assurance report requested"
+  }
+ ],
+ "policies": [
+  {
+   "id": "ISP",
+   "title": "Information Security Policy",
+   "type": "Policy",
+   "owner": "CISO",
+   "approver": "Chief Executive Officer",
+   "version": "4.0",
+   "approved": "D-60",
+   "review": "D+305",
+   "status": "Approved",
+   "purpose": "Set the direction for protecting information of GISC, its clients and its employees.",
+   "rules": [
+    "We protect confidentiality, integrity and availability in line with risk",
+    "We set security objectives and review them every quarter",
+    "We meet legal, regulatory and contractual requirements that apply",
+    "We improve the ISMS continually",
+    "Everyone reports suspicious events at once",
+    "Exceptions need approval and an end date"
+   ],
+   "roles": "The CEO approves this policy. The CISO runs the ISMS. Managers make sure that their teams follow it.",
+   "records": "Acknowledgements, objectives, review minutes",
+   "controls": [
+    "5.1",
+    "5.2",
+    "5.4"
+   ]
+  },
+  {
+   "id": "ACP",
+   "title": "Access Control Policy",
+   "type": "Policy",
+   "owner": "IAM Lead",
+   "approver": "CISO",
+   "version": "3.1",
+   "approved": "D-150",
+   "review": "D+215",
+   "status": "Approved",
+   "purpose": "Make sure that people have only the access they need, for as long as they need it.",
+   "rules": [
+    "Access follows role and need",
+    "The information owner approves access",
+    "Rights are removed by the end of the last working day",
+    "On a role change, old rights are removed first",
+    "Owners review access to critical systems every quarter",
+    "Shared accounts need an owner and a reason"
+   ],
+   "roles": "HR sends the notice on the same day. IT removes access. Owners review.",
+   "records": "Requests, reviews, leaver tickets",
+   "controls": [
+    "5.15",
+    "5.16",
+    "5.18",
+    "8.2",
+    "8.3"
+   ]
+  },
+  {
+   "id": "AUP",
+   "title": "Acceptable Use Policy",
+   "type": "Policy",
+   "owner": "CISO",
+   "approver": "HR Director",
+   "version": "2.3",
+   "approved": "D-120",
+   "review": "D+245",
+   "status": "Approved",
+   "purpose": "Explain what is allowed with company devices, accounts and information.",
+   "rules": [
+    "Company information stays in approved services",
+    "No private mail or private cloud for company files",
+    "Lock the screen when you leave",
+    "Do not enter confidential data into AI tools that are not approved",
+    "Report loss of a device within one hour",
+    "Limited personal use is allowed"
+   ],
+   "roles": "Every user follows it. Managers answer questions.",
+   "records": "Signed acknowledgements",
+   "controls": [
+    "5.10",
+    "7.7",
+    "8.1"
+   ]
+  },
+  {
+   "id": "AMP",
+   "title": "Asset Management Policy",
+   "type": "Policy",
+   "owner": "IT Operations Manager",
+   "approver": "IT Director",
+   "version": "2.0",
+   "approved": "D-240",
+   "review": "D+125",
+   "status": "Approved",
+   "purpose": "Know what we have, who owns it and how to protect it.",
+   "rules": [
+    "Each asset has an owner",
+    "New assets are recorded before use",
+    "The inventory is compared with discovery tools each quarter",
+    "Assets are returned on leaving",
+    "Disposal needs a certificate with serial number"
+   ],
+   "roles": "Owners confirm their list twice a year.",
+   "records": "Register, comparison, certificates",
+   "controls": [
+    "5.9",
+    "5.11",
+    "7.10",
+    "7.14"
+   ]
+  },
+  {
+   "id": "RMP",
+   "title": "Risk Management Procedure",
+   "type": "Procedure",
+   "owner": "CISO",
+   "approver": "Chief Executive Officer",
+   "version": "3.0",
+   "approved": "D-85",
+   "review": "D+280",
+   "status": "Approved",
+   "purpose": "Describe one way to assess and treat risk that gives comparable results.",
+   "rules": [
+    "Score is likelihood times impact from 1 to 5",
+    "Up to 9: a director may accept. 10 to 14: CISO and director. 15 or more: CEO",
+    "Each risk has an owner outside the security team when possible",
+    "Full review yearly and after major change",
+    "Acceptance always has an end date"
+   ],
+   "roles": "Risk owners decide. CISO keeps the method. Internal Audit checks.",
+   "records": "Register, plan, acceptances",
+   "controls": [
+    "5.7",
+    "5.8"
+   ]
+  },
+  {
+   "id": "IMP",
+   "title": "Incident Management Procedure",
+   "type": "Procedure",
+   "owner": "SOC Lead",
+   "approver": "CISO",
+   "version": "3.2",
+   "approved": "D-100",
+   "review": "D+265",
+   "status": "Approved",
+   "purpose": "Detect, contain and learn from incidents in a repeatable way.",
+   "rules": [
+    "Report through the button, hotline or service desk",
+    "SOC decides severity within 30 minutes",
+    "Contain before restore",
+    "Legal decides on notices to authorities",
+    "Keep evidence with chain of custody",
+    "Review within 10 days with actions"
+   ],
+   "roles": "SOC Lead leads. CEO is informed of critical cases.",
+   "records": "Incident record, timeline, review",
+   "controls": [
+    "5.24",
+    "5.25",
+    "5.26",
+    "5.27",
+    "5.28",
+    "6.8"
+   ]
+  },
+  {
+   "id": "BCP",
+   "title": "Business Continuity Policy",
+   "type": "Policy",
+   "owner": "BCM Manager",
+   "approver": "Chief Executive Officer",
+   "version": "1.4",
+   "approved": "D-400",
+   "review": "D-35",
+   "status": "Review Overdue",
+   "purpose": "Keep important services running and recover in the agreed time.",
+   "rules": [
+    "Impact analysis each year",
+    "Each critical service has RTO and RPO",
+    "Plans are tested yearly",
+    "Security controls stay active during disruption"
+   ],
+   "roles": "Service owners set targets. IT shows that it can meet them.",
+   "records": "Impact analysis, test reports",
+   "controls": [
+    "5.29",
+    "5.30",
+    "8.14"
+   ]
+  },
+  {
+   "id": "BKP",
+   "title": "Backup Policy",
+   "type": "Policy",
+   "owner": "IT Operations Manager",
+   "approver": "IT Director",
+   "version": "2.1",
+   "approved": "D-190",
+   "review": "D+175",
+   "status": "Approved",
+   "purpose": "Make sure that data can be restored.",
+   "rules": [
+    "Daily backup of critical systems",
+    "One copy that cannot be changed",
+    "Full restore test each quarter",
+    "Two persons can access the keys",
+    "Failed jobs are solved within one day"
+   ],
+   "roles": "IT Operations runs it. Data owners confirm restored data.",
+   "records": "Job reports, restore tests",
+   "controls": [
+    "8.13"
+   ]
+  },
+  {
+   "id": "VMP",
+   "title": "Vulnerability Management Procedure",
+   "type": "Procedure",
+   "owner": "SOC Lead",
+   "approver": "IT Director",
+   "version": "2.4",
+   "approved": "D-130",
+   "review": "D+235",
+   "status": "Approved",
+   "purpose": "Find and fix technical weaknesses on time.",
+   "rules": [
+    "Weekly scan of internet-facing systems, monthly for others",
+    "Critical 14 days, high 30, medium 90",
+    "Active attack: decide within 24 hours",
+    "Late items need an approved exception",
+    "Check closure with a new scan"
+   ],
+   "roles": "SOC scans. System owners fix. IT Director receives overdue list.",
+   "records": "Scans, tickets, exceptions",
+   "controls": [
+    "8.8",
+    "5.7"
+   ]
+  },
+  {
+   "id": "CMP",
+   "title": "Change Management Procedure",
+   "type": "Procedure",
+   "owner": "IT Operations Manager",
+   "approver": "IT Director",
+   "version": "3.0",
+   "approved": "D-210",
+   "review": "D+155",
+   "status": "Approved",
+   "purpose": "Change systems without breaking service or security.",
+   "rules": [
+    "Each change has reason, risk, test and way back",
+    "Change board approves normal changes",
+    "Emergency change: fix, then record and review within 5 days",
+    "The person who makes the change does not approve it"
+   ],
+   "roles": "Requester, approver and implementer are different people.",
+   "records": "Change records, reviews",
+   "controls": [
+    "8.32",
+    "8.31",
+    "5.37"
+   ]
+  },
+  {
+   "id": "SSP",
+   "title": "Supplier Security Policy",
+   "type": "Policy",
+   "owner": "Procurement Manager",
+   "approver": "Legal Counsel",
+   "version": "1.8",
+   "approved": "D-260",
+   "review": "D+105",
+   "status": "Approved",
+   "purpose": "Control the risk from suppliers during the whole relationship.",
+   "rules": [
+    "Tier each supplier by data and access",
+    "Assess high tier before contract and yearly",
+    "Contracts include breach notice, audit right and data return",
+    "Remote access is limited in time",
+    "Plan the exit"
+   ],
+   "roles": "Procurement manages. Security assesses. Legal writes clauses.",
+   "records": "Assessments, contracts, reviews",
+   "controls": [
+    "5.19",
+    "5.20",
+    "5.21",
+    "5.22",
+    "5.23"
+   ]
+  },
+  {
+   "id": "ICP",
+   "title": "Information Classification Policy",
+   "type": "Policy",
+   "owner": "CISO",
+   "approver": "Legal Counsel",
+   "version": "2.2",
+   "approved": "D-170",
+   "review": "D+195",
+   "status": "Approved",
+   "purpose": "Handle information according to its value.",
+   "rules": [
+    "Four levels: Public, Internal, Confidential, Restricted",
+    "The owner decides the level",
+    "Confidential and Restricted files carry a label",
+    "Restricted data moves only through approved channels",
+    "Delete when the retention time ends"
+   ],
+   "roles": "Information owners classify. Users follow the label.",
+   "records": "Label report, disposal record",
+   "controls": [
+    "5.12",
+    "5.13",
+    "5.14",
+    "5.33",
+    "8.10"
+   ]
+  },
+  {
+   "id": "AUTH",
+   "title": "Authentication Policy",
+   "type": "Policy",
+   "owner": "IAM Lead",
+   "approver": "CISO",
+   "version": "2.0",
+   "approved": "D-95",
+   "review": "D+270",
+   "status": "Approved",
+   "purpose": "Make sure that people are who they say they are.",
+   "rules": [
+    "MFA for all users",
+    "Phishing-resistant methods for administrators",
+    "At least 12 characters",
+    "Exceptions need approver and end date, 90 days at most",
+    "Old protocols are blocked",
+    "Confirm identity before each reset"
+   ],
+   "roles": "IAM Lead manages. Service desk checks identity.",
+   "records": "Coverage report, exceptions",
+   "controls": [
+    "5.17",
+    "8.5"
+   ]
+  },
+  {
+   "id": "LMP",
+   "title": "Logging and Monitoring Policy",
+   "type": "Policy",
+   "owner": "SOC Lead",
+   "approver": "CISO",
+   "version": "1.6",
+   "approved": "D-145",
+   "review": "D+220",
+   "status": "Approved",
+   "purpose": "Record and watch important events.",
+   "rules": [
+    "Critical systems send logs to the SIEM",
+    "Logs are kept 12 months",
+    "Administrators cannot change their logs",
+    "Critical alerts are looked at within 30 minutes",
+    "Clocks use two approved sources"
+   ],
+   "roles": "SOC watches. System owners make sure that logs arrive.",
+   "records": "Source list, alert records",
+   "controls": [
+    "8.15",
+    "8.16",
+    "8.17"
+   ]
+  },
+  {
+   "id": "IAP",
+   "title": "Internal Audit Procedure",
+   "type": "Procedure",
+   "owner": "Internal Audit Manager",
+   "approver": "Chief Executive Officer",
+   "version": "2.0",
+   "approved": "D-230",
+   "review": "D+135",
+   "status": "Approved",
+   "purpose": "Plan and run audits that people can trust.",
+   "rules": [
+    "Programme by risk and past results",
+    "Auditors do not audit own work",
+    "Findings state requirement, evidence and gap",
+    "Grading follows the written rules",
+    "Disagreements are recorded",
+    "Results go to management"
+   ],
+   "roles": "Internal Audit Manager leads. Audited areas give access.",
+   "records": "Programme, plans, reports",
+   "controls": [
+    "5.35",
+    "8.34"
+   ]
+  },
+  {
+   "id": "CAP",
+   "title": "Corrective Action Procedure",
+   "type": "Procedure",
+   "owner": "CISO",
+   "approver": "Chief Executive Officer",
+   "version": "1.5",
+   "approved": "D-110",
+   "review": "D+255",
+   "status": "Approved",
+   "purpose": "Remove causes so that problems do not return.",
+   "rules": [
+    "Correct at once",
+    "Find the cause within 10 days",
+    "Look for similar cases",
+    "Define the test of success before starting",
+    "Internal Audit verifies",
+    "Close only after the test is passed"
+   ],
+   "roles": "Owner acts. Auditor verifies. Management approves closure of major items.",
+   "records": "Action record, test result",
+   "controls": [
+    "5.27",
+    "5.36"
+   ]
+  }
+ ]
+}

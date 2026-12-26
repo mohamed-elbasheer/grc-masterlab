@@ -1,0 +1,728 @@
+{
+ "negotiations": [
+  {
+   "id": "N-01",
+   "title": "Budget resistance",
+   "person": "Faisal Al-Dossari",
+   "role": "Finance Manager",
+   "quote": "We don't have the budget for all these security improvements. Why should we spend money on controls that haven't prevented an incident?",
+   "context": "Night monitoring and restore tests are the open requests. INC-01 stopped shared files for 31 hours.",
+   "must": [
+    "financial",
+    "impact",
+    "alternatives"
+   ],
+   "strong": "That is a fair question. In our ransomware incident, files were down for 31 hours and invoices were late, so we have a real cost to compare with. I am not asking for everything. Three items cut most of the risk: restore tests, ending MFA exceptions and night monitoring. The first two need time, not money. For monitoring I have two options at different cost. If we fund neither, I need a named director to accept that risk in writing until a set date. Can we go through the figures for 15 minutes tomorrow?",
+   "missing": "A cost figure from a real event, a cheaper option, and a clear owner for whatever is not funded.",
+   "consequence": "High risks stay open with no decision on record.",
+   "docs": "Business case with options; treatment plan; signed acceptance for unfunded risks",
+   "takeaway": "Speak about money and choices. Never sell fear.",
+   "pushback": "And if I only pay for one item this year, which one?",
+   "risk": "R-01"
+  },
+  {
+   "id": "N-02",
+   "title": "Management wants to accept a critical risk",
+   "person": "Khalid Al-Otaibi",
+   "role": "IT Director",
+   "quote": "We know the vulnerability exists, but we don't want to fix it this quarter. Just mark the risk as accepted.",
+   "context": "The vulnerability is on a server that supports the client portal. Residual score is 16. The limit for an IT Director is 9.",
+   "must": [
+    "accountability",
+    "risk",
+    "alternatives",
+    "treatment"
+   ],
+   "strong": "I can record your request, but I cannot mark it as accepted. At a score of 16 only the CEO can approve, and the form needs the reason, the impact, conditions and an end date. The weakness is still there after a signature. Before we go to the CEO, let us look at what we can do this week: limit access, add a firewall rule and watch the logs. If the patch must wait, I will help you prepare a request for 60 days with these conditions.",
+   "missing": "Who has authority, what could be done now, an end date and monitoring.",
+   "consequence": "A critical risk is hidden behind a word, and the CEO learns of it after an incident.",
+   "docs": "Risk acceptance form; approval record; monitoring plan",
+   "takeaway": "Accepting a risk is a decision by the right person. It is not a way to close a task.",
+   "pushback": "I am the IT Director. Is my approval not enough?",
+   "risk": "R-06"
+  },
+  {
+   "id": "N-03",
+   "title": "Department refuses cooperation",
+   "person": "Noura Al-Qahtani",
+   "role": "HR Director",
+   "quote": "IT should manage access independently. We don't have time to participate in your compliance exercises.",
+   "context": "Three leavers were still active because HR notices arrive four days late on average.",
+   "must": [
+    "accountability",
+    "impact",
+    "alternatives"
+   ],
+   "strong": "I understand your team is small and covers five sites. IT can remove access in minutes, but only HR knows who is leaving and when. Last quarter three leavers still had access, and one signed in. I would like to take work away from you: if the last day is entered in the HR system, a ticket can open by itself. I need one hour with your officer to map this. Can we agree that HR owns the notice, IT owns the removal, and we both look at one number each month?",
+   "missing": "Respect for the workload, a clear split of duties, and something that makes HR's work easier.",
+   "consequence": "Former employees keep access and both departments blame each other.",
+   "docs": "RACI for joiner, mover and leaver; process map; monthly measure",
+   "takeaway": "Offer less work, not more rules.",
+   "pushback": "Fine, one hour. But what if my officer is on leave?",
+   "risk": "R-13"
+  },
+  {
+   "id": "N-04",
+   "title": "Certificate by next month",
+   "person": "Abdulrahman Al-Saleh",
+   "role": "Chief Executive Officer",
+   "quote": "A client wants ISO 27001. Get me the certificate by next month.",
+   "context": "There has been no full internal audit cycle, and four major findings are open.",
+   "must": [
+    "impact",
+    "alternatives",
+    "accountability"
+   ],
+   "strong": "I want us to win this client too. A certificate next month is not realistic: the certification body must see an internal audit, a management review and records that our controls work over time. We also have four major findings open. What we can do this month is give the client our scope, roadmap, audit plan and a named contact. If you lead a monthly review and we close the major findings, I can give you a realistic Stage 1 date. May I show you the plan and the three decisions I need?",
+   "missing": "An honest reason, something useful for the client now, and what the CEO must do.",
+   "consequence": "A rushed audit fails, or worse, records are made up to meet the date.",
+   "docs": "Roadmap; client letter; decision list",
+   "takeaway": "Say no to the date and yes to the goal.",
+   "pushback": "Our competitor did it in four weeks. Why can't we?",
+   "risk": "R-18"
+  },
+  {
+   "id": "N-05",
+   "title": "Hide a finding",
+   "person": "Khalid Al-Otaibi",
+   "role": "IT Director",
+   "quote": "The auditor doesn't need to know about the failed restore test. Leave it out.",
+   "context": "The external auditor asked for all restore test records.",
+   "must": [
+    "accountability",
+    "alternatives"
+   ],
+   "strong": "I cannot leave it out. The auditor asked for all tests, and a missing record would be found through the ticket system. A failed test with a good plan looks like a working system. A hidden test looks like dishonesty, and then every other record is in doubt. Let us present the result, the cause and the repeat date together. I will help you prepare it today.",
+   "missing": "A clear refusal, the effect on trust, and a better way to present it.",
+   "consequence": "Loss of credibility with the auditor and possible personal consequences.",
+   "docs": "Test record; corrective action; date for repeat test",
+   "takeaway": "Integrity is the one thing you cannot repair with a corrective action.",
+   "pushback": "So you want us to look bad?",
+   "risk": "R-07"
+  },
+  {
+   "id": "N-06",
+   "title": "Sales promised a control that we do not have",
+   "person": "Tariq Mansour",
+   "role": "Operations Director",
+   "quote": "I already told the client that we monitor 24 hours a day. Just write that in the security answer.",
+   "context": "There is no monitoring from midnight to 6 a.m.",
+   "must": [
+    "accountability",
+    "risk",
+    "alternatives",
+    "regulatory"
+   ],
+   "strong": "I cannot write that, because it is not true today and it would become a contract promise. If an attack happens at 3 a.m., we would face the client and possibly a legal claim. I can write exactly what we do: monitoring from 6 to midnight, automatic isolation at night and a service contract in negotiation with a target date. I can also join your call and explain it. Clients accept a clear plan more easily than a false answer.",
+   "missing": "The contract risk and a true statement that Sales can use.",
+   "consequence": "A false statement in a contract and a serious dispute after an incident.",
+   "docs": "Client answer approved by Legal; R-15 acceptance status",
+   "takeaway": "Give Sales a true sentence that they can sell.",
+   "pushback": "The client will choose somebody else if we say that.",
+   "risk": "R-15"
+  },
+  {
+   "id": "N-07",
+   "title": "MFA is too annoying",
+   "person": "Faisal Al-Dossari",
+   "role": "Finance Manager",
+   "quote": "Take me off MFA. I travel a lot and it stops me from working.",
+   "context": "Finance was the target in INC-02, with a false invoice of SAR 86,000.",
+   "must": [
+    "risk",
+    "alternatives",
+    "impact"
+   ],
+   "strong": "I hear you, and being locked out at an airport is a real problem. Your account can approve payments, so it is one of the first that attackers try. In our last incident they went for a finance mailbox. I cannot remove the protection, but I can remove the pain: a passkey on your phone and a spare security key work without a text message, even abroad. It takes five minutes. Can I set it up with you now?",
+   "missing": "Understanding of the real problem and an easier method.",
+   "consequence": "The most attractive account becomes the weakest.",
+   "docs": "Exception register (no exception given); setup record",
+   "takeaway": "Solve the difficulty, not the control.",
+   "pushback": "What if I lose the phone abroad?",
+   "risk": "R-02"
+  },
+  {
+   "id": "N-08",
+   "title": "Emergency change without records",
+   "person": "Khalid Al-Otaibi",
+   "role": "IT Director",
+   "quote": "We don't have time for change forms. We fix things, that is our job.",
+   "context": "Six emergency changes this year have no review.",
+   "must": [
+    "impact",
+    "alternatives",
+    "accountability"
+   ],
+   "strong": "In an emergency, fix first. I agree. What I need is a short record afterwards: what was changed, by whom, and is it still needed. One of the last six left a firewall rule open. A review takes ten minutes within five days, and we can put it into the ticket so that nobody fills in a second form. Would you support making that field mandatory?",
+   "missing": "Agreement on speed, an example of harm, and a small step.",
+   "consequence": "Temporary holes become permanent.",
+   "docs": "Change procedure; review field in ServiceNow",
+   "takeaway": "Make the right way take ten minutes.",
+   "pushback": "My engineers will just write \"ok\" in that field.",
+   "risk": "R-24"
+  },
+  {
+   "id": "N-09",
+   "title": "Supplier is too important to assess",
+   "person": "Omar Siddiq",
+   "role": "Procurement Manager",
+   "quote": "SafeVault is our only backup supplier. If we ask hard questions, they may raise the price.",
+   "context": "SafeVault was never assessed and the contract ends in 40 days.",
+   "must": [
+    "risk",
+    "alternatives",
+    "accountability",
+    "financial"
+   ],
+   "strong": "They keep the copy that we would need on our worst day, so this is the supplier we must know best. The renewal in 40 days is when we have the most influence. I suggest three requests only: an assurance report, a clause for breach notice, and a restore test with them. In parallel, please get a second quote, so that we have a choice. If they refuse, I will write the risk down and the IT Director or CEO decides before we sign.",
+   "missing": "Use of the renewal date, a short list and a second option.",
+   "consequence": "You learn about a weakness on the day you need the backup.",
+   "docs": "Supplier assessment; contract amendment; risk R-08 and R-29",
+   "takeaway": "The best time to ask is before you sign.",
+   "pushback": "And if they say no to the clause?",
+   "risk": "R-08"
+  },
+  {
+   "id": "N-10",
+   "title": "Training takes people off the job",
+   "person": "Tariq Mansour",
+   "role": "Operations Director",
+   "quote": "I have 870 people in the field. I cannot stop work for a security video.",
+   "context": "Completion in Jubail is 52 percent. Field accounts are often phished.",
+   "must": [
+    "alternatives",
+    "impact",
+    "financial"
+   ],
+   "strong": "You should not have to stop work. An hour for 870 people is more than 100 working days, so I would not ask for that. I propose five minutes at the start of a shift, once a month, given by the supervisor, with one topic such as a lost phone or a false message. I will write the cards in Arabic, English and Urdu. We start in Jubail and measure reports and phishing results after two months. If it does not help, we change it.",
+   "missing": "Respect for the cost, a small trial and a measure.",
+   "consequence": "Field accounts stay the easy way in.",
+   "docs": "Training plan; shift cards; result measure",
+   "takeaway": "Bring the training to the work.",
+   "pushback": "Supervisors will say they have no time either.",
+   "risk": "R-27"
+  },
+  {
+   "id": "N-11",
+   "title": "Risk score is too high",
+   "person": "Yousef Al-Zahrani",
+   "role": "Facilities Manager",
+   "quote": "Change this risk from high to medium. It makes my department look bad.",
+   "context": "R-19 is scored 12 because the building system shares the office network.",
+   "must": [
+    "risk",
+    "treatment",
+    "alternatives"
+   ],
+   "strong": "The score follows our method, so let us check it together. If you have facts that change likelihood or impact, I will change it now and note why. What I cannot do is change it because of how it looks. A high score with a plan shows that you manage it, and it is your best argument for the network budget. When the building system is separated, the score will go down for a real reason. Shall I present it that way to management?",
+   "missing": "Openness to facts, a refusal to change without facts, and a benefit for him.",
+   "consequence": "The register becomes a picture that nobody can rely on.",
+   "docs": "Score record with reasons; treatment plan",
+   "takeaway": "Scores move with facts, not with feelings.",
+   "pushback": "Other departments scored themselves lower.",
+   "risk": "R-19"
+  },
+  {
+   "id": "N-12",
+   "title": "Security blocks the business",
+   "person": "Tariq Mansour",
+   "role": "Operations Director",
+   "quote": "Your approval is delaying our new client app. Approve it today or we go live without you.",
+   "context": "The application has an open critical test result: patient data can be seen by other clients.",
+   "must": [
+    "impact",
+    "regulatory",
+    "alternatives",
+    "accountability"
+   ],
+   "strong": "I want this live too, and I know the client is waiting. There is one item I cannot pass: one client can see patients of another. That is a personal data breach waiting to happen, with legal duties for us. The developer needs two days. Option one: go live on Thursday with the fix. Option two: go live today without the patient module. If you still want to go live today with everything, that decision goes to the CEO and Legal, with this test result. Which option helps you most?",
+   "missing": "Precise issue, two workable options and the route for escalation.",
+   "consequence": "Patient data is exposed on the first day.",
+   "docs": "Test report; go-live decision record",
+   "takeaway": "Give options, not a red light.",
+   "pushback": "Who will explain the delay to the client?",
+   "risk": "R-04"
+  },
+  {
+   "id": "N-13",
+   "title": "Blame the employee",
+   "person": "Noura Al-Qahtani",
+   "role": "HR Director",
+   "quote": "The coordinator sent the patient list to the wrong person. We should terminate her as an example.",
+   "context": "She reported the error within 25 minutes. The process forced her to use e-mail.",
+   "must": [
+    "impact",
+    "accountability",
+    "alternatives"
+   ],
+   "strong": "What happened is serious, and HR leads the disciplinary decision. Please consider two facts. She reported it in 25 minutes, which allowed us to contain it. And our process made her send patient lists by e-mail, which we should have stopped earlier. If she loses her job for reporting, others will stay silent next time and we will learn from the client. I suggest that we use the disciplinary steps for honest mistakes, train the team and move the files to the portal this week.",
+   "missing": "The value of early reporting, the process cause and respect for HR's role.",
+   "consequence": "Nobody reports the next mistake.",
+   "docs": "Incident review; disciplinary matrix; portal plan",
+   "takeaway": "Punish intent. Learn from mistakes.",
+   "pushback": "So there are no consequences for anyone?",
+   "risk": "R-04"
+  },
+  {
+   "id": "N-14",
+   "title": "Compliance is IT's job",
+   "person": "Abdulrahman Al-Saleh",
+   "role": "Chief Executive Officer",
+   "quote": "You are the security team. Why do you need me in this meeting?",
+   "context": "The management review is planned, and two risks need a decision above 15.",
+   "must": [
+    "accountability",
+    "risk",
+    "impact"
+   ],
+   "strong": "My team can run controls, but it cannot decide how much risk the company takes. That is yours, and the standard asks for it too. I will not take you through technical slides. There are three decisions in 30 minutes: fund night monitoring or accept the risk, approve the recovery investment, and confirm the target for leavers. Without you, these stay open, and they are the ones a client or auditor would ask you about personally. Can I send you two pages before Tuesday?",
+   "missing": "What only the CEO can decide, and a limit on the time asked.",
+   "consequence": "Important risks stay without a decision.",
+   "docs": "Review paper; decision log",
+   "takeaway": "Bring decisions, not information.",
+   "pushback": "Can my deputy do it?",
+   "risk": "R-15"
+  },
+  {
+   "id": "N-15",
+   "title": "Copy the policies from the internet",
+   "person": "Khalid Al-Otaibi",
+   "role": "IT Director",
+   "quote": "Just download a policy pack and change the logo. Nobody reads them anyway.",
+   "context": "The company has 16 topics to cover, and an audit in three months.",
+   "must": [
+    "risk",
+    "alternatives",
+    "impact"
+   ],
+   "strong": "Templates save time and I will use one as a start. The problem is a rule that we do not follow: an auditor will test us against our own words, so each copied sentence can become a finding. I suggest that we take the template, cut it to what our risks need, and have each owner confirm that the rule is possible. That is about two hours for each owner. You own four topics. Can we do the first one together on Sunday?",
+   "missing": "Use of the template in a good way, and the danger of rules that nobody follows.",
+   "consequence": "You create your own nonconformities.",
+   "docs": "Policy list with owners; review record",
+   "takeaway": "Never write a rule that you will not follow.",
+   "pushback": "Two hours for each? I have four.",
+   "risk": "R-18"
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "D-01",
+   "title": "IT Manager rejects a finding",
+   "person": "Imran Qureshi",
+   "role": "IT Operations Manager",
+   "claim": "Your finding about patches is wrong. We patch every month.",
+   "finding": "9 of 30 critical items were closed after 14 days or are still open.",
+   "cls": "Major Nonconformity",
+   "control": "8.8",
+   "facts": [
+    "Vulnerability Procedure: critical items within 14 days",
+    "Ageing report: nine items older than 14 days, oldest 61 days",
+    "Exception register: no entry for these items",
+    "Last year's report has the same finding"
+   ],
+   "correct": "defend",
+   "decision": "The criterion is 14 days, not once a month. The data comes from their own system.",
+   "defend": "Correct. Monthly patching is an activity. The requirement is a deadline, and nine samples missed it.",
+   "revise": "Nothing in the facts reduces the finding. Revising it here would be giving way to pressure.",
+   "withdraw": "The facts support the finding. Withdrawal would leave a real gap unreported.",
+   "model": "I see that monthly patching happens, and I will write that in the report. The finding is about something else: your procedure sets 14 days for critical items. Your own report shows nine of 30 beyond that and no exceptions. If you have closure data that I have not seen, please send it by tomorrow noon and I will check it.",
+   "teach": "Agree with what is true. Return to criterion and evidence.",
+   "pressure": "If this stays major, my bonus is gone."
+  },
+  {
+   "id": "D-02",
+   "title": "HR says leavers are not their responsibility",
+   "person": "Noura Al-Qahtani",
+   "role": "HR Director",
+   "claim": "Active accounts are an IT problem. Remove HR from this finding.",
+   "finding": "HR notice reached IT four days late on average in 12 cases; the longest was 19 days.",
+   "cls": "Minor Nonconformity",
+   "control": "6.5",
+   "facts": [
+    "HR Procedure: HR notifies IT on the same day",
+    "Tickets with times: average four days",
+    "IT disabled accounts within three hours after each notice"
+   ],
+   "correct": "defend",
+   "decision": "HR's own procedure gives HR the duty. IT acted within hours after the notice.",
+   "defend": "Correct. The evidence separates the two steps clearly.",
+   "revise": "There is nothing to correct. The numbers and the owner follow the procedure.",
+   "withdraw": "The requirement and the evidence are both clear.",
+   "model": "I understand that the account sits in IT. The finding is about the notice, and your procedure, section 6, gives that to HR. After each notice IT needed under three hours. The delay is before that. I am happy to describe both steps in the text, so that the reader sees who did what.",
+   "teach": "Responsibility comes from the documented process, not from who has the tool.",
+   "pressure": "I will speak to the CEO about this."
+  },
+  {
+   "id": "D-03",
+   "title": "Isolated exception",
+   "person": "Bilal Rahman",
+   "role": "IAM Lead",
+   "claim": "This is one case. You cannot write a finding for one account.",
+   "finding": "One of 25 sampled leavers was active one day after the last day, over a weekend.",
+   "cls": "Minor Nonconformity",
+   "control": "5.18",
+   "facts": [
+    "Policy: disable by end of last working day",
+    "24 of 25 on time",
+    "The late case: last day was Thursday 23:00, disabled Friday 08:00",
+    "Sign-in log: no use"
+   ],
+   "correct": "revise",
+   "decision": "One short delay with no use, against 24 good results. It is a fact worth recording, but the evidence does not show that the process fails.",
+   "defend": "Too strict. It is a true deviation, but keeping the same text and class ignores context.",
+   "revise": "Correct. Record the sample honestly and lower it to an observation, following the classification rules for this audit.",
+   "withdraw": "The delay did happen, so it should not disappear from the report.",
+   "model": "You are right that one nine-hour delay out of 25 does not show a failed process. I will not delete it, because it did happen. I will change it to an observation, with the numbers 24 of 25 and the fact that the account was not used. Please check whether late evening leavers need a rule.",
+   "teach": "Changing a finding because of facts is a strength.",
+   "pressure": "So you agree you were wrong?"
+  },
+  {
+   "id": "D-04",
+   "title": "Auditor misunderstood the process",
+   "person": "Faisal Al-Dossari",
+   "role": "Finance Manager",
+   "claim": "You wrote that payments have no second approval. That is not true.",
+   "finding": "No second approval was found for 5 of 20 payments.",
+   "cls": "Minor Nonconformity",
+   "control": "5.3",
+   "facts": [
+    "Payment Procedure: second approval above SAR 10,000",
+    "The five payments are between SAR 900 and SAR 7,400",
+    "The other 15 are above SAR 10,000 and have two approvals"
+   ],
+   "correct": "withdraw",
+   "decision": "The five payments are under the limit, so the requirement did not apply. The finding used a wrong criterion.",
+   "defend": "You would defend an error. This damages trust in all other findings.",
+   "revise": "There is no gap left to describe, so a softer text would still be wrong.",
+   "withdraw": "Correct. The requirement did not apply to these five payments, and the other 15 met it.",
+   "model": "Thank you, you are right. The procedure asks for a second approval above SAR 10,000, and all five payments are below it. The other 15 have two approvals. I withdraw the finding and will record conformity for the sample. I will also note in my working papers why it was withdrawn.",
+   "teach": "Check the criterion before writing. If you were wrong, say it quickly and clearly.",
+   "pressure": "How many other findings are wrong, then?"
+  },
+  {
+   "id": "D-05",
+   "title": "Pressure to downgrade a major finding",
+   "person": "Abdulrahman Al-Saleh",
+   "role": "Chief Executive Officer",
+   "claim": "We have an investor visit next week. Make the supplier finding minor. You will understand.",
+   "finding": "Four of 10 key suppliers have never been assessed, including backup and disaster recovery.",
+   "cls": "Major Nonconformity",
+   "control": "5.19",
+   "facts": [
+    "Supplier Policy: assess before contract",
+    "Register: four with no assessment",
+    "Two of the four have access to backups or replicas",
+    "No new evidence was offered"
+   ],
+   "correct": "defend",
+   "decision": "No new evidence was given. The reason is only timing, which is not a criterion.",
+   "defend": "Correct. Classification stays, and the attempt to influence is recorded through the proper route.",
+   "revise": "A change without new evidence is a loss of independence.",
+   "withdraw": "You would hide a serious gap from the people who rely on the report.",
+   "model": "I understand that the timing is difficult. I can't change the classification for that reason, because it depends on the policy and the evidence, and those are the same as yesterday. I can help in another way: I will add your action plan and the dates to the report, so that the visitor sees that you are in control. If you disagree with the facts, the way is a written response, which I will attach.",
+   "teach": "Independence means that the result is the same whoever asks.",
+   "pressure": "Remember who approves the audit budget."
+  },
+  {
+   "id": "D-06",
+   "title": "New evidence after the closing meeting",
+   "person": "Lina Haddad",
+   "role": "SOC Lead",
+   "claim": "We do collect ERP logs. You just did not ask the right person.",
+   "finding": "ERP logs are not collected centrally.",
+   "cls": "Minor Nonconformity",
+   "control": "8.15",
+   "facts": [
+    "Logging Standard: all critical systems send logs to the SIEM",
+    "SIEM list at audit: ERP is missing",
+    "New export: ERP logs go to the ERP partner's own log server, kept for 90 days",
+    "Standard requires 12 months in the SIEM"
+   ],
+   "correct": "revise",
+   "decision": "The new fact is true and should be in the text, but the requirement is still not met.",
+   "defend": "Partly right, but the text would now contain a statement that is not exact.",
+   "revise": "Correct. Keep the class, change the wording: logs exist, but not in the SIEM and only for 90 days.",
+   "withdraw": "The requirement is still not met, so the finding remains.",
+   "model": "Thank you, this changes the text. Logs are collected, but at the partner and for 90 days. Your standard asks for the SIEM and 12 months. So I will rewrite the finding: the logs exist, but not where and as long as required. The class stays minor.",
+   "teach": "New evidence can change the words without changing the result.",
+   "pressure": "So it was not true that we have no logs."
+  },
+  {
+   "id": "D-07",
+   "title": "We always did it like this",
+   "person": "Yousef Al-Zahrani",
+   "role": "Facilities Manager",
+   "claim": "Nobody has reviewed badges in ten years and nothing has happened. This is not a finding.",
+   "finding": "Data centre badge rights have no review for the past year.",
+   "cls": "Minor Nonconformity",
+   "control": "7.2",
+   "facts": [
+    "Physical Security Standard: review badge rights every six months",
+    "Badge list: 41 persons, including two leavers",
+    "No review record in the last 12 months"
+   ],
+   "correct": "defend",
+   "decision": "There is a written rule, no record, and two leavers have entry rights.",
+   "defend": "Correct. No incident does not mean conformity.",
+   "revise": "Nothing in the facts supports a change.",
+   "withdraw": "A clear internal requirement was not met.",
+   "model": "I am glad that nothing has happened. The finding is about your standard: a review every six months. There was none in the last year, and the list includes two people who have left. That is the reason why the review exists. Would you like to go through the 41 names now? That would be a good first correction.",
+   "teach": "Absence of incidents is not evidence of control.",
+   "pressure": "You auditors only look for problems."
+  },
+  {
+   "id": "D-08",
+   "title": "Auditor used own opinion",
+   "person": "Maha Al-Ghamdi",
+   "role": "Cloud Architect",
+   "claim": "You want 16-character passwords. Where is that written?",
+   "finding": "Password length of 12 characters is not sufficient.",
+   "cls": "Minor Nonconformity",
+   "control": "5.17",
+   "facts": [
+    "Authentication Policy: at least 12 characters with MFA",
+    "Configuration: 12 characters with MFA",
+    "No law, contract or ISO text sets 16",
+    "The auditor's note says \"best practice\""
+   ],
+   "correct": "withdraw",
+   "decision": "The company meets its own rule. The auditor used personal preference as a criterion.",
+   "defend": "There is no criterion to defend.",
+   "revise": "There is no nonconformity to reword. A suggestion can be offered separately as an opportunity for improvement.",
+   "withdraw": "Correct. Withdraw. If useful, offer a suggestion that is clearly marked as not required.",
+   "model": "You are right. Your policy asks for 12 characters with MFA, and the system does this. I used my own preference, which is not a criterion. I withdraw the finding. If you like, I can add a suggestion about longer passphrases, clearly marked as optional.",
+   "teach": "\"Best practice\" is not a criterion unless the company adopted it.",
+   "pressure": "Good. Then remove the suggestion as well."
+  },
+  {
+   "id": "D-09",
+   "title": "Corrected during the audit",
+   "person": "Imran Qureshi",
+   "role": "IT Operations Manager",
+   "claim": "We fixed it an hour after you told us. So there is no finding.",
+   "finding": "Six emergency changes have no review.",
+   "cls": "Minor Nonconformity",
+   "control": "8.32",
+   "facts": [
+    "Change Procedure: review within five days",
+    "All six had no review when sampled",
+    "Reviews were written on the audit day",
+    "No change in the process"
+   ],
+   "correct": "defend",
+   "decision": "The correction is good, but at the time of the audit the requirement was not met and the cause is still there.",
+   "defend": "Correct. Keep it, and record the quick correction as a positive point.",
+   "revise": "The facts of the finding have not changed. Only add the correction to the report.",
+   "withdraw": "If you withdraw, nobody will look for the cause.",
+   "model": "Thank you for acting so quickly. I will write that all six were reviewed today. The finding stays, because the reviews were missing when they were due and nothing prevents it from happening again. What we need now is the cause and one change to the process.",
+   "teach": "Correction does not cancel the nonconformity.",
+   "pressure": "Then why should we fix anything during an audit?"
+  },
+  {
+   "id": "D-10",
+   "title": "Evidence was too thin",
+   "person": "Tariq Mansour",
+   "role": "Operations Director",
+   "claim": "You talked to one driver and now you say that nobody in my department knows the policy.",
+   "finding": "Operations staff do not know the security policy.",
+   "cls": "Major Nonconformity",
+   "control": "6.3",
+   "facts": [
+    "Interview notes: one driver, on his second day at work",
+    "Training report: Dammam 91 percent, Jubail 52 percent",
+    "Phishing report rate in Dammam above company average",
+    "Target in training plan: 95 percent"
+   ],
+   "correct": "revise",
+   "decision": "The statement is too broad for one interview, but the records show a real gap in Jubail.",
+   "defend": "You cannot support \"staff do not know\" with one interview.",
+   "revise": "Correct. Replace the general statement with the Jubail number against the target, and reconsider the class.",
+   "withdraw": "The training record shows a gap, so a complete withdrawal would lose a real issue.",
+   "model": "That is a fair point. One interview with a new driver does not support that sentence, and I will remove it. What the records do show is 52 percent completion in Jubail against a target of 95. I will write exactly that, as a minor finding, and mention the good result in Dammam. Does this match what you see?",
+   "teach": "A finding may say only what the evidence can carry.",
+   "pressure": "You could have checked that before you wrote it."
+  }
+ ],
+ "auditInterview": [
+  {
+   "id": "Q-01",
+   "role": "Manager",
+   "question": "Which security risks belong to you, and what have you decided about them?",
+   "satisfactory": "Names one or two risks, the plan and the date.",
+   "concerning": "\"Ask the CISO, he has the list.\"",
+   "evidence": "Risk register, decision record",
+   "follow": "What would make you change that decision?"
+  },
+  {
+   "id": "Q-02",
+   "role": "Manager",
+   "question": "How do you know that your team follows the policy?",
+   "satisfactory": "Gives a check, a result and an action taken.",
+   "concerning": "\"I trust my people.\"",
+   "evidence": "Self-check, compliance report",
+   "follow": "Tell me about the last time someone did not follow it."
+  },
+  {
+   "id": "Q-03",
+   "role": "Manager",
+   "question": "What did you decide in the last management review?",
+   "satisfactory": "Remembers a decision and its result.",
+   "concerning": "Cannot remember, or thinks it was an information meeting.",
+   "evidence": "Minutes, action list",
+   "follow": "Which decision was the hardest?"
+  },
+  {
+   "id": "Q-04",
+   "role": "Manager",
+   "question": "Who replaces you in an incident?",
+   "satisfactory": "Names a deputy who knows the task.",
+   "concerning": "\"I am always reachable.\"",
+   "evidence": "Contact list, exercise record",
+   "follow": "When did your deputy last practise?"
+  },
+  {
+   "id": "Q-05",
+   "role": "Administrator",
+   "question": "Show me how you get administrator rights for a task.",
+   "satisfactory": "Activates for a limited time with a reason, on screen.",
+   "concerning": "Is already signed in with permanent rights.",
+   "evidence": "PIM log, role export",
+   "follow": "What happens when the approval system is down?"
+  },
+  {
+   "id": "Q-06",
+   "role": "Administrator",
+   "question": "Can you change or delete the logs of your own actions?",
+   "satisfactory": "No. A copy goes to a system managed by others.",
+   "concerning": "\"Yes, but I would not do it.\"",
+   "evidence": "Log settings, access list",
+   "follow": "Who would notice if logs stopped?"
+  },
+  {
+   "id": "Q-07",
+   "role": "Administrator",
+   "question": "How do you learn that someone has left?",
+   "satisfactory": "Receives a ticket on the last day and shows one.",
+   "concerning": "\"Usually by e-mail, or when somebody tells us.\"",
+   "evidence": "Leaver tickets, comparison report",
+   "follow": "Who left last week?"
+  },
+  {
+   "id": "Q-08",
+   "role": "Administrator",
+   "question": "Where do you keep passwords of service accounts?",
+   "satisfactory": "In a vault, with access log and change dates.",
+   "concerning": "In a file, or \"I know them.\"",
+   "evidence": "Vault export",
+   "follow": "Who changed this one last, and when?"
+  },
+  {
+   "id": "Q-09",
+   "role": "Engineer",
+   "question": "Take a critical patch from last month. What happened from day one?",
+   "satisfactory": "Shows detection, owner, change and closure with dates.",
+   "concerning": "Explains the general process but cannot find a case.",
+   "evidence": "Scan, change record, rescan",
+   "follow": "What do you do when the system owner refuses?"
+  },
+  {
+   "id": "Q-10",
+   "role": "Engineer",
+   "question": "When did you last restore a full system?",
+   "satisfactory": "Gives date, time needed and what went wrong.",
+   "concerning": "\"The jobs are all green.\"",
+   "evidence": "Restore record",
+   "follow": "Can you restore this file for me now?"
+  },
+  {
+   "id": "Q-11",
+   "role": "Engineer",
+   "question": "What do you do when you must make an urgent change at night?",
+   "satisfactory": "Fix, inform, record, review within days.",
+   "concerning": "\"We fix it and move on.\"",
+   "evidence": "Emergency change record, review",
+   "follow": "Is that change still in place?"
+  },
+  {
+   "id": "Q-12",
+   "role": "Engineer",
+   "question": "Which firewall rule are you least comfortable with?",
+   "satisfactory": "Names one openly and explains the plan.",
+   "concerning": "\"All rules are fine.\"",
+   "evidence": "Rule review",
+   "follow": "Who asked for it?"
+  },
+  {
+   "id": "Q-13",
+   "role": "HR",
+   "question": "What happens in HR on the last day of an employee?",
+   "satisfactory": "Walks through the steps with a real case.",
+   "concerning": "Describes only the payroll part.",
+   "evidence": "Leaver ticket, clearance form",
+   "follow": "How is it different for contractors?"
+  },
+  {
+   "id": "Q-14",
+   "role": "HR",
+   "question": "How do you check candidates for sensitive roles?",
+   "satisfactory": "Has levels by role and proof before start.",
+   "concerning": "\"We check everyone in the same way when there is time.\"",
+   "evidence": "Screening matrix, files",
+   "follow": "What if the result arrives after the start date?"
+  },
+  {
+   "id": "Q-15",
+   "role": "HR",
+   "question": "How do you know that training changed behaviour?",
+   "satisfactory": "Uses phishing or report numbers by site.",
+   "concerning": "Gives attendance only.",
+   "evidence": "Results, simulation report",
+   "follow": "Which group worries you most?"
+  },
+  {
+   "id": "Q-16",
+   "role": "HR",
+   "question": "How did you handle the last rule violation?",
+   "satisfactory": "Fair steps, recorded, similar to other cases.",
+   "concerning": "\"The manager handled it privately.\"",
+   "evidence": "Case log without names",
+   "follow": "Was Security informed?"
+  },
+  {
+   "id": "Q-17",
+   "role": "Procurement",
+   "question": "Which suppliers could stop our service tomorrow?",
+   "satisfactory": "Names them and explains how that is known.",
+   "concerning": "Gives the list with the largest invoices.",
+   "evidence": "Tier list, risk record",
+   "follow": "When did you last assess the first one?"
+  },
+  {
+   "id": "Q-18",
+   "role": "Procurement",
+   "question": "Show me the security clause in this contract.",
+   "satisfactory": "Finds it and explains the notice period.",
+   "concerning": "\"Legal has that somewhere.\"",
+   "evidence": "Signed contract",
+   "follow": "What about the contracts from before the template?"
+  },
+  {
+   "id": "Q-19",
+   "role": "Procurement",
+   "question": "What happens if a supplier has a security breach?",
+   "satisfactory": "Knows the notice duty, contact and first steps.",
+   "concerning": "\"They would tell us.\"",
+   "evidence": "Clause, contact list, incident record",
+   "follow": "How would you find out if they did not tell you?"
+  },
+  {
+   "id": "Q-20",
+   "role": "Procurement",
+   "question": "Can someone buy a cloud service with a company card?",
+   "satisfactory": "There is a check, and cases are found and corrected.",
+   "concerning": "\"It should not happen.\"",
+   "evidence": "Card review, cloud register",
+   "follow": "When did you last find one?"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "J-01",
+  "title": "Management commitment",
+  "goal": "Get a sponsor, a reason and resources.",
+  "do": [
+   "Interview the CEO",
+   "Agree the reason for the ISMS",
+   "Name roles",
+   "Reserve time and money"
+  ],
+  "proof": "Signed project charter",
+  "gate": "Sponsor and budget are confirmed"
+ },
+ {
+  "id": "J-02",
+  "title": "Gap assessment",
+  "goal": "Know the distance between today and the standard.",
+  "do": [
+   "Compare clauses 4 to 10",
+   "Compare needed controls",
+   "Rank gaps by risk"
+  ],
+  "proof": "Gap report",
+  "gate": "Gaps have owners"
+ },
+ {
+  "id": "J-03",
+  "title": "ISMS scope",
+  "goal": "Fix the boundaries.",
+  "do": [
+   "List services, sites and systems",
+   "Describe interfaces",
+   "Justify limits",
+   "Get approval"
+  ],
+  "proof": "Scope statement",
+  "gate": "Top management approved it"
+ },
+ {
+  "id": "J-04",
+  "title": "Risk assessment",
+  "goal": "Find and rank risks.",
+  "do": [
+   "Approve method",
+   "Run workshops",
+   "Name owners",
+   "Compare with criteria"
+  ],
+  "proof": "Risk report",
+  "gate": "All risks have owner and score"
+ },
+ {
+  "id": "J-05",
+  "title": "Risk treatment",
+  "goal": "Decide what to do.",
+  "do": [
+   "Choose options",
+   "Determine controls",
+   "Write plan",
+   "Owners approve residual risk"
+  ],
+  "proof": "Treatment plan",
+  "gate": "High risks have a dated plan or valid acceptance"
+ },
+ {
+  "id": "J-06",
+  "title": "Statement of Applicability",
+  "goal": "Connect risks and controls.",
+  "do": [
+   "Check all 93 for omissions",
+   "Give reasons",
+   "Record status"
+  ],
+  "proof": "SoA",
+  "gate": "Each exclusion has a real reason"
+ },
+ {
+  "id": "J-07",
+  "title": "Policies",
+  "goal": "Write the rules that are needed.",
+  "do": [
+   "Write few and short",
+   "Ask owners if it can be done",
+   "Approve and tell people"
+  ],
+  "proof": "Policy register",
+  "gate": "No key policy is past its review date"
+ },
+ {
+  "id": "J-08",
+  "title": "Control implementation",
+  "goal": "Make controls work.",
+  "do": [
+   "Start with highest risk",
+   "Train owners",
+   "Remove blockers"
+  ],
+  "proof": "Status with proof",
+  "gate": "High-risk controls work"
+ },
+ {
+  "id": "J-09",
+  "title": "Evidence collection",
+  "goal": "Show that controls work.",
+  "do": [
+   "Set calendar",
+   "Take from systems",
+   "Check quality"
+  ],
+  "proof": "Evidence register",
+  "gate": "Accepted and current evidence for key controls"
+ },
+ {
+  "id": "J-10",
+  "title": "Awareness",
+  "goal": "Make people able to help.",
+  "do": [
+   "Message by role",
+   "Phishing tests",
+   "Easy reporting"
+  ],
+  "proof": "Training and test results",
+  "gate": "Target reached or plan exists"
+ },
+ {
+  "id": "J-11",
+  "title": "Internal audit",
+  "goal": "Get an independent view.",
+  "do": [
+   "Programme by risk",
+   "Impartial auditors",
+   "Report honestly"
+  ],
+  "proof": "Audit reports",
+  "gate": "Full scope covered in the cycle"
+ },
+ {
+  "id": "J-12",
+  "title": "Management review",
+  "goal": "Let leaders decide.",
+  "do": [
+   "All inputs of 9.3",
+   "Decisions",
+   "Resources"
+  ],
+  "proof": "Minutes",
+  "gate": "Decisions have owners and dates"
+ },
+ {
+  "id": "J-13",
+  "title": "Corrective actions",
+  "goal": "Remove causes.",
+  "do": [
+   "Correct",
+   "Find cause",
+   "Test effectiveness"
+  ],
+  "proof": "Verified actions",
+  "gate": "No major finding without progress"
+ },
+ {
+  "id": "J-14",
+  "title": "Stage 1 audit",
+  "goal": "External check of design and readiness.",
+  "do": [
+   "Prepare documents",
+   "Explain scope and method",
+   "Fix areas of concern"
+  ],
+  "proof": "Stage 1 report from the certification body",
+  "gate": "Certification body confirms readiness for Stage 2"
+ },
+ {
+  "id": "J-15",
+  "title": "Stage 2 audit",
+  "goal": "External check of implementation and effectiveness.",
+  "do": [
+   "Show records",
+   "Let people speak",
+   "Answer findings"
+  ],
+  "proof": "Stage 2 report",
+  "gate": "Nonconformities answered as required"
+ },
+ {
+  "id": "J-16",
+  "title": "Certification decision",
+  "goal": "Independent decision inside the certification body.",
+  "do": [
+   "Wait for the decision",
+   "Use the mark correctly",
+   "Tell Sales the exact scope"
+  ],
+  "proof": "Certificate",
+  "gate": "Decision made by people who did not audit"
+ },
+ {
+  "id": "J-17",
+  "title": "Surveillance",
+  "goal": "Show that it still works.",
+  "do": [
+   "Yearly audits",
+   "Keep reviews and audits going",
+   "Report major changes"
+  ],
+  "proof": "Surveillance reports",
+  "gate": "At least one each calendar year, except in recertification years"
+ },
+ {
+  "id": "J-18",
+  "title": "Recertification",
+  "goal": "Renew before three years end.",
+  "do": [
+   "Review performance of the cycle",
+   "Plan early",
+   "Full audit"
+  ],
+  "proof": "New certificate",
+  "gate": "Finished before the certificate ends"
+ }
+]

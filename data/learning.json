@@ -1,0 +1,1163 @@
+{
+ "concepts": [
+  {
+   "id": "C-01",
+   "title": "Information Security Management System",
+   "definition": "A managed set of policies, processes, people and records that controls information risk and keeps improving.",
+   "why": "Single tools do not add up to control.",
+   "simple": "Like a food safety system in a restaurant, not one clean kitchen.",
+   "work": "GISC runs a yearly calendar: risk, audit, review, improvement.",
+   "implementer": "Builds and keeps the rhythm.",
+   "auditor": "Tests if the system works as a whole.",
+   "mistake": "Thinking that the ISMS is a folder of documents.",
+   "takeaway": "It is a way of working. Give an example of one full cycle."
+  },
+  {
+   "id": "C-02",
+   "title": "Risk assessment",
+   "definition": "Finding, analysing and ranking risks with one agreed method.",
+   "why": "It decides where money and time go.",
+   "simple": "You lock the car in a busy street and may not in your garage.",
+   "work": "Workshop with Finance on ERP: 12 risks, 3 above appetite.",
+   "implementer": "Runs workshops and challenges scores.",
+   "auditor": "Checks method, owners and consistency.",
+   "mistake": "Scoring alone at a desk.",
+   "takeaway": "Explain one score from facts, not from feeling."
+  },
+  {
+   "id": "C-03",
+   "title": "Risk treatment",
+   "definition": "Choosing what to do: avoid, mitigate, transfer or accept, and doing it.",
+   "why": "A list of risks changes nothing by itself.",
+   "simple": "Wear a seat belt, buy insurance, or do not drive.",
+   "work": "Night monitoring goes to a service provider.",
+   "implementer": "Prepares options with cost.",
+   "auditor": "Follows a risk to action and result.",
+   "mistake": "Thinking insurance removes the risk.",
+   "takeaway": "Transfer moves cost, not accountability."
+  },
+  {
+   "id": "C-04",
+   "title": "Risk acceptance",
+   "definition": "A documented decision by an authorised person to live with a risk for a time.",
+   "why": "Someone must be answerable.",
+   "simple": "You drive an old car until salary day, but slowly.",
+   "work": "CEO accepts three legacy servers for 105 days with conditions.",
+   "implementer": "Prepares facts and conditions.",
+   "auditor": "Checks authority, reason and expiry.",
+   "mistake": "Using it to close a hard ticket.",
+   "takeaway": "Authorised, justified, documented, monitored, time-limited."
+  },
+  {
+   "id": "C-05",
+   "title": "Risk appetite and criteria",
+   "definition": "How much and what kind of risk the organisation is willing to take, and the level above which action is needed.",
+   "why": "Without it, each manager decides alone.",
+   "simple": "A family decides how much to spend on a holiday.",
+   "work": "At GISC scores up to 9 can be accepted by a director. 15 or more go to the CEO.",
+   "implementer": "Gets it agreed at the top.",
+   "auditor": "Compares decisions with criteria.",
+   "mistake": "Copying a table that leaders never saw.",
+   "takeaway": "Ask: who approved these limits?"
+  },
+  {
+   "id": "C-06",
+   "title": "Statement of Applicability",
+   "definition": "The list of necessary controls, the reason for including them, whether they are implemented, and the reason for leaving out any Annex A control.",
+   "why": "It is the map between risk and control.",
+   "simple": "A packing list with reasons for what you left at home.",
+   "work": "Control 8.30 is excluded because no development is outsourced.",
+   "implementer": "Writes and maintains it.",
+   "auditor": "Uses it as the main audit map.",
+   "mistake": "Writing \"not required\".",
+   "takeaway": "Applicable does not mean implemented."
+  },
+  {
+   "id": "C-07",
+   "title": "Control",
+   "definition": "A measure that changes risk. It can be preventive, detective or corrective.",
+   "why": "Risk moves only when a control works.",
+   "simple": "A door lock, an alarm and a spare key.",
+   "work": "MFA prevents, SIEM detects, restore corrects.",
+   "implementer": "Selects and designs.",
+   "auditor": "Tests design and operation.",
+   "mistake": "Counting documents as controls.",
+   "takeaway": "Say what risk it changes."
+  },
+  {
+   "id": "C-08",
+   "title": "Design and operating effectiveness",
+   "definition": "Design: could it work if followed? Operation: did it work over time?",
+   "why": "Good design often fails in daily use.",
+   "simple": "A fire door is well designed but held open with a chair.",
+   "work": "Restore policy is good; three tests were missed.",
+   "implementer": "Plans records from the start.",
+   "auditor": "Tests both and says which.",
+   "mistake": "One screenshot for both.",
+   "takeaway": "Policy shows design. Records over time show operation."
+  },
+  {
+   "id": "C-09",
+   "title": "Audit evidence",
+   "definition": "Verifiable records, statements or facts related to audit criteria.",
+   "why": "Conclusions stand or fall with it.",
+   "simple": "A receipt is better than \"I paid\".",
+   "work": "An export taken with the auditor watching.",
+   "implementer": "Collects as part of the work.",
+   "auditor": "Judges relevance, reliability and enough.",
+   "mistake": "More paper is better.",
+   "takeaway": "Prefer system records to statements."
+  },
+  {
+   "id": "C-10",
+   "title": "Audit criteria",
+   "definition": "The requirements used as reference: standard, law, contract, own policy.",
+   "why": "Without a criterion there is no nonconformity.",
+   "simple": "You need a speed limit to say someone was too fast.",
+   "work": "The 14-day rule in the vulnerability procedure.",
+   "implementer": "Writes rules that can be followed.",
+   "auditor": "Names the criterion in each finding.",
+   "mistake": "Using \"best practice\".",
+   "takeaway": "Always answer: where is it written?"
+  },
+  {
+   "id": "C-11",
+   "title": "Nonconformity",
+   "definition": "A requirement that is not fulfilled.",
+   "why": "It starts improvement.",
+   "simple": "The menu says fresh juice, but it comes from a box.",
+   "work": "3 of 25 leavers still active.",
+   "implementer": "Fixes and finds the cause.",
+   "auditor": "Describes it with facts.",
+   "mistake": "Taking it personally.",
+   "takeaway": "Requirement, evidence, gap."
+  },
+  {
+   "id": "C-12",
+   "title": "Root cause analysis",
+   "definition": "Finding the reason which, if changed, stops the problem from returning.",
+   "why": "Symptoms come back.",
+   "simple": "A wet floor: fix the pipe, not only the floor.",
+   "work": "Leavers stay active because nothing triggers IT.",
+   "implementer": "Leads 5 Whys or fishbone.",
+   "auditor": "Checks if the cause explains all cases.",
+   "mistake": "Stopping at \"human error\".",
+   "takeaway": "Ask why the system allowed the error."
+  },
+  {
+   "id": "C-13",
+   "title": "Impartiality and independence",
+   "definition": "Auditors do not audit their own work and are free from influence.",
+   "why": "A result is only useful if it can be trusted.",
+   "simple": "A referee does not play for one team.",
+   "work": "Huda reports to the Audit Committee, not to IT.",
+   "implementer": "Stays outside the audit team for own work.",
+   "auditor": "Declares conflicts and refuses pressure.",
+   "mistake": "Thinking internal auditors cannot be objective.",
+   "takeaway": "What matters is who did the work and who can influence the result."
+  },
+  {
+   "id": "C-14",
+   "title": "Professional scepticism",
+   "definition": "A questioning mind that neither trusts blindly nor assumes dishonesty.",
+   "why": "People often describe the intended process.",
+   "simple": "You check the door even if someone says that it is locked.",
+   "work": "\"All laptops are encrypted\" leads to a list comparison.",
+   "implementer": "Prepares facts, not promises.",
+   "auditor": "Asks: show me.",
+   "mistake": "Acting like a police officer.",
+   "takeaway": "Polite, curious, verify."
+  },
+  {
+   "id": "C-15",
+   "title": "Sampling",
+   "definition": "Checking part of a group to reach a conclusion about it.",
+   "why": "You cannot check everything.",
+   "simple": "Taste one spoon of soup after stirring.",
+   "work": "25 of 96 leavers, picked at random.",
+   "implementer": "Keeps full lists ready.",
+   "auditor": "Picks the sample and states limits.",
+   "mistake": "Letting the auditee choose.",
+   "takeaway": "Write down population, method, size and result."
+  },
+  {
+   "id": "C-16",
+   "title": "Management review",
+   "definition": "Top management looks at the ISMS and decides.",
+   "why": "Direction and resources come from here.",
+   "simple": "A yearly health check where you agree on changes.",
+   "work": "CEO decides on night monitoring.",
+   "implementer": "Prepares inputs and choices.",
+   "auditor": "Compares minutes to clause 9.3.",
+   "mistake": "Slides with no decisions.",
+   "takeaway": "No decision, no review."
+  },
+  {
+   "id": "C-17",
+   "title": "Continual improvement",
+   "definition": "Repeated steps that make the ISMS more suitable, adequate and effective.",
+   "why": "Threats do not stand still.",
+   "simple": "Training for a run: a little further each week.",
+   "work": "Access reviews move from 1 to 3 systems.",
+   "implementer": "Keeps the improvement plan.",
+   "auditor": "Looks for change that nobody forced.",
+   "mistake": "Only fixing audit findings.",
+   "takeaway": "Name one thing you improved without being told."
+  },
+  {
+   "id": "C-18",
+   "title": "Incident management",
+   "definition": "Prepare, detect, assess, respond, recover and learn.",
+   "why": "Speed and order limit damage.",
+   "simple": "A fire drill before a fire.",
+   "work": "INC-01: isolate first, restore later.",
+   "implementer": "Writes and tests playbooks.",
+   "auditor": "Follows one incident from alert to lesson.",
+   "mistake": "Restoring before containing.",
+   "takeaway": "Tell one incident in five short steps."
+  },
+  {
+   "id": "C-19",
+   "title": "Supplier security",
+   "definition": "Controlling risk that comes with outside providers.",
+   "why": "Your data lives in their systems.",
+   "simple": "You choose the babysitter with care and call home.",
+   "work": "Breach notice clause and yearly assessment.",
+   "implementer": "Sets tiers and requirements.",
+   "auditor": "Starts from the list of connections.",
+   "mistake": "Sending a questionnaire and filing it.",
+   "takeaway": "Outsource work, not accountability."
+  },
+  {
+   "id": "C-20",
+   "title": "Joiner, mover, leaver",
+   "definition": "The process that gives, changes and removes access as people come, move and go.",
+   "why": "Most access problems begin here.",
+   "simple": "Return the hotel key when you leave.",
+   "work": "HR last-day entry opens a ticket.",
+   "implementer": "Connects HR and IT.",
+   "auditor": "Compares two lists.",
+   "mistake": "Forgetting movers and contractors.",
+   "takeaway": "Know the usual failure: late notice."
+  },
+  {
+   "id": "C-21",
+   "title": "Context, scope and boundaries",
+   "definition": "What influences the ISMS, and exactly where it begins and ends.",
+   "why": "It decides what gets protected and what the certificate says.",
+   "simple": "A map with a clear border and roads that cross it.",
+   "work": "Riyadh and Dammam in scope; Khobar as interface.",
+   "implementer": "Proposes and justifies.",
+   "auditor": "Challenges exclusions.",
+   "mistake": "Leaving out the difficult department.",
+   "takeaway": "Explain interfaces, not only borders."
+  },
+  {
+   "id": "C-22",
+   "title": "Business continuity and ICT readiness",
+   "definition": "Keeping important work going and recovering IT within agreed time.",
+   "why": "A plan that was not tested is a hope.",
+   "simple": "A spare tyre with air in it.",
+   "work": "ERP: target 4 hours, reality 11.",
+   "implementer": "Aligns recovery with targets.",
+   "auditor": "Compares test results with targets.",
+   "mistake": "Confusing backup with continuity.",
+   "takeaway": "Give both numbers: target and tested."
+  }
+ ],
+ "comparisons": [
+  {
+   "id": "X-01",
+   "title": "Risk vs Threat vs Vulnerability",
+   "items": [
+    "Risk",
+    "Threat",
+    "Vulnerability"
+   ],
+   "rows": [
+    [
+     "Meaning",
+     "Effect of uncertainty on objectives, seen as likelihood and impact",
+     "Something that could cause harm",
+     "A weakness that can be used"
+    ],
+    [
+     "GISC example",
+     "Payroll stops after an attack",
+     "Ransomware group",
+     "Server without EDR"
+    ],
+    [
+     "What you do",
+     "Assess and treat",
+     "Watch and prepare",
+     "Fix or protect"
+    ],
+    [
+     "Sentence that shows it",
+     "A thief may steal the TV",
+     "The thief",
+     "The open window"
+    ]
+   ]
+  },
+  {
+   "id": "X-02",
+   "title": "Inherent vs Residual Risk",
+   "items": [
+    "Inherent",
+    "Residual"
+   ],
+   "rows": [
+    [
+     "Meaning",
+     "Risk before considering controls",
+     "Risk that remains with controls as they work today"
+    ],
+    [
+     "Example",
+     "Lost laptop: 12",
+     "With confirmed encryption: 4"
+    ],
+    [
+     "Use",
+     "Shows how important the controls are",
+     "Compared with appetite for the decision"
+    ],
+    [
+     "Mistake",
+     "Leaving it out",
+     "Lowering it when the plan is written, before it works"
+    ]
+   ]
+  },
+  {
+   "id": "X-03",
+   "title": "Risk Treatment vs Corrective Action",
+   "items": [
+    "Risk Treatment",
+    "Corrective Action"
+   ],
+   "rows": [
+    [
+     "Starts from",
+     "A risk that may happen",
+     "A nonconformity that did happen"
+    ],
+    [
+     "Clause",
+     "6.1.3 and 8.3",
+     "10.2"
+    ],
+    [
+     "Example",
+     "Buy night monitoring",
+     "Link HR to ServiceNow after leavers stayed active"
+    ],
+    [
+     "Success means",
+     "Residual risk is acceptable",
+     "The problem does not return"
+    ]
+   ]
+  },
+  {
+   "id": "X-04",
+   "title": "Correction vs Corrective Action",
+   "items": [
+    "Correction",
+    "Corrective Action"
+   ],
+   "rows": [
+    [
+     "Meaning",
+     "Fix what is wrong now",
+     "Remove the cause"
+    ],
+    [
+     "Example",
+     "Disable three accounts",
+     "Automatic ticket from the HR system"
+    ],
+    [
+     "Speed",
+     "Hours",
+     "Weeks"
+    ],
+    [
+     "If you do only this",
+     "It returns",
+     "People still have the problem today"
+    ]
+   ]
+  },
+  {
+   "id": "X-05",
+   "title": "Policy vs Procedure vs Standard",
+   "items": [
+    "Policy",
+    "Procedure",
+    "Standard"
+   ],
+   "rows": [
+    [
+     "Answers",
+     "What and why",
+     "How, step by step",
+     "How much, exact values"
+    ],
+    [
+     "Example",
+     "Access must be removed when people leave",
+     "HR opens a ticket, IT disables, manager confirms",
+     "Within the last working day"
+    ],
+    [
+     "Global Administrators: 4 at most"
+    ]
+   ]
+  },
+  {
+   "id": "X-06",
+   "title": "Control Design vs Control Effectiveness",
+   "items": [
+    "Design",
+    "Operating effectiveness"
+   ],
+   "rows": [
+    [
+     "Question",
+     "Could it work?",
+     "Did it work, each time, over a period?"
+    ],
+    [
+     "Evidence",
+     "Policy, configuration, diagram",
+     "Records over months, samples, re-test"
+    ],
+    [
+     "MFA example",
+     "Policy is set to On",
+     "98 percent of sign-ins used MFA"
+    ],
+    [
+     "exceptions reviewed monthly"
+    ],
+    [
+     "Mistake",
+     "Stopping here",
+     "Testing something badly designed"
+    ]
+   ]
+  },
+  {
+   "id": "X-07",
+   "title": "Evidence Collection vs Evidence Evaluation",
+   "items": [
+    "Collection",
+    "Evaluation"
+   ],
+   "rows": [
+    [
+     "Task",
+     "Get the record",
+     "Decide what it proves"
+    ],
+    [
+     "Who",
+     "Mostly implementer and control owner",
+     "Auditor, and implementer before the audit"
+    ],
+    [
+     "Example",
+     "Export the role list",
+     "Is it complete, current and from the source?"
+    ],
+    [
+     "Mistake",
+     "A thousand files with no link",
+     "Accepting a file because it exists"
+    ]
+   ]
+  },
+  {
+   "id": "X-08",
+   "title": "Applicability vs Implementation",
+   "items": [
+    "Applicability",
+    "Implementation"
+   ],
+   "rows": [
+    [
+     "Question",
+     "Do we need this control?",
+     "Is it in place?"
+    ],
+    [
+     "Decided by",
+     "Risk, law, contract",
+     "Work done"
+    ],
+    [
+     "Example",
+     "8.12 is needed because of patient data",
+     "8.12 is partial: audit mode only"
+    ],
+    [
+     "Next steps",
+     "Then ask about implementation",
+     "Then ask: is it effective, and does it conform?"
+    ]
+   ]
+  },
+  {
+   "id": "X-09",
+   "title": "Internal vs External Audit",
+   "items": [
+    "Internal",
+    "External"
+   ],
+   "rows": [
+    [
+     "Done for",
+     "The organisation itself",
+     "A client (second party) or certification body (third party)"
+    ],
+    [
+     "Goal",
+     "Find and improve",
+     "Assure others or decide on certification"
+    ],
+    [
+     "Example",
+     "GISC audits IAM",
+     "Certification body does Stage 2"
+    ],
+    [
+     "Same for both",
+     "Criteria, evidence, impartiality",
+     "Criteria, evidence, impartiality"
+    ]
+   ]
+  },
+  {
+   "id": "X-10",
+   "title": "Stage 1 vs Stage 2",
+   "items": [
+    "Stage 1",
+    "Stage 2"
+   ],
+   "rows": [
+    [
+     "Main question",
+     "Is the ISMS designed and ready?",
+     "Is it implemented and effective?"
+    ],
+    [
+     "Looks at",
+     "Scope, risk method, SoA, audit and review plans, site conditions",
+     "Records, interviews, samples, control operation"
+    ],
+    [
+     "Result",
+     "Areas of concern that could become nonconformities",
+     "Findings and a recommendation"
+    ],
+    [
+     "Mistake",
+     "Thinking it is a formality",
+     "Showing documents when asked for proof"
+    ]
+   ]
+  },
+  {
+   "id": "X-11",
+   "title": "Major vs Minor Nonconformity",
+   "items": [
+    "Major",
+    "Minor"
+   ],
+   "rows": [
+    [
+     "Usual meaning",
+     "Affects the ability of the ISMS to reach its intended results",
+     "Does not affect that ability"
+    ],
+    [
+     "Typical signs",
+     "Requirement missing, process broken down, several related minors",
+     "Single or limited lapse"
+    ],
+    [
+     "Example",
+     "Leavers active repeatedly and one signed in",
+     "Two contracts without a clause"
+    ],
+    [
+     "Remember",
+     "Certification rules define it. Not your mood",
+     "Can become major if it repeats"
+    ]
+   ]
+  },
+  {
+   "id": "X-12",
+   "title": "Lead Implementer vs Lead Auditor",
+   "items": [
+    "Lead Implementer",
+    "Lead Auditor"
+   ],
+   "rows": [
+    [
+     "Purpose",
+     "Make it work",
+     "Judge if it works"
+    ],
+    [
+     "Typical sentence",
+     "Let us build this together",
+     "Please show me"
+    ],
+    [
+     "May design controls",
+     "Yes",
+     "No, not where they will audit"
+    ],
+    [
+     "Success",
+     "A working ISMS",
+     "A conclusion that can be trusted"
+    ]
+   ]
+  },
+  {
+   "id": "X-13",
+   "title": "Risk Owner vs Control Owner",
+   "items": [
+    "Risk Owner",
+    "Control Owner"
+   ],
+   "rows": [
+    [
+     "Accountable for",
+     "The risk and the decision about it",
+     "One control working every day"
+    ],
+    [
+     "Needs",
+     "Authority and budget",
+     "Skills and time"
+    ],
+    [
+     "Example",
+     "HR Director for R-13",
+     "IAM Lead for access reviews"
+    ],
+    [
+     "Mistake",
+     "Always the CISO",
+     "Nobody told them"
+    ]
+   ]
+  },
+  {
+   "id": "X-14",
+   "title": "RTO vs RPO",
+   "items": [
+    "RTO",
+    "RPO"
+   ],
+   "rows": [
+    [
+     "Meaning",
+     "How soon must it work again?",
+     "How much data may be lost, in time?"
+    ],
+    [
+     "ERP example",
+     "4 hours",
+     "1 hour"
+    ],
+    [
+     "Drives",
+     "Recovery site, runbooks, staff",
+     "Backup or replication frequency"
+    ],
+    [
+     "Test shows",
+     "11 hours: not met",
+     "Copy once a day: up to 24 hours lost, not met"
+    ]
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Access control",
+   "meaning": "Rules and technology that decide who can reach what."
+  },
+  {
+   "term": "Accountability",
+   "meaning": "Being answerable for a result. It cannot be passed on by delegating a task."
+  },
+  {
+   "term": "Accreditation",
+   "meaning": "Formal recognition that a certification body is competent and impartial."
+  },
+  {
+   "term": "Annex A",
+   "meaning": "List of 93 reference controls in ISO/IEC 27001:2022. Used to check that no necessary control was forgotten."
+  },
+  {
+   "term": "Asset",
+   "meaning": "Anything of value to the organisation: information, system, person, building, reputation."
+  },
+  {
+   "term": "Audit criteria",
+   "meaning": "Requirements used as a reference in an audit."
+  },
+  {
+   "term": "Audit evidence",
+   "meaning": "Records, statements or facts that relate to criteria and can be verified."
+  },
+  {
+   "term": "Audit finding",
+   "meaning": "Result of comparing evidence with criteria. It can be positive or negative."
+  },
+  {
+   "term": "Audit plan",
+   "meaning": "Arrangements for one audit: who, what, when, where."
+  },
+  {
+   "term": "Audit programme",
+   "meaning": "All audits planned for a period, for a purpose."
+  },
+  {
+   "term": "Audit scope",
+   "meaning": "Extent and boundaries of an audit."
+  },
+  {
+   "term": "Authentication",
+   "meaning": "Proving that an identity is genuine."
+  },
+  {
+   "term": "Authenticity",
+   "meaning": "Property of being what it claims to be."
+  },
+  {
+   "term": "Authorisation",
+   "meaning": "Permission to do something after identity is known."
+  },
+  {
+   "term": "Availability",
+   "meaning": "Being accessible and usable when needed by those with permission."
+  },
+  {
+   "term": "Baseline",
+   "meaning": "Agreed minimum configuration."
+  },
+  {
+   "term": "Business impact analysis",
+   "meaning": "Study of what happens over time when an activity stops."
+  },
+  {
+   "term": "Certification body",
+   "meaning": "Independent organisation that audits and certifies management systems."
+  },
+  {
+   "term": "Chain of custody",
+   "meaning": "Record of who held evidence, when and why."
+  },
+  {
+   "term": "Compensating control",
+   "meaning": "A different measure used when the preferred one is not possible."
+  },
+  {
+   "term": "Confidentiality",
+   "meaning": "Information is not available to those without permission."
+  },
+  {
+   "term": "Conformity",
+   "meaning": "A requirement is fulfilled."
+  },
+  {
+   "term": "Containment",
+   "meaning": "Steps to stop an incident from growing."
+  },
+  {
+   "term": "Continual improvement",
+   "meaning": "Repeated activity to raise performance."
+  },
+  {
+   "term": "Control",
+   "meaning": "Measure that maintains or changes risk."
+  },
+  {
+   "term": "Control owner",
+   "meaning": "Person responsible for the daily working of a control."
+  },
+  {
+   "term": "Correction",
+   "meaning": "Action to remove a detected nonconformity."
+  },
+  {
+   "term": "Corrective action",
+   "meaning": "Action to remove the cause and prevent recurrence."
+  },
+  {
+   "term": "Cryptography",
+   "meaning": "Protecting information by transforming it with keys."
+  },
+  {
+   "term": "Data controller",
+   "meaning": "Party that decides why and how personal data is processed."
+  },
+  {
+   "term": "Data loss prevention",
+   "meaning": "Tools that notice or block sensitive data leaving."
+  },
+  {
+   "term": "Data processor",
+   "meaning": "Party that processes personal data for a controller."
+  },
+  {
+   "term": "Defence in depth",
+   "meaning": "Several layers, so that one failure is not enough."
+  },
+  {
+   "term": "Documented information",
+   "meaning": "Information that must be controlled and kept, with its medium."
+  },
+  {
+   "term": "Due diligence",
+   "meaning": "Checking before you commit, for example to a supplier."
+  },
+  {
+   "term": "EDR",
+   "meaning": "Endpoint detection and response. Software that watches devices and can isolate them."
+  },
+  {
+   "term": "Effectiveness",
+   "meaning": "How far planned activities and results are achieved."
+  },
+  {
+   "term": "Event",
+   "meaning": "Something observed that may matter for security."
+  },
+  {
+   "term": "Exception",
+   "meaning": "Approved and time-limited departure from a rule."
+  },
+  {
+   "term": "External context",
+   "meaning": "Outside issues such as law, market, threats and climate."
+  },
+  {
+   "term": "Gap assessment",
+   "meaning": "Comparison between today and a requirement. It is not an audit for certification."
+  },
+  {
+   "term": "Governance",
+   "meaning": "How an organisation is directed and controlled."
+  },
+  {
+   "term": "Impact",
+   "meaning": "Size of the consequence."
+  },
+  {
+   "term": "Incident",
+   "meaning": "One or more events that harm or are likely to harm the business."
+  },
+  {
+   "term": "Inherent risk",
+   "meaning": "Risk level before controls are considered."
+  },
+  {
+   "term": "Integrity",
+   "meaning": "Accuracy and completeness."
+  },
+  {
+   "term": "Interested party",
+   "meaning": "Person or organisation that can affect, or be affected by, a decision."
+  },
+  {
+   "term": "Internal audit",
+   "meaning": "Audit by or for the organisation itself."
+  },
+  {
+   "term": "ISMS",
+   "meaning": "Information security management system."
+  },
+  {
+   "term": "Least privilege",
+   "meaning": "Only the rights needed for the task."
+  },
+  {
+   "term": "Likelihood",
+   "meaning": "Chance that something happens."
+  },
+  {
+   "term": "Maturity",
+   "meaning": "How repeatable and managed a practice is. It is not a certification grade."
+  },
+  {
+   "term": "Need to know",
+   "meaning": "Access only to information needed for the job."
+  },
+  {
+   "term": "Nonconformity",
+   "meaning": "A requirement is not fulfilled."
+  },
+  {
+   "term": "Objective evidence",
+   "meaning": "Data that supports the existence or truth of something."
+  },
+  {
+   "term": "Observation",
+   "meaning": "Audit note about a weakness that does not break a requirement, as defined by the programme."
+  },
+  {
+   "term": "Opportunity for improvement",
+   "meaning": "Suggestion. There is no duty to act."
+  },
+  {
+   "term": "PDPL",
+   "meaning": "Personal Data Protection Law of Saudi Arabia."
+  },
+  {
+   "term": "Penetration test",
+   "meaning": "Permitted attempt to break in, with a report."
+  },
+  {
+   "term": "PIM",
+   "meaning": "Privileged Identity Management. Rights for a limited time, on request."
+  },
+  {
+   "term": "Policy",
+   "meaning": "Intentions and direction, formally expressed by top management."
+  },
+  {
+   "term": "Privileged access",
+   "meaning": "Rights above those of a normal user."
+  },
+  {
+   "term": "Procedure",
+   "meaning": "Specified way to carry out an activity."
+  },
+  {
+   "term": "Recertification",
+   "meaning": "Full audit before the end of the three-year certificate cycle."
+  },
+  {
+   "term": "Residual risk",
+   "meaning": "Risk that remains after treatment."
+  },
+  {
+   "term": "Risk",
+   "meaning": "Effect of uncertainty on objectives."
+  },
+  {
+   "term": "Risk acceptance",
+   "meaning": "Informed decision to take a particular risk."
+  },
+  {
+   "term": "Risk appetite",
+   "meaning": "Amount and type of risk an organisation is willing to take."
+  },
+  {
+   "term": "Risk owner",
+   "meaning": "Person with accountability and authority to manage a risk."
+  },
+  {
+   "term": "Risk register",
+   "meaning": "List of risks with owner, rating and treatment."
+  },
+  {
+   "term": "RPO",
+   "meaning": "Recovery point objective. Largest acceptable loss of data, in time."
+  },
+  {
+   "term": "RTO",
+   "meaning": "Recovery time objective. Time within which service must return."
+  },
+  {
+   "term": "Sampling",
+   "meaning": "Selecting part of a group for checking."
+  },
+  {
+   "term": "Segregation of duties",
+   "meaning": "Splitting tasks so that one person cannot commit and hide an error."
+  },
+  {
+   "term": "SIEM",
+   "meaning": "System that collects and links security logs."
+  },
+  {
+   "term": "Stage 1 audit",
+   "meaning": "First part of the certification audit. Looks at design and readiness."
+  },
+  {
+   "term": "Stage 2 audit",
+   "meaning": "Second part. Looks at implementation and effectiveness."
+  },
+  {
+   "term": "Statement of Applicability",
+   "meaning": "Document with necessary controls, reasons, status and exclusions."
+  },
+  {
+   "term": "Surveillance audit",
+   "meaning": "Audit between certification and recertification, at least once a year."
+  },
+  {
+   "term": "Threat",
+   "meaning": "Possible cause of an unwanted incident."
+  },
+  {
+   "term": "Top management",
+   "meaning": "Person or group that directs the organisation at the highest level."
+  },
+  {
+   "term": "Traceability",
+   "meaning": "Being able to follow a statement back to its source."
+  },
+  {
+   "term": "Vulnerability",
+   "meaning": "Weakness that a threat can use."
+  }
+ ],
+ "dayOne": [
+  {
+   "role": "I",
+   "step": "1",
+   "when": "Day 1",
+   "title": "Who do you meet?",
+   "body": "CEO or sponsor (why now?), CISO, IT Director, HR, Legal, Procurement, Internal Audit. Ask each: what worries you, and what did not work last time?"
+  },
+  {
+   "role": "I",
+   "step": "2",
+   "when": "Day 1 to 3",
+   "title": "What documents do you ask for?",
+   "body": "Organisation chart, client contracts with security terms, old audit reports, risk list, network diagram, asset export, policy list, incident list. Missing documents are also an answer."
+  },
+  {
+   "role": "I",
+   "step": "3",
+   "when": "Week 1",
+   "title": "What do you ask management?",
+   "body": "Why do we want this? What must never stop? Which client asks for it? How much risk is too much? Who can say no to a go-live?"
+  },
+  {
+   "role": "I",
+   "step": "4",
+   "when": "Week 2",
+   "title": "How do you set scope?",
+   "body": "Start with services that clients buy. List sites, people and systems behind them. Mark where suppliers and other branches connect. Offer two options and let management choose."
+  },
+  {
+   "role": "I",
+   "step": "5",
+   "when": "Week 2 to 4",
+   "title": "How do you find assets?",
+   "body": "Join lists that exist: Entra ID, EDR, VMware, procurement, invoices. Then walk around and ask what people open first in the morning."
+  },
+  {
+   "role": "I",
+   "step": "6",
+   "when": "Week 4 to 6",
+   "title": "How do you run a risk workshop?",
+   "body": "Six people at most, 90 minutes, one process. Ask: what could stop it, who would want the data, what nearly went wrong? Score together and write the reason."
+  },
+  {
+   "role": "I",
+   "step": "7",
+   "when": "Always",
+   "title": "How do you gain cooperation?",
+   "body": "Take work away before you add work. Ask for one hour, not for \"support\". Say thank you with their name in the management meeting."
+  },
+  {
+   "role": "I",
+   "step": "8",
+   "when": "Month 2 onward",
+   "title": "How do you collect evidence?",
+   "body": "Let the system produce it. Agree a calendar. For each control ask: what record exists if this works?"
+  },
+  {
+   "role": "I",
+   "step": "9",
+   "when": "Month 5 onward",
+   "title": "How do you prepare for the audit?",
+   "body": "Do a trial with someone from outside. Teach people to answer what was asked, to show, and to say \"I don't know, I will check\"."
+  },
+  {
+   "role": "I",
+   "step": "10",
+   "when": "Monthly",
+   "title": "How do you report to management?",
+   "body": "One page: what changed, what is overdue, which decisions you need. Colours do not replace a question."
+  },
+  {
+   "role": "A",
+   "step": "1",
+   "when": "Three weeks before",
+   "title": "How do you prepare?",
+   "body": "Read scope, SoA, risks, last findings and incidents. Decide where failure would hurt most. Check that you have no conflict of interest."
+  },
+  {
+   "role": "A",
+   "step": "2",
+   "when": "Two weeks before",
+   "title": "What do you ask for?",
+   "body": "Few things, with date: process owners, full lists for sampling, key records. Explain why you need them."
+  },
+  {
+   "role": "A",
+   "step": "3",
+   "when": "Opening meeting",
+   "title": "How do you start?",
+   "body": "Purpose, scope, criteria, timetable, how findings are graded, how to disagree. Be friendly and exact."
+  },
+  {
+   "role": "A",
+   "step": "4",
+   "when": "During",
+   "title": "How do you interview?",
+   "body": "Ask open questions at the place of work. Listen. Then \"please show me\". Never argue about the result in the interview."
+  },
+  {
+   "role": "A",
+   "step": "5",
+   "when": "During",
+   "title": "How do you sample?",
+   "body": "Get the full list from the source. Choose yourself. Write down how. Add risky items on purpose and keep them separate from the random sample."
+  },
+  {
+   "role": "A",
+   "step": "6",
+   "when": "During",
+   "title": "How do you judge evidence?",
+   "body": "Who made it, when, from which system, for which period? Does a second source agree?"
+  },
+  {
+   "role": "A",
+   "step": "7",
+   "when": "Each evening",
+   "title": "How do you write findings?",
+   "body": "Requirement, evidence, gap. No adjectives. Read it as if you were the auditee's lawyer."
+  },
+  {
+   "role": "A",
+   "step": "8",
+   "when": "Closing meeting",
+   "title": "How do you handle disagreement?",
+   "body": "Ask for facts, set a time, change it if you were wrong, keep it if you were not, and write down open disagreement."
+  },
+  {
+   "role": "A",
+   "step": "9",
+   "when": "After",
+   "title": "How do you check corrective action?",
+   "body": "Cause, action, proof, new samples after the change, enough time. Then decide: close, extend or reject."
+  }
+ ]
+}

@@ -1,0 +1,875 @@
+{
+ "risks": [
+  {
+   "id": "R-01",
+   "title": "Ransomware stops critical services",
+   "desc": "Attackers encrypt servers and backups, stopping payroll and client services.",
+   "assets": [
+    "AS-06",
+    "AS-11",
+    "AS-04"
+   ],
+   "threat": "Ransomware group",
+   "vuln": "Three servers without EDR and untested restores",
+   "existing": "EDR, e-mail filter, daily backup",
+   "L": 4,
+   "I": 5,
+   "eff": "Partial",
+   "rL": 3,
+   "rI": 5,
+   "treatment": "Mitigate",
+   "owner": "IT Director",
+   "due": "D+30",
+   "status": "Open",
+   "controls": [
+    "8.7",
+    "8.13",
+    "8.22",
+    "5.30"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-02",
+   "title": "Compromised Microsoft 365 account",
+   "desc": "A stolen password gives access to mail, files and Teams.",
+   "assets": [
+    "AS-01",
+    "AS-02"
+   ],
+   "threat": "Phishing",
+   "vuln": "37 accounts are excluded from MFA",
+   "existing": "MFA for most users, mail filter",
+   "L": 4,
+   "I": 4,
+   "eff": "Partial",
+   "rL": 3,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "IAM Lead",
+   "due": "D+20",
+   "status": "Open",
+   "controls": [
+    "8.5",
+    "6.3",
+    "5.17"
+   ],
+   "dept": "SEC"
+  },
+  {
+   "id": "R-03",
+   "title": "Privileged access misuse",
+   "desc": "An administrator uses standing rights for unauthorised changes.",
+   "assets": [
+    "AS-02",
+    "AS-03"
+   ],
+   "threat": "Malicious or careless administrator",
+   "vuln": "Nine standing Global Administrators",
+   "existing": "PIM for some roles",
+   "L": 3,
+   "I": 5,
+   "eff": "Partial",
+   "rL": 3,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "IAM Lead",
+   "due": "D+45",
+   "status": "Open",
+   "controls": [
+    "8.2",
+    "5.3",
+    "8.15"
+   ],
+   "dept": "SEC"
+  },
+  {
+   "id": "R-04",
+   "title": "Leakage of patient or employee data",
+   "desc": "Sensitive files leave by e-mail, cloud share or USB.",
+   "assets": [
+    "AS-09",
+    "AS-10"
+   ],
+   "threat": "Insider or mistake",
+   "vuln": "DLP is in audit mode only",
+   "existing": "Labels, USB blocking",
+   "L": 4,
+   "I": 5,
+   "eff": "Partial",
+   "rL": 3,
+   "rI": 5,
+   "treatment": "Mitigate",
+   "owner": "CISO",
+   "due": "D+60",
+   "status": "Open",
+   "controls": [
+    "8.12",
+    "5.12",
+    "5.34"
+   ],
+   "dept": "SEC"
+  },
+  {
+   "id": "R-05",
+   "title": "Lost or stolen laptop",
+   "desc": "A laptop with company data is lost while travelling.",
+   "assets": [
+    "AS-13"
+   ],
+   "threat": "Theft or loss",
+   "vuln": "Encryption is not confirmed on 9 percent of laptops",
+   "existing": "Disk encryption, remote wipe",
+   "L": 4,
+   "I": 3,
+   "eff": "Strong",
+   "rL": 4,
+   "rI": 1,
+   "treatment": "Mitigate",
+   "owner": "IT Operations Manager",
+   "due": "D+15",
+   "status": "Open",
+   "controls": [
+    "7.9",
+    "8.1",
+    "8.24"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-06",
+   "title": "Exploited vulnerable server",
+   "desc": "A known weakness on a server is exploited.",
+   "assets": [
+    "AS-06",
+    "AS-05"
+   ],
+   "threat": "External attacker",
+   "vuln": "31 percent of critical patches are late",
+   "existing": "Monthly scan, perimeter filter",
+   "L": 4,
+   "I": 4,
+   "eff": "Partial",
+   "rL": 3,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "IT Operations Manager",
+   "due": "D+14",
+   "status": "Open",
+   "controls": [
+    "8.8",
+    "8.9",
+    "8.20"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-07",
+   "title": "Backup restoration fails",
+   "desc": "Data cannot be recovered when needed.",
+   "assets": [
+    "AS-11"
+   ],
+   "threat": "Technical failure or attack",
+   "vuln": "No full restore test for 11 months",
+   "existing": "Daily jobs and monitoring",
+   "L": 3,
+   "I": 5,
+   "eff": "Weak",
+   "rL": 3,
+   "rI": 5,
+   "treatment": "Mitigate",
+   "owner": "IT Operations Manager",
+   "due": "D-5",
+   "status": "Open",
+   "controls": [
+    "8.13",
+    "5.30"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-08",
+   "title": "Supplier breach exposes GISC data",
+   "desc": "A supplier is breached and GISC data is taken or systems reached.",
+   "assets": [
+    "AS-04",
+    "AS-11"
+   ],
+   "threat": "Attacker at a supplier",
+   "vuln": "Four key suppliers never assessed",
+   "existing": "Contracts, some assessments",
+   "L": 3,
+   "I": 4,
+   "eff": "Weak",
+   "rL": 3,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "Procurement Manager",
+   "due": "D+50",
+   "status": "Open",
+   "controls": [
+    "5.19",
+    "5.20",
+    "5.21",
+    "5.22"
+   ],
+   "dept": "PROC"
+  },
+  {
+   "id": "R-09",
+   "title": "MFA bypass by old protocols",
+   "desc": "Old mail protocols accept a password without MFA.",
+   "assets": [
+    "AS-02"
+   ],
+   "threat": "Password spraying",
+   "vuln": "Protocols remain open for scanners",
+   "existing": "Conditional Access for modern apps",
+   "L": 3,
+   "I": 4,
+   "eff": "Partial",
+   "rL": 2,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "IAM Lead",
+   "due": "D+10",
+   "status": "In Treatment",
+   "controls": [
+    "8.5",
+    "8.16"
+   ],
+   "dept": "SEC"
+  },
+  {
+   "id": "R-10",
+   "title": "Excessive permissions on file shares",
+   "desc": "Staff can open folders they do not need.",
+   "assets": [
+    "AS-17"
+   ],
+   "threat": "Insider curiosity or malware",
+   "vuln": "Shares open to all staff",
+   "existing": "Classification rules",
+   "L": 4,
+   "I": 3,
+   "eff": "Weak",
+   "rL": 4,
+   "rI": 3,
+   "treatment": "Mitigate",
+   "owner": "IT Operations Manager",
+   "due": "D+75",
+   "status": "Open",
+   "controls": [
+    "8.3",
+    "5.15",
+    "5.18"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-11",
+   "title": "Insider steals client information",
+   "desc": "An employee who is leaving copies client files.",
+   "assets": [
+    "AS-19",
+    "AS-22"
+   ],
+   "threat": "Disgruntled employee",
+   "vuln": "No alert on mass download",
+   "existing": "NDA, exit interview",
+   "L": 3,
+   "I": 4,
+   "eff": "Weak",
+   "rL": 3,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "HR Director",
+   "due": "D+80",
+   "status": "Open",
+   "controls": [
+    "6.5",
+    "6.6",
+    "8.12",
+    "8.16"
+   ],
+   "dept": "HR"
+  },
+  {
+   "id": "R-12",
+   "title": "Azure storage exposed to the internet",
+   "desc": "A storage container is made public by mistake.",
+   "assets": [
+    "AS-18"
+   ],
+   "threat": "Misconfiguration",
+   "vuln": "Policy is not enforced on two subscriptions",
+   "existing": "Azure Policy in audit mode",
+   "L": 3,
+   "I": 5,
+   "eff": "Partial",
+   "rL": 2,
+   "rI": 5,
+   "treatment": "Mitigate",
+   "owner": "Cloud Architect",
+   "due": "D+12",
+   "status": "In Treatment",
+   "controls": [
+    "5.23",
+    "8.9",
+    "8.3"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-13",
+   "title": "Former employee keeps access",
+   "desc": "A leaver logs in after the last day.",
+   "assets": [
+    "AS-02",
+    "AS-04"
+   ],
+   "threat": "Former employee",
+   "vuln": "HR tells IT four days late on average",
+   "existing": "Leaver checklist",
+   "L": 4,
+   "I": 4,
+   "eff": "Weak",
+   "rL": 4,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "HR Director",
+   "due": "D-12",
+   "status": "Open",
+   "controls": [
+    "5.16",
+    "5.18",
+    "6.5",
+    "5.11"
+   ],
+   "dept": "HR"
+  },
+  {
+   "id": "R-14",
+   "title": "Long ERP outage",
+   "desc": "ERP is down longer than the business can accept.",
+   "assets": [
+    "AS-04",
+    "AS-24"
+   ],
+   "threat": "Hardware or software failure",
+   "vuln": "Recovery took 11 hours against a target of 4",
+   "existing": "DR site, backups",
+   "L": 3,
+   "I": 4,
+   "eff": "Weak",
+   "rL": 3,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "IT Director",
+   "due": "D+90",
+   "status": "Open",
+   "controls": [
+    "5.30",
+    "8.14",
+    "5.29"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-15",
+   "title": "Attack is not detected at night",
+   "desc": "Alerts from midnight to 6 a.m. are not seen.",
+   "assets": [
+    "AS-12"
+   ],
+   "threat": "Attacker working at night",
+   "vuln": "No night monitoring",
+   "existing": "Day SOC shift",
+   "L": 4,
+   "I": 4,
+   "eff": "Weak",
+   "rL": 4,
+   "rI": 4,
+   "treatment": "Transfer",
+   "owner": "SOC Lead",
+   "due": "D+25",
+   "status": "Pending Acceptance",
+   "controls": [
+    "8.16",
+    "8.15",
+    "5.26"
+   ],
+   "dept": "SEC"
+  },
+  {
+   "id": "R-16",
+   "title": "Legacy servers cannot be protected",
+   "desc": "Three old servers cannot run EDR or be patched.",
+   "assets": [
+    "AS-06"
+   ],
+   "threat": "Exploitation",
+   "vuln": "Operating system is out of support",
+   "existing": "Network filter",
+   "L": 4,
+   "I": 4,
+   "eff": "Weak",
+   "rL": 3,
+   "rI": 4,
+   "treatment": "Accept",
+   "owner": "IT Director",
+   "due": "D+60",
+   "status": "Accepted",
+   "controls": [
+    "8.8",
+    "8.7",
+    "8.22"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-17",
+   "title": "Late personal data breach notice",
+   "desc": "The company misses the legal deadline to notify.",
+   "assets": [
+    "AS-10",
+    "AS-09"
+   ],
+   "threat": "Slow internal escalation",
+   "vuln": "Process not tested with Legal",
+   "existing": "Incident plan",
+   "L": 3,
+   "I": 4,
+   "eff": "Partial",
+   "rL": 2,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "Legal Counsel",
+   "due": "D+35",
+   "status": "Open",
+   "controls": [
+    "5.34",
+    "5.5",
+    "5.24"
+   ],
+   "dept": "LEG"
+  },
+  {
+   "id": "R-18",
+   "title": "Regulatory duties missed",
+   "desc": "New Saudi requirements are not identified in time.",
+   "assets": [
+    "AS-19"
+   ],
+   "threat": "Regulatory change",
+   "vuln": "Obligations register is out of date",
+   "existing": "Legal update e-mails",
+   "L": 3,
+   "I": 4,
+   "eff": "Weak",
+   "rL": 3,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "Legal Counsel",
+   "due": "D+28",
+   "status": "Open",
+   "controls": [
+    "5.31",
+    "5.36"
+   ],
+   "dept": "LEG"
+  },
+  {
+   "id": "R-19",
+   "title": "Building systems used to reach office network",
+   "desc": "An attacker enters through building management.",
+   "assets": [
+    "AS-20",
+    "AS-16"
+   ],
+   "threat": "Supplier remote access abuse",
+   "vuln": "Flat network in Khobar",
+   "existing": "Password on remote access",
+   "L": 3,
+   "I": 4,
+   "eff": "Weak",
+   "rL": 3,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "Network Manager",
+   "due": "D+70",
+   "status": "Open",
+   "controls": [
+    "8.22",
+    "8.20",
+    "5.19"
+   ],
+   "dept": "FAC"
+  },
+  {
+   "id": "R-20",
+   "title": "Data centre cooling failure",
+   "desc": "Heat shuts down servers.",
+   "assets": [
+    "AS-15"
+   ],
+   "threat": "Equipment failure in summer",
+   "vuln": "One cooling unit is past its service life",
+   "existing": "Two units, sensors",
+   "L": 3,
+   "I": 4,
+   "eff": "Strong",
+   "rL": 2,
+   "rI": 3,
+   "treatment": "Mitigate",
+   "owner": "Facilities Manager",
+   "due": "D+120",
+   "status": "In Treatment",
+   "controls": [
+    "7.5",
+    "7.11",
+    "7.13"
+   ],
+   "dept": "FAC"
+  },
+  {
+   "id": "R-21",
+   "title": "Unauthorised data centre entry",
+   "desc": "Someone without need enters the data centre.",
+   "assets": [
+    "AS-15"
+   ],
+   "threat": "Insider or visitor",
+   "vuln": "Badge rights not reviewed",
+   "existing": "Badges, CCTV, escort",
+   "L": 2,
+   "I": 4,
+   "eff": "Partial",
+   "rL": 2,
+   "rI": 3,
+   "treatment": "Mitigate",
+   "owner": "Facilities Manager",
+   "due": "D+40",
+   "status": "Open",
+   "controls": [
+    "7.2",
+    "7.4",
+    "7.6"
+   ],
+   "dept": "FAC"
+  },
+  {
+   "id": "R-22",
+   "title": "Payment fraud by fake e-mail",
+   "desc": "Finance pays a false invoice after a convincing message.",
+   "assets": [
+    "AS-01",
+    "AS-04"
+   ],
+   "threat": "Business e-mail compromise",
+   "vuln": "Bank changes are confirmed by e-mail only",
+   "existing": "Two approvers for payment",
+   "L": 4,
+   "I": 4,
+   "eff": "Partial",
+   "rL": 2,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "Finance Manager",
+   "due": "D+18",
+   "status": "In Treatment",
+   "controls": [
+    "6.3",
+    "5.3",
+    "5.14"
+   ],
+   "dept": "FIN"
+  },
+  {
+   "id": "R-23",
+   "title": "Incomplete asset inventory",
+   "desc": "Unknown systems are not patched, backed up or monitored.",
+   "assets": [
+    "AS-05",
+    "AS-18"
+   ],
+   "threat": "Shadow IT",
+   "vuln": "Cloud resources are not in the CMDB",
+   "existing": "Procurement records",
+   "L": 4,
+   "I": 3,
+   "eff": "Partial",
+   "rL": 3,
+   "rI": 3,
+   "treatment": "Mitigate",
+   "owner": "IT Operations Manager",
+   "due": "D+55",
+   "status": "Open",
+   "controls": [
+    "5.9",
+    "8.8"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-24",
+   "title": "Failed or unreviewed emergency change",
+   "desc": "An urgent change breaks a service or opens a hole.",
+   "assets": [
+    "AS-07",
+    "AS-06"
+   ],
+   "threat": "Human error",
+   "vuln": "Emergency changes are not reviewed",
+   "existing": "Change board",
+   "L": 3,
+   "I": 3,
+   "eff": "Partial",
+   "rL": 3,
+   "rI": 2,
+   "treatment": "Mitigate",
+   "owner": "IT Operations Manager",
+   "due": "D+33",
+   "status": "Open",
+   "controls": [
+    "8.32",
+    "5.37"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-25",
+   "title": "Hard-coded secrets in scripts",
+   "desc": "Passwords in scripts are found and used.",
+   "assets": [
+    "AS-21"
+   ],
+   "threat": "Insider or repository leak",
+   "vuln": "Old scripts written before scanning",
+   "existing": "Secret scanning",
+   "L": 2,
+   "I": 4,
+   "eff": "Strong",
+   "rL": 1,
+   "rI": 4,
+   "treatment": "Mitigate",
+   "owner": "Development Lead",
+   "due": "D+22",
+   "status": "In Treatment",
+   "controls": [
+    "8.4",
+    "8.28",
+    "5.17"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-26",
+   "title": "Loss of key security staff",
+   "desc": "One engineer holds knowledge of the firewall and SIEM.",
+   "assets": [
+    "AS-07",
+    "AS-12"
+   ],
+   "threat": "Resignation",
+   "vuln": "Procedures are not written",
+   "existing": "Vendor support",
+   "L": 3,
+   "I": 3,
+   "eff": "Partial",
+   "rL": 2,
+   "rI": 3,
+   "treatment": "Mitigate",
+   "owner": "CISO",
+   "due": "D+100",
+   "status": "Open",
+   "controls": [
+    "5.37",
+    "5.2"
+   ],
+   "dept": "SEC"
+  },
+  {
+   "id": "R-27",
+   "title": "Phishing success in field teams",
+   "desc": "Field staff give away passwords.",
+   "assets": [
+    "AS-01",
+    "AS-14"
+   ],
+   "threat": "Phishing",
+   "vuln": "52 percent training completion in Jubail",
+   "existing": "Mail filter, reporting button",
+   "L": 4,
+   "I": 3,
+   "eff": "Partial",
+   "rL": 3,
+   "rI": 3,
+   "treatment": "Mitigate",
+   "owner": "Operations Director",
+   "due": "D+42",
+   "status": "Open",
+   "controls": [
+    "6.3",
+    "6.8"
+   ],
+   "dept": "OPS"
+  },
+  {
+   "id": "R-28",
+   "title": "Paper records exposed in branches",
+   "desc": "HR and client papers are seen or lost.",
+   "assets": [
+    "AS-19",
+    "AS-10"
+   ],
+   "threat": "Visitor or cleaner",
+   "vuln": "Desk checks not done, archive not covered",
+   "existing": "Locked rooms",
+   "L": 3,
+   "I": 3,
+   "eff": "Partial",
+   "rL": 2,
+   "rI": 3,
+   "treatment": "Mitigate",
+   "owner": "Operations Director",
+   "due": "D+65",
+   "status": "Open",
+   "controls": [
+    "7.7",
+    "5.33",
+    "7.3"
+   ],
+   "dept": "OPS"
+  },
+  {
+   "id": "R-29",
+   "title": "Cloud backup supplier fails",
+   "desc": "The backup supplier stops service or loses data.",
+   "assets": [
+    "AS-11"
+   ],
+   "threat": "Supplier insolvency",
+   "vuln": "No exit plan, never assessed",
+   "existing": "Second copy on site",
+   "L": 2,
+   "I": 4,
+   "eff": "Partial",
+   "rL": 2,
+   "rI": 3,
+   "treatment": "Accept",
+   "owner": "IT Operations Manager",
+   "due": "D+85",
+   "status": "Accepted",
+   "controls": [
+    "5.23",
+    "5.22",
+    "8.13"
+   ],
+   "dept": "IT"
+  },
+  {
+   "id": "R-30",
+   "title": "Office guest Wi-Fi misuse",
+   "desc": "Visitors use guest Wi-Fi for illegal downloads.",
+   "assets": [
+    "AS-16"
+   ],
+   "threat": "Visitor",
+   "vuln": "Weak identification of guests",
+   "existing": "Separate network, web filter",
+   "L": 2,
+   "I": 2,
+   "eff": "Strong",
+   "rL": 1,
+   "rI": 2,
+   "treatment": "Accept",
+   "owner": "Network Manager",
+   "due": "D+150",
+   "status": "Closed",
+   "controls": [
+    "8.22",
+    "8.23"
+   ],
+   "dept": "IT"
+  }
+ ],
+ "acceptances": [
+  {
+   "id": "RA-01",
+   "risk": "R-16",
+   "impact": "Attack on three legacy servers could stop an old billing interface for two days.",
+   "alternatives": "Replace now (SAR 420,000); isolate and replace next year; switch off the interface",
+   "justification": "Replacement is budgeted for the next year. Isolation lowers likelihood until then.",
+   "authority": "Chief Executive Officer",
+   "approved": "D-45",
+   "expiry": "D+60",
+   "frequency": "Monthly",
+   "conditions": "Servers stay isolated; no internet access; replacement project keeps its date",
+   "monitoring": "SOC reviews firewall logs weekly",
+   "status": "Approved",
+   "note": "Acceptance ends when servers are replaced or on the expiry date."
+  },
+  {
+   "id": "RA-02",
+   "risk": "R-29",
+   "impact": "Loss of the off-site copy; the on-site copy remains.",
+   "alternatives": "Second provider; own second site",
+   "justification": "Two copies exist and probability is low.",
+   "authority": "IT Director",
+   "approved": "D-200",
+   "expiry": "D-15",
+   "frequency": "Quarterly",
+   "conditions": "Assess supplier before renewal",
+   "monitoring": "Monthly supplier news check",
+   "status": "Expired",
+   "note": "Needs renewal or treatment. Until then nobody has authorised the risk."
+  },
+  {
+   "id": "RA-03",
+   "risk": "R-15",
+   "impact": "An attack at night may run for six hours before anyone sees it.",
+   "alternatives": "Buy managed service; extend shifts; accept",
+   "justification": "Contract with a monitoring service is being negotiated.",
+   "authority": "Chief Executive Officer",
+   "approved": "",
+   "expiry": "D+90",
+   "frequency": "Monthly",
+   "conditions": "Automatic isolation enabled at night",
+   "monitoring": "Weekly report on night alerts",
+   "status": "Pending Approval",
+   "note": "Residual score is above appetite, so only the CEO may approve."
+  },
+  {
+   "id": "RA-04",
+   "risk": "R-07",
+   "impact": "Critical data could not be restored after an attack.",
+   "alternatives": "Restart tests; buy recovery service",
+   "justification": "No time for tests this quarter.",
+   "authority": "Chief Executive Officer",
+   "approved": "D-10",
+   "expiry": "D+80",
+   "frequency": "Quarterly",
+   "conditions": "None proposed",
+   "monitoring": "None proposed",
+   "status": "Rejected",
+   "note": "Rejected: a restore test costs two days, and the reason is not proportionate to the impact."
+  },
+  {
+   "id": "RA-05",
+   "risk": "R-10",
+   "impact": "Staff may read files they do not need.",
+   "alternatives": "Clean up now; move to SharePoint",
+   "justification": "Migration to SharePoint is planned in 75 days.",
+   "authority": "IT Director",
+   "approved": "",
+   "expiry": "D+75",
+   "frequency": "Monthly",
+   "conditions": "Close shares open to everyone first",
+   "monitoring": "Monthly permission scan",
+   "status": "Under Review",
+   "note": "CISO asked for a list of open shares before approval."
+  }
+ ]
+}

@@ -1,0 +1,1310 @@
+[
+ {
+  "id": "INC-01",
+  "title": "Ransomware on file and application servers",
+  "severity": "Critical",
+  "date": "D-128",
+  "status": "Closed",
+  "assets": [
+   "AS-06",
+   "AS-17",
+   "AS-11"
+  ],
+  "risks": [
+   "R-01",
+   "R-07"
+  ],
+  "controls": [
+   "8.7",
+   "8.13",
+   "8.22",
+   "5.26",
+   "5.29"
+  ],
+  "finding": "F-07",
+  "background": "A normal working day begins. Three old servers have no EDR agent. The office network has few internal barriers.",
+  "details": "At 06:10 staff cannot open shared files. A note on the screen asks for payment. 22 servers are encrypted. The first sign was at 02:47.",
+  "impact": "Shared files were unavailable for 31 hours. Invoices were delayed. Two hospital clients asked for a written statement.",
+  "detection": "Service desk calls. The SIEM raised an alert at 02:47 but nobody was on shift.",
+  "response": "Isolate servers through EDR, disable the stolen account, protect the backup platform, open the crisis call.",
+  "investigation": "Entry through a VPN account without MFA. The attacker moved over the flat network using a shared local administrator password.",
+  "root": "MFA exceptions had no owner or end date, and old servers were left without protection because no one had to decide on them.",
+  "failed": "MFA exception control, network segregation, night monitoring, restore testing",
+  "riskUpdate": "Raise R-01 likelihood until segregation is done. Link R-07, because restore took three times longer than expected.",
+  "evidence": "EDR timeline, VPN log, SIEM alert, restore log, decision log, client messages",
+  "corrective": "End MFA exceptions, separate server networks, unique local passwords, night monitoring, quarterly restore test",
+  "lessons": "The alert worked. The missing part was a person to see it.",
+  "auditorQ": "Who saw the 02:47 alert? When was the last full restore? Who approved the VPN exception?",
+  "report": "31 hours of disruption, no proof of data theft so far, three decisions needed: monitoring, segregation, exception rule.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "It is 06:20 and files are being encrypted. What do you do first?",
+    "options": [
+     {
+      "t": "Isolate affected servers and protect the backup platform from the network",
+      "s": 3,
+      "c": "Spread stops at 22 servers. Backups survive. You lose some live memory evidence, but EDR keeps the timeline."
+     },
+     {
+      "t": "Shut down every server at once",
+      "s": 1,
+      "c": "Spread stops, but healthy services go down and memory evidence is lost."
+     },
+     {
+      "t": "Start restoring files right away",
+      "s": 0,
+      "c": "Restored files are encrypted again because the attacker is still inside."
+     },
+     {
+      "t": "Wait for the vendor to call back",
+      "s": 0,
+      "c": "Eleven more servers are lost while you wait."
+     }
+    ]
+   },
+   {
+    "who": "Lead Implementer",
+    "q": "A director suggests paying to save time. What do you advise?",
+    "options": [
+     {
+      "t": "Do not promise payment; bring Legal and the CEO together with recovery options, legal limits and the fact that payment guarantees nothing",
+      "s": 3,
+      "c": "Leaders decide with facts. Restore continues in parallel."
+     },
+     {
+      "t": "Pay quickly and keep it quiet",
+      "s": 0,
+      "c": "Legal and regulatory exposure grows, and there is no guarantee of recovery."
+     },
+     {
+      "t": "Refuse and tell nobody that it was suggested",
+      "s": 1,
+      "c": "The advice is sound, but you hid a decision that belongs to top management."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "Two months later you audit. The team shows a new backup policy as proof that the problem is solved. What do you ask for?",
+    "options": [
+     {
+      "t": "Records of full restores since the incident, with times, and one restore while you watch",
+      "s": 3,
+      "c": "You learn that one test was done and one was skipped. The finding stays open with precise evidence."
+     },
+     {
+      "t": "The policy approval date",
+      "s": 1,
+      "c": "You confirm design only."
+     },
+     {
+      "t": "Nothing more; the policy is good",
+      "s": 0,
+      "c": "The same weakness remains and your report says that it is fixed."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-02",
+  "title": "Compromised Microsoft 365 account",
+  "severity": "High",
+  "date": "D-75",
+  "status": "Closed",
+  "assets": [
+   "AS-01",
+   "AS-02"
+  ],
+  "risks": [
+   "R-02",
+   "R-09",
+   "R-22"
+  ],
+  "controls": [
+   "8.5",
+   "8.16",
+   "6.3",
+   "5.26"
+  ],
+  "finding": "F-04",
+  "background": "A finance employee gets a message that looks like a shared document from a known supplier.",
+  "details": "The employee signs in on a false page and approves the prompt. The attacker takes the session and makes a rule that hides replies.",
+  "impact": "Four days of mailbox access. One false invoice for SAR 86,000 was stopped by the bank call-back.",
+  "detection": "A supplier phoned to ask about a strange message.",
+  "response": "Revoke sessions, reset password, re-register MFA, remove the inbox rule, warn contacts.",
+  "investigation": "Sign-in from two countries within an hour. 214 messages read. The rule moved mail with the word invoice.",
+  "root": "Sign-in risk alerts were on but sent to a mailbox that nobody read.",
+  "failed": "Monitoring of identity alerts, awareness about approval prompts",
+  "riskUpdate": "Keep R-02 at 16 inherent. Lower residual only when alerts go to the SOC and phishing-resistant MFA starts.",
+  "evidence": "Sign-in log, mailbox audit log, rule export, message list, call record",
+  "corrective": "Send identity alerts to the SIEM, block risky sign-ins, introduce passkeys for Finance",
+  "lessons": "MFA lowers risk; it does not end it. A stolen session passes MFA.",
+  "auditorQ": "Were sessions revoked or only the password changed? How do you know which messages were read?",
+  "report": "One account, four days, no money lost. Finance process worked. Alert handling failed.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "You confirmed that the account is compromised. Which action set is best?",
+    "options": [
+     {
+      "t": "Revoke sessions, reset password, check MFA methods and inbox rules, then review activity",
+      "s": 3,
+      "c": "The attacker is out and you can say what was seen."
+     },
+     {
+      "t": "Reset the password only",
+      "s": 0,
+      "c": "The old session still works. The attacker stays for two more days."
+     },
+     {
+      "t": "Delete the account",
+      "s": 1,
+      "c": "Access ends, but evidence and the mailbox are damaged."
+     }
+    ]
+   },
+   {
+    "who": "Lead Implementer",
+    "q": "The mailbox had employee ID copies. What next?",
+    "options": [
+     {
+      "t": "Call Legal to assess personal data impact and the notification deadline, and record the time you became aware",
+      "s": 3,
+      "c": "Legal has a clear start time and can decide within the legal period."
+     },
+     {
+      "t": "Wait until the investigation is complete, perhaps in two weeks",
+      "s": 0,
+      "c": "The notification period may pass."
+     },
+     {
+      "t": "Decide alone that it is not reportable",
+      "s": 0,
+      "c": "You took a legal decision without authority."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "IT says that MFA is on, so the control is effective. Your view?",
+    "options": [
+     {
+      "t": "Test operation: coverage, exceptions, alert handling and this incident",
+      "s": 3,
+      "c": "You separate design from operation and find the 37 exceptions."
+     },
+     {
+      "t": "Accept, because MFA is enabled",
+      "s": 0,
+      "c": "You accepted design as proof of operation."
+     },
+     {
+      "t": "Raise a major finding because an incident happened",
+      "s": 1,
+      "c": "An incident alone does not prove a major nonconformity. You need criteria and evidence."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-03",
+  "title": "Former employee still has access",
+  "severity": "High",
+  "date": "D-92",
+  "status": "Closed",
+  "assets": [
+   "AS-02",
+   "AS-04"
+  ],
+  "risks": [
+   "R-13"
+  ],
+  "controls": [
+   "5.18",
+   "6.5",
+   "5.16",
+   "5.11"
+  ],
+  "finding": "F-01",
+  "background": "A purchasing officer left GISC. HR sent the notice to IT 21 days later.",
+  "details": "The former employee signed in to e-mail 9 days after leaving and forwarded three supplier price lists.",
+  "impact": "Commercial information was disclosed. One tender was withdrawn.",
+  "detection": "A colleague saw the name as online in Teams.",
+  "response": "Disable account, revoke sessions, secure logs, involve HR and Legal.",
+  "investigation": "HR and Entra ID lists were compared: two more leavers were active.",
+  "root": "No event in the HR process starts account removal. It depends on one e-mail.",
+  "failed": "Leaver process, periodic comparison of HR and identity data",
+  "riskUpdate": "R-13 stays at 16 with weak controls until two clean monthly comparisons.",
+  "evidence": "HR record with last day, ticket time, sign-in log, forwarded message list",
+  "corrective": "Automatic ticket from HR system, weekly comparison, measure of notice time",
+  "lessons": "Two departments can each do their task and the process can still fail.",
+  "auditorQ": "Who owns the whole leaver process? How many leavers were active today?",
+  "report": "Three leavers had access. One used it. HR and IT now share one measure.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "You learn about this at 14:00. First step?",
+    "options": [
+     {
+      "t": "Disable the account, revoke sessions and keep the logs",
+      "s": 3,
+      "c": "Access ends in ten minutes and proof is safe."
+     },
+     {
+      "t": "Call the person and ask why",
+      "s": 0,
+      "c": "He deletes messages before you act."
+     },
+     {
+      "t": "Ask HR to send the late form first",
+      "s": 0,
+      "c": "Access stays open for another day while the form is signed."
+     }
+    ]
+   },
+   {
+    "who": "Lead Implementer",
+    "q": "HR says it is an IT problem. IT says it is an HR problem. What do you do?",
+    "options": [
+     {
+      "t": "Map the process with both, name one owner and one measure",
+      "s": 3,
+      "c": "Both accept a target of same-day notice."
+     },
+     {
+      "t": "Assign it to IT because they manage accounts",
+      "s": 1,
+      "c": "IT still cannot know who left."
+     },
+     {
+      "t": "Report both to the CEO at once",
+      "s": 1,
+      "c": "You get attention but lose cooperation before you tried to solve it."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "You find 3 of 25 sampled leavers active and one had signed in. How do you classify it?",
+    "options": [
+     {
+      "t": "Major, because a key control failed repeatedly and was used, with reasons written down",
+      "s": 3,
+      "c": "The finding is defended with criteria, facts and effect."
+     },
+     {
+      "t": "Observation, because the accounts are now disabled",
+      "s": 0,
+      "c": "You confuse correction with conformity."
+     },
+     {
+      "t": "Minor, because it is only three accounts",
+      "s": 1,
+      "c": "Possible for a single lapse, but you ignored repetition and actual use."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-04",
+  "title": "Sensitive patient list sent outside",
+  "severity": "High",
+  "date": "D-58",
+  "status": "Closed",
+  "assets": [
+   "AS-09",
+   "AS-01"
+  ],
+  "risks": [
+   "R-04",
+   "R-17"
+  ],
+  "controls": [
+   "5.14",
+   "8.12",
+   "5.34",
+   "5.13"
+  ],
+  "finding": "F-19",
+  "background": "An operations coordinator prepares a monthly file for a hospital client.",
+  "details": "The mail program completes the wrong address. A list with 1,140 patient names and appointment types goes to an unknown person.",
+  "impact": "Personal data was disclosed. The client asked for a formal report.",
+  "detection": "The sender noticed after 25 minutes and reported it.",
+  "response": "Try to recall, ask the recipient to delete and confirm, call Legal, inform the client.",
+  "investigation": "The file had no label, so DLP recorded it but did not block it.",
+  "root": "The process uses e-mail for a transfer that needs a controlled portal.",
+  "failed": "Transfer rules, labelling, DLP in audit mode only",
+  "riskUpdate": "R-04 stays 20 inherent. Add this event as reason for the likelihood score.",
+  "evidence": "Message trace, DLP event, recipient confirmation, Legal assessment, client notice",
+  "corrective": "Send client files through the portal only, set DLP to block for Restricted, turn off address completion for external mail",
+  "lessons": "The employee reported fast because blame was not expected. Protect that.",
+  "auditorQ": "When did the company become aware? Who decided on notification, and on what basis?",
+  "report": "1,140 records, one recipient, deletion confirmed. Legal decided on notification within the deadline.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "The coordinator tells you in tears. What do you say and do?",
+    "options": [
+     {
+      "t": "Thank her for speaking up, note the time, start the process",
+      "s": 3,
+      "c": "You have facts in ten minutes, and others will report in the future."
+     },
+     {
+      "t": "Tell her that this will cost her job",
+      "s": 0,
+      "c": "Reports from Operations stop for months."
+     },
+     {
+      "t": "Tell her to recall it and forget it",
+      "s": 0,
+      "c": "The recall fails and the legal clock runs without anyone knowing."
+     }
+    ]
+   },
+   {
+    "who": "Lead Implementer",
+    "q": "Who decides whether the authority must be told?",
+    "options": [
+     {
+      "t": "Legal or the privacy lead with top management, using your facts",
+      "s": 3,
+      "c": "The right people decide, in time, with a record."
+     },
+     {
+      "t": "The SOC analyst on shift",
+      "s": 0,
+      "c": "An analyst takes a legal decision without the needed knowledge."
+     },
+     {
+      "t": "Nobody, because the recipient deleted the file",
+      "s": 0,
+      "c": "Deletion lowers harm but does not replace the assessment."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "You want to see if the fix works. Which test is strongest?",
+    "options": [
+     {
+      "t": "Send a harmless test file marked Restricted and check that it is blocked, then review 30 days of alerts",
+      "s": 3,
+      "c": "You prove operation, not only configuration."
+     },
+     {
+      "t": "Look at a screenshot of the DLP rule",
+      "s": 1,
+      "c": "It shows design at one moment."
+     },
+     {
+      "t": "Ask the coordinator if it works",
+      "s": 0,
+      "c": "An opinion is not a test."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-05",
+  "title": "Backup restoration failed",
+  "severity": "High",
+  "date": "D-101",
+  "status": "Closed",
+  "assets": [
+   "AS-11",
+   "AS-10"
+  ],
+  "risks": [
+   "R-07"
+  ],
+  "controls": [
+   "8.13",
+   "5.30",
+   "5.37"
+  ],
+  "finding": "F-07",
+  "background": "The HR database was damaged after a storage fault.",
+  "details": "Backups showed success each day, but the restore failed because the encryption key was with a former engineer.",
+  "impact": "Six days of HR changes were entered again by hand. Salary run was one day late.",
+  "detection": "The restore attempt itself.",
+  "response": "Find older copy, recover the key from a sealed envelope, rebuild data with HR.",
+  "investigation": "No full restore was tested after the key change eight months before.",
+  "root": "Restore tests were in one person's calendar and ended when he left.",
+  "failed": "Restore testing, key management, handover",
+  "riskUpdate": "R-07 stays 15 with weak controls.",
+  "evidence": "Restore log, key register, test calendar, HR correction list",
+  "corrective": "Quarterly test in ServiceNow, key kept by two persons, handover checklist",
+  "lessons": "A green backup report answers the wrong question.",
+  "auditorQ": "Which backups have never been restored? Who can decrypt them today?",
+  "report": "Backup existed but could not be used for two days. Tests start again this month.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "The restore fails. HR asks when data will be back. You say:",
+    "options": [
+     {
+      "t": "What is known, what is not, and the time of the next update",
+      "s": 3,
+      "c": "HR starts to prepare manual data and trusts the updates."
+     },
+     {
+      "t": "In one hour, to calm them",
+      "s": 0,
+      "c": "You miss the promise three times and lose trust."
+     },
+     {
+      "t": "No comment until it is solved",
+      "s": 1,
+      "c": "HR loses a day that it could have used."
+     }
+    ]
+   },
+   {
+    "who": "Lead Implementer",
+    "q": "Which corrective action addresses the cause?",
+    "options": [
+     {
+      "t": "Scheduled tests with owner and deputy, reported to management",
+      "s": 3,
+      "c": "The test no longer depends on one person."
+     },
+     {
+      "t": "Write down the key again",
+      "s": 1,
+      "c": "You fixed one symptom."
+     },
+     {
+      "t": "Tell the team to be careful",
+      "s": 0,
+      "c": "Nothing changes."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "You are offered 30 days of successful job reports. What do they prove?",
+    "options": [
+     {
+      "t": "That jobs finished, not that data can be restored",
+      "s": 3,
+      "c": "You ask for a restore test and find the gap."
+     },
+     {
+      "t": "That the control is effective",
+      "s": 0,
+      "c": "You missed the only question that matters."
+     },
+     {
+      "t": "Nothing at all",
+      "s": 1,
+      "c": "Too strict: they are useful for one part of the control."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-06",
+  "title": "Critical vulnerability left open on the client portal",
+  "severity": "High",
+  "date": "D-39",
+  "status": "Closed",
+  "assets": [
+   "AS-22",
+   "AS-05"
+  ],
+  "risks": [
+   "R-06"
+  ],
+  "controls": [
+   "8.8",
+   "8.29",
+   "5.7"
+  ],
+  "finding": "F-06",
+  "background": "A vendor published a critical fix. A national advisory warned of active attacks.",
+  "details": "The portal was not patched for 23 days. An outside researcher reported that it could be used.",
+  "impact": "No proof of misuse. The portal was closed for 9 hours for repair.",
+  "detection": "E-mail from a researcher.",
+  "response": "Limit access, patch, search logs for signs of attack, thank the researcher.",
+  "investigation": "The advisory was received on day one. It was not turned into a ticket.",
+  "root": "No one is responsible for turning advisories into work.",
+  "failed": "Vulnerability deadlines, use of threat intelligence",
+  "riskUpdate": "R-06 likelihood stays 4 until 95 percent of critical items are on time.",
+  "evidence": "Advisory with date, scan, change record, log search result",
+  "corrective": "SOC opens a ticket for each critical advisory, owner per system, weekly escalation",
+  "lessons": "Information arrived. Action did not.",
+  "auditorQ": "What happened between receiving the advisory and the patch? How did you check for earlier misuse?",
+  "report": "23 days open against a rule of 14. No misuse found in 60 days of logs.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "The operations team asks to wait for the weekend to patch. Attacks are already active. You suggest:",
+    "options": [
+     {
+      "t": "Limit access or add a protective rule now, patch in an emergency change tonight",
+      "s": 3,
+      "c": "Exposure falls in an hour and the change is recorded."
+     },
+     {
+      "t": "Wait for the weekend as asked",
+      "s": 0,
+      "c": "Four more days of exposure to active attacks."
+     },
+     {
+      "t": "Patch right now without telling anyone",
+      "s": 1,
+      "c": "The hole is closed, but the portal stops during client work and nobody knows why."
+     }
+    ]
+   },
+   {
+    "who": "Lead Implementer",
+    "q": "After patching, is the work complete?",
+    "options": [
+     {
+      "t": "No. Search logs for signs of use before the patch and record the result",
+      "s": 3,
+      "c": "You can tell management what you know and what you do not."
+     },
+     {
+      "t": "Yes, the scan is clean",
+      "s": 0,
+      "c": "A clean scan does not show if someone was already inside."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "You sample critical vulnerabilities. Which approach gives the most insight?",
+    "options": [
+     {
+      "t": "Take the oldest and most exposed, plus a random set",
+      "s": 3,
+      "c": "You see both the worst cases and the normal performance."
+     },
+     {
+      "t": "Take five that the team selected",
+      "s": 0,
+      "c": "You see five perfect cases."
+     },
+     {
+      "t": "Only a random set",
+      "s": 2,
+      "c": "Fair, but you may miss the few exposed systems."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-07",
+  "title": "Privileged account abuse",
+  "severity": "Critical",
+  "date": "D-140",
+  "status": "Closed",
+  "assets": [
+   "AS-03",
+   "AS-10"
+  ],
+  "risks": [
+   "R-03"
+  ],
+  "controls": [
+   "8.2",
+   "8.15",
+   "5.3",
+   "6.4"
+  ],
+  "finding": "F-03",
+  "background": "A system administrator has wide permanent rights.",
+  "details": "He opened the salary table and a director's mailbox several times over two months.",
+  "impact": "Private data was seen without need. Trust in IT was damaged.",
+  "detection": "A new SIEM rule on mailbox access by administrators.",
+  "response": "Limit the account without warning, keep logs, bring HR and Legal in.",
+  "investigation": "17 accesses without ticket. Logs were on a server that he managed, but copies in the SIEM were complete.",
+  "root": "Permanent rights, no review of administrator activity.",
+  "failed": "Privileged access limits, separation of duties, activity review",
+  "riskUpdate": "R-03 residual rises to 15 until PIM covers all roles.",
+  "evidence": "SIEM copy of logs, chain of custody, role list, interview record by HR",
+  "corrective": "PIM with reason and ticket number, monthly activity review, log copies outside IT control",
+  "lessons": "Logs that the administrator can change protect nobody.",
+  "auditorQ": "Can an administrator change the logs of his own actions? Who reviews them?",
+  "report": "One person, 17 accesses, no sign of disclosure. HR process is running.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "You have strong signs of abuse. Next step?",
+    "options": [
+     {
+      "t": "Tell a small group (CISO, HR, Legal), secure logs, then remove rights in one step",
+      "s": 3,
+      "c": "Proof is safe and rights end before he can react."
+     },
+     {
+      "t": "Ask him about it in the team meeting",
+      "s": 0,
+      "c": "He denies and deletes local logs."
+     },
+     {
+      "t": "Watch for another month to be sure",
+      "s": 0,
+      "c": "More private data is seen, with your knowledge."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "You audit privileged access later. IT gives you a typed list of administrators. You:",
+    "options": [
+     {
+      "t": "Ask for a direct export from the system while you watch",
+      "s": 3,
+      "c": "You find two accounts missing in the typed list."
+     },
+     {
+      "t": "Accept it because the manager signed it",
+      "s": 0,
+      "c": "Two accounts remain hidden."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-08",
+  "title": "Supplier security breach",
+  "severity": "High",
+  "date": "D-66",
+  "status": "Monitoring",
+  "assets": [
+   "AS-04"
+  ],
+  "risks": [
+   "R-08",
+   "R-17"
+  ],
+  "controls": [
+   "5.19",
+   "5.20",
+   "5.22",
+   "5.21"
+  ],
+  "finding": "F-17",
+  "background": "Najd Payroll Bureau supports the monthly payroll.",
+  "details": "The supplier was attacked. GISC learned about it from a news site 11 days later.",
+  "impact": "Pay data of up to 1,200 employees may be affected.",
+  "detection": "A news article read by Procurement.",
+  "response": "Close connections, ask formal questions, change shared credentials, start legal assessment.",
+  "investigation": "The contract has no duty to give notice of a breach.",
+  "root": "Contract renewed automatically for years without security review.",
+  "failed": "Supplier agreement, supplier monitoring",
+  "riskUpdate": "R-08 likelihood rises from 3 to 4 while the supplier investigates.",
+  "evidence": "Letters to the supplier, connection logs, contract, answers received",
+  "corrective": "Breach notice clause in all contracts, review before renewal, yearly assessment",
+  "lessons": "You can outsource the work. You cannot outsource the accountability.",
+  "auditorQ": "How would you learn of a breach at each key supplier? Which data did they hold?",
+  "report": "Facts are still incomplete. Connection is closed. Payroll is run in-house this month.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "You read the news. The supplier says there is no reason to worry. You:",
+    "options": [
+     {
+      "t": "Close the connection, send written questions with a deadline and inform Legal",
+      "s": 3,
+      "c": "You control your side and have a record."
+     },
+     {
+      "t": "Trust the supplier",
+      "s": 0,
+      "c": "Two weeks later they confirm that data was taken."
+     },
+     {
+      "t": "End the contract today",
+      "s": 1,
+      "c": "Salaries for 1,200 people are due in five days and you have no alternative."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "Procurement says supplier security is the supplier's problem. You answer:",
+    "options": [
+     {
+      "t": "GISC must control outside providers relevant to the ISMS; show me how you did it for this supplier",
+      "s": 3,
+      "c": "The talk moves to clause 8.1, the policy and the missing records."
+     },
+     {
+      "t": "You are right, it is outside scope",
+      "s": 0,
+      "c": "You removed a real requirement from your audit."
+     },
+     {
+      "t": "This will be a major finding for sure",
+      "s": 1,
+      "c": "You announced a result before looking at evidence."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-09",
+  "title": "Lost corporate laptop",
+  "severity": "Medium",
+  "date": "D-24",
+  "status": "Closed",
+  "assets": [
+   "AS-13"
+  ],
+  "risks": [
+   "R-05"
+  ],
+  "controls": [
+   "7.9",
+   "8.1",
+   "8.24",
+   "6.8"
+  ],
+  "finding": "",
+  "background": "A project manager travels from Jeddah to Riyadh by train.",
+  "details": "A bag with a laptop was left on the train. It held client reports.",
+  "impact": "Low, because encryption was confirmed. Device cost SAR 5,200.",
+  "detection": "The employee called the hotline within 40 minutes.",
+  "response": "Remote lock and wipe, revoke sessions, check encryption status, police report.",
+  "investigation": "Intune shows encryption active and last contact before the loss.",
+  "root": "A simple human mistake. Controls worked.",
+  "failed": "None. The laptop register showed the wrong user, which cost 20 minutes.",
+  "riskUpdate": "R-05 residual 4 is supported by this event.",
+  "evidence": "Compliance record from before the loss, wipe command status, police report",
+  "corrective": "Correct laptop user records",
+  "lessons": "Good controls turn a data breach into a hardware loss, if you can prove it.",
+  "auditorQ": "How do you know that it was encrypted at the time of loss?",
+  "report": "No sign of data exposure. Controls worked as designed.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "Which fact matters most for deciding whether data was exposed?",
+    "options": [
+     {
+      "t": "Proof that disk encryption was active before the loss",
+      "s": 3,
+      "c": "The compliance record supports your conclusion."
+     },
+     {
+      "t": "The price of the laptop",
+      "s": 0,
+      "c": "It says nothing about data."
+     },
+     {
+      "t": "That the employee is trusted",
+      "s": 1,
+      "c": "Good to know, but the finder is the risk."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "IT says that all laptops are encrypted. Your next step?",
+    "options": [
+     {
+      "t": "Compare the encryption report with the asset register to find devices missing from the report",
+      "s": 3,
+      "c": "You find 70 laptops that were never enrolled."
+     },
+     {
+      "t": "Accept the report of enrolled devices",
+      "s": 1,
+      "c": "You missed the devices that the report cannot see."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-10",
+  "title": "Azure storage open to the internet",
+  "severity": "High",
+  "date": "D-47",
+  "status": "Closed",
+  "assets": [
+   "AS-18"
+  ],
+  "risks": [
+   "R-12"
+  ],
+  "controls": [
+   "5.23",
+   "8.9",
+   "8.3"
+  ],
+  "finding": "",
+  "background": "A project team needs to share exports with a client quickly.",
+  "details": "A container was set to public. 312 client reports could be read by anyone with the address for 19 days.",
+  "impact": "Logs show 4 downloads from unknown addresses.",
+  "detection": "Weekly exposure scan by the SOC.",
+  "response": "Close access, keep logs, replace access keys, list the files, call Legal.",
+  "investigation": "Policy to block public access was in audit mode on this subscription.",
+  "root": "Two subscriptions were left in audit mode after a trial, with no end date.",
+  "failed": "Cloud baseline enforcement",
+  "riskUpdate": "R-12 residual impact stays 5; likelihood falls to 2 only after policy is enforced.",
+  "evidence": "Storage access logs, activity log, policy state, file list",
+  "corrective": "Deny public access by policy, approved way to share files, weekly scan",
+  "lessons": "Audit mode warns. It does not protect.",
+  "auditorQ": "Which policies are still in audit mode, and until when?",
+  "report": "312 files, 4 unknown downloads, client informed.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "You find the open container. In which order do you act?",
+    "options": [
+     {
+      "t": "Close public access, keep the logs, then list what was exposed",
+      "s": 3,
+      "c": "Exposure ends and you can answer the client."
+     },
+     {
+      "t": "Delete the container",
+      "s": 0,
+      "c": "Exposure ends, but so does your proof of what was exposed."
+     },
+     {
+      "t": "Write the report first",
+      "s": 0,
+      "c": "It stays open for another afternoon."
+     }
+    ]
+   },
+   {
+    "who": "Lead Implementer",
+    "q": "How do you stop this from coming back?",
+    "options": [
+     {
+      "t": "Deny by policy and give teams an approved sharing method",
+      "s": 3,
+      "c": "Teams have a safe and easy way."
+     },
+     {
+      "t": "Send an e-mail reminder",
+      "s": 0,
+      "c": "The next project under pressure does the same."
+     },
+     {
+      "t": "Forbid storage accounts",
+      "s": 1,
+      "c": "Teams start to use private accounts."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "Cloud team says that Microsoft is responsible. You reply:",
+    "options": [
+     {
+      "t": "The provider secures the platform; configuration and access are ours. Show me the responsibility matrix",
+      "s": 3,
+      "c": "You find that no matrix exists for two services."
+     },
+     {
+      "t": "Then I will audit Microsoft",
+      "s": 0,
+      "c": "You leave the real gap untouched."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-11",
+  "title": "Employee ignores security rules",
+  "severity": "Medium",
+  "date": "D-33",
+  "status": "Closed",
+  "assets": [
+   "AS-13",
+   "AS-19"
+  ],
+  "risks": [
+   "R-11",
+   "R-28"
+  ],
+  "controls": [
+   "5.10",
+   "6.4",
+   "5.4",
+   "5.36"
+  ],
+  "finding": "F-15",
+  "background": "A sales manager wants to work at home on a personal computer.",
+  "details": "He sends client contracts to his private mail for three months. His director knew.",
+  "impact": "46 confidential documents are outside company control.",
+  "detection": "DLP report in audit mode.",
+  "response": "Stop the forwarding, get the files deleted with confirmation, talk to him and his director.",
+  "investigation": "He had asked for a laptop twice and got no answer.",
+  "root": "The approved way to work remotely was not available, and his manager allowed the workaround.",
+  "failed": "Management responsibility, equipment supply, DLP follow-up",
+  "riskUpdate": "R-11 likelihood reason updated.",
+  "evidence": "DLP report, signed policy form, laptop requests, deletion confirmation",
+  "corrective": "Laptop within five days for approved staff, manager briefing, fair disciplinary step",
+  "lessons": "Before you punish, ask what made the wrong way easier.",
+  "auditorQ": "What did the director do when he learned about it?",
+  "report": "A culture and supply problem, not only one person.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "How do you approach the first talk?",
+    "options": [
+     {
+      "t": "Ask what he needed, explain the risk, agree on deletion and involve HR as the process says",
+      "s": 3,
+      "c": "He cooperates and tells you that four others do the same."
+     },
+     {
+      "t": "Demand immediate dismissal",
+      "s": 0,
+      "c": "He stops talking. You never learn about the four others."
+     },
+     {
+      "t": "Ignore it because he brings in sales",
+      "s": 0,
+      "c": "The rule is now optional for everyone."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "The director says that the rule is not practical. What is your audit interest?",
+    "options": [
+     {
+      "t": "Whether management supports the policy and whether exceptions are handled formally",
+      "s": 3,
+      "c": "You link evidence to control 5.4 and to the exception process."
+     },
+     {
+      "t": "Whether you like the rule",
+      "s": 0,
+      "c": "Your opinion is not a criterion."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-12",
+  "title": "Disaster recovery exercise failed",
+  "severity": "High",
+  "date": "D-90",
+  "status": "Monitoring",
+  "assets": [
+   "AS-24",
+   "AS-04"
+  ],
+  "risks": [
+   "R-14"
+  ],
+  "controls": [
+   "5.30",
+   "8.14",
+   "5.29"
+  ],
+  "finding": "F-10",
+  "background": "First full recovery exercise in two years, planned for one weekend.",
+  "details": "ERP came back after 11 hours. The target is 4. The scheduling application did not start at all.",
+  "impact": "No live effect. The real recovery ability is far below the promise given to clients.",
+  "detection": "Exercise measurement.",
+  "response": "Record honest results, inform owners, plan improvement.",
+  "investigation": "Database copy is taken once a day. The licence server was not part of the plan.",
+  "root": "Recovery design is older than the agreed targets.",
+  "failed": "ICT readiness for continuity",
+  "riskUpdate": "R-14 residual stays 12 with weak controls.",
+  "evidence": "Exercise plan, time log, issue list, owner briefing",
+  "corrective": "Database replication, licence server in plan, new test in 90 days",
+  "lessons": "A failed exercise is a good result if you use it.",
+  "auditorQ": "What was done after the exercise? Do clients know a different figure?",
+  "report": "Two of three critical systems missed target. Investment decision needed.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "The IT Director asks you to write \"partially successful\". You:",
+    "options": [
+     {
+      "t": "Report the measured times against target and the plan to improve",
+      "s": 3,
+      "c": "Management funds replication because the gap is clear."
+     },
+     {
+      "t": "Write partially successful without numbers",
+      "s": 0,
+      "c": "Nobody funds the fix. A real event shows the truth."
+     },
+     {
+      "t": "Write that IT failed",
+      "s": 1,
+      "c": "The facts are right but the tone starts a fight."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "Does the failed test mean a nonconformity?",
+    "options": [
+     {
+      "t": "Not by itself. I check whether the target is a requirement and whether the company acted on the result",
+      "s": 3,
+      "c": "The missing action after the test becomes a clear finding."
+     },
+     {
+      "t": "Yes, any failed test is a major nonconformity",
+      "s": 0,
+      "c": "You punish honest testing."
+     },
+     {
+      "t": "No, it was only an exercise",
+      "s": 0,
+      "c": "You ignore proof that a requirement is not met."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-13",
+  "title": "Unauthorised network device",
+  "severity": "Medium",
+  "date": "D-52",
+  "status": "Closed",
+  "assets": [
+   "AS-16",
+   "AS-20"
+  ],
+  "risks": [
+   "R-19",
+   "R-30"
+  ],
+  "controls": [
+   "8.20",
+   "8.22",
+   "7.8",
+   "5.9"
+  ],
+  "finding": "",
+  "background": "Wi-Fi in the Khobar office is weak in one corner.",
+  "details": "A facilities technician connected a private wireless router to the office network. It had the factory password.",
+  "impact": "Anyone in the car park could reach the office network for about five weeks.",
+  "detection": "A visit by the network team.",
+  "response": "Remove, keep device, check connections, look for unknown computers.",
+  "investigation": "Logs show two unknown devices. No sign of access to servers.",
+  "root": "Ports accept any device, and requests for better Wi-Fi had no answer.",
+  "failed": "Network access control, asset detection",
+  "riskUpdate": "R-19 likelihood reason updated.",
+  "evidence": "Photo with date, device, address log, port configuration",
+  "corrective": "Port control, better Wi-Fi coverage, monthly scan for unknown devices",
+  "lessons": "Shadow IT is often an unanswered request.",
+  "auditorQ": "What happens if I connect my own laptop here?",
+  "report": "Five weeks of exposure in one branch. Port control planned for all branches.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "You see the router. What do you do?",
+    "options": [
+     {
+      "t": "Take a photo, disconnect, keep it and check the logs",
+      "s": 3,
+      "c": "You end exposure and keep proof."
+     },
+     {
+      "t": "Change its password and leave it",
+      "s": 0,
+      "c": "It remains an unmanaged entry point."
+     },
+     {
+      "t": "Throw it away",
+      "s": 1,
+      "c": "Exposure ends, but you cannot find out who connected."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "What is a fair audit test for this control?",
+    "options": [
+     {
+      "t": "With permission, connect a test device at sampled sites and see what happens",
+      "s": 3,
+      "c": "Three of five ports give full access. The finding is hard to argue with."
+     },
+     {
+      "t": "Ask whether ports are controlled",
+      "s": 1,
+      "c": "You receive a yes that is not correct."
+     },
+     {
+      "t": "Connect your own device without telling anyone",
+      "s": 0,
+      "c": "You created an incident and broke audit agreements."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-14",
+  "title": "Password spraying on accounts without MFA",
+  "severity": "High",
+  "date": "D-18",
+  "status": "Investigating",
+  "assets": [
+   "AS-02",
+   "AS-01"
+  ],
+  "risks": [
+   "R-09",
+   "R-02"
+  ],
+  "controls": [
+   "8.5",
+   "5.17",
+   "8.16"
+  ],
+  "finding": "F-04",
+  "background": "Four printers with scan-to-mail use an old protocol, so it stays open for all.",
+  "details": "An attacker tried common passwords on 900 accounts. Two excluded accounts with weak passwords were opened.",
+  "impact": "Two shared mailboxes were read.",
+  "detection": "SIEM rule on many failed sign-ins.",
+  "response": "Block the protocol, reset both accounts, search for further use.",
+  "investigation": "Both accounts were on the MFA exclusion list for \"temporary\" reasons since last year.",
+  "root": "Exceptions have no end date.",
+  "failed": "Secure authentication, exception control",
+  "riskUpdate": "R-09 likelihood stays 3 until the protocol is closed for all.",
+  "evidence": "Sign-in logs, exclusion list, change record for the block",
+  "corrective": "Close old protocol, expiry for all exceptions, banned password list",
+  "lessons": "Attackers look for the exception, not for the rule.",
+  "auditorQ": "Show me each exception, its approver and its end date.",
+  "report": "Two accounts, contained the same day. Exceptions fall from 37 to a target of 5.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "The office manager says that the printers will stop scanning. You:",
+    "options": [
+     {
+      "t": "Block for everyone, allow only the four printers from fixed addresses for 30 days, then replace the setup",
+      "s": 3,
+      "c": "Attack surface falls at once and business continues."
+     },
+     {
+      "t": "Leave it open until the printers are replaced next year",
+      "s": 0,
+      "c": "The attack returns next week."
+     },
+     {
+      "t": "Block all and let the office find a solution",
+      "s": 1,
+      "c": "Secure, but clinics cannot send documents for two days."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "You see 88 percent MFA coverage in a report. What do you ask?",
+    "options": [
+     {
+      "t": "Who is in the 12 percent, why, approved by whom, until when",
+      "s": 3,
+      "c": "You find administrators and shared accounts among them."
+     },
+     {
+      "t": "How to reach 90 percent",
+      "s": 0,
+      "c": "The number improves while the risky accounts remain."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INC-15",
+  "title": "Audit evidence is missing",
+  "severity": "Medium",
+  "date": "D-29",
+  "status": "Monitoring",
+  "assets": [
+   "AS-08"
+  ],
+  "risks": [
+   "R-18",
+   "R-26"
+  ],
+  "controls": [
+   "5.33",
+   "5.36",
+   "5.37"
+  ],
+  "finding": "F-02",
+  "background": "The internal audit asks for access reviews of the last four quarters.",
+  "details": "Two reviews were done in a call and not recorded. An employee offers to write them now with old dates.",
+  "impact": "The control cannot be shown to have worked for half a year.",
+  "detection": "Audit request.",
+  "response": "Say clearly that records do not exist, do the review now with the true date, change the process.",
+  "investigation": "The team believed that the talk was enough.",
+  "root": "The procedure does not say what record to keep.",
+  "failed": "Records protection and procedure content",
+  "riskUpdate": "R-26 updated: knowledge and records depend on individuals.",
+  "evidence": "Honest statement, new review with current date, updated procedure",
+  "corrective": "Review in a tool that records decisions, record requirement in the procedure",
+  "lessons": "A gap costs a finding. A false record costs your integrity and career.",
+  "auditorQ": "When was this record created? May I see the file history?",
+  "report": "Two quarters without proof. No records will be created afterwards.",
+  "decisions": [
+   {
+    "who": "Lead Implementer",
+    "q": "A colleague offers to write the missing reviews with old dates. You:",
+    "options": [
+     {
+      "t": "Refuse, tell the auditor that the records do not exist and do the review now with today's date",
+      "s": 3,
+      "c": "You receive a minor finding and keep your credibility."
+     },
+     {
+      "t": "Agree, because the review really happened",
+      "s": 0,
+      "c": "The file history shows the creation date. The issue is now falsified evidence."
+     },
+     {
+      "t": "Say nothing and hope that the auditor forgets",
+      "s": 0,
+      "c": "The auditor asks again and notes the delay."
+     }
+    ]
+   },
+   {
+    "who": "Lead Auditor",
+    "q": "The auditee says: we did it, but we did not write it down. You:",
+    "options": [
+     {
+      "t": "Look for other proof, such as removals in system logs, and report what can and cannot be confirmed",
+      "s": 3,
+      "c": "Logs confirm one of two reviews. Your finding is precise."
+     },
+     {
+      "t": "Report that the review was not done",
+      "s": 1,
+      "c": "You claim more than you know."
+     },
+     {
+      "t": "Accept the statement",
+      "s": 0,
+      "c": "A statement without support is not enough for this conclusion."
+     }
+    ]
+   }
+  ]
+ }
+]

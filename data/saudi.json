@@ -1,0 +1,715 @@
+{
+ "frameworks": [
+  {
+   "id": "NCNICC",
+   "name": "Non-CNI Private Sector Entities Cybersecurity Controls",
+   "issuer": "National Cybersecurity Authority",
+   "version": "NCNICC-1:2025",
+   "nature": "Regulatory obligation",
+   "who": "Private-sector entities in the Kingdom that are not critical national infrastructure. Requirements depend on size; reported threshold for large entities is more than 250 full-time staff or revenue above SAR 200 million.",
+   "gisc": "GISC is a private company with 1,200 employees. Assumption: it owns, runs and hosts no critical infrastructure.",
+   "decision": "Likely applicable (large entity)",
+   "source": "https://nca.gov.sa",
+   "checked": "2026-12-26",
+   "note": "Issued in December 2025 with 65 main controls in 22 sub-components for large entities, as reported by several Saudi advisory firms. Read the Arabic original on the NCA site before you rely on it."
+  },
+  {
+   "id": "ECC",
+   "name": "Essential Cybersecurity Controls",
+   "issuer": "National Cybersecurity Authority",
+   "version": "ECC-2:2024",
+   "nature": "Regulatory obligation",
+   "who": "Government entities, their companies and entities, and private-sector entities that own, operate or host critical national infrastructure. Others are encouraged to use it.",
+   "gisc": "Not directly, unless GISC runs or hosts critical infrastructure. Government clients may ask for it in contracts.",
+   "decision": "Check client contracts",
+   "source": "https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf",
+   "checked": "2026-12-26",
+   "note": "4 domains, 28 subdomains, 108 main controls. Replaced ECC-1:2018. The Arabic text is binding."
+  },
+  {
+   "id": "CSCC",
+   "name": "Critical Systems Cybersecurity Controls",
+   "issuer": "National Cybersecurity Authority",
+   "version": "CSCC-1:2019",
+   "nature": "Regulatory obligation",
+   "who": "Organisations that own or operate critical systems as defined by NCA. It adds to the ECC.",
+   "gisc": "Only if a system operated by GISC is classed as critical for a client in scope.",
+   "decision": "Not applicable by default",
+   "source": "https://nca.gov.sa/ar/cscc-en.pdf",
+   "checked": "2026-12-26",
+   "note": "Written as an addition to ECC-1:2018. Ask the client how the system is classed."
+  },
+  {
+   "id": "PDPL",
+   "name": "Personal Data Protection Law and Implementing Regulation",
+   "issuer": "Saudi Data and AI Authority (SDAIA)",
+   "version": "Royal Decree M/19, amended by M/148",
+   "nature": "Regulatory obligation",
+   "who": "Processing of personal data in the Kingdom, and processing from outside of data of people who live there.",
+   "gisc": "GISC holds employee data and handles patient appointment data.",
+   "decision": "Applicable",
+   "source": "https://sdaia.gov.sa",
+   "checked": "2026-12-26",
+   "note": "Fully enforceable since 14 September 2024. Reported deadline to notify the authority is 72 hours after becoming aware of a breach that may cause harm. Legal confirms each case."
+  },
+  {
+   "id": "NDMO",
+   "name": "National data governance context",
+   "issuer": "SDAIA and National Data Management Office",
+   "version": "Check current release",
+   "nature": "Regulatory obligation",
+   "who": "Mainly public entities and parties that handle government data.",
+   "gisc": "Relevant when GISC handles government data for a client.",
+   "decision": "Check client contracts",
+   "source": "https://sdaia.gov.sa",
+   "checked": "2026-12-26",
+   "note": "Data localisation topics were moved from the ECC to this area in 2024. Check rules before you host government data abroad."
+  },
+  {
+   "id": "SAMA",
+   "name": "Cyber Security Framework",
+   "issuer": "Saudi Central Bank (SAMA)",
+   "version": "Version 1.0, May 2017",
+   "nature": "Industry requirement",
+   "who": "Financial institutions regulated by SAMA, such as banks, insurers and finance companies.",
+   "gisc": "GISC is not regulated by SAMA. A bank as client may pass on requirements.",
+   "decision": "Not applicable by default",
+   "source": "https://rulebook.sama.gov.sa/en/entiresection/3850",
+   "checked": "2026-12-26",
+   "note": "Members should operate at maturity level 3 or higher."
+  },
+  {
+   "id": "ARAMCO",
+   "name": "Third Party Cybersecurity Standard and Cybersecurity Compliance Certificate (CCC)",
+   "issuer": "Saudi Aramco",
+   "version": "SACS-210, February 2026 (earlier: SACS-002)",
+   "nature": "Contractual requirement",
+   "who": "Third parties of Aramco in the situations listed in the standard.",
+   "gisc": "Applies only if GISC works, or wants to work, with Aramco.",
+   "decision": "Applicable if contracted",
+   "source": "https://www.aramco.com/-/media/downloads/working-with-us/ccc/sacs-210-third-party-cybersecurity-standard.pdf",
+   "checked": "2026-12-26",
+   "note": "SACS-210 lists 33 general requirements and extra ones by class. Initial incident notice to Aramco: within 24 hours of discovery. SACS-002 certificates may still be seen until they expire."
+  },
+  {
+   "id": "ISO",
+   "name": "ISO/IEC 27001",
+   "issuer": "ISO and IEC",
+   "version": "2022 with Amendment 1:2024",
+   "nature": "Voluntary framework",
+   "who": "Any organisation that chooses it.",
+   "gisc": "Chosen by GISC management and asked for by clients.",
+   "decision": "Chosen",
+   "source": "https://www.iso.org/standard/27001",
+   "checked": "2026-12-26",
+   "note": "A certificate does not prove compliance with law. A law does not replace the ISMS."
+  }
+ ],
+ "mapping": [
+  {
+   "fw": "ECC",
+   "ref": "1-1",
+   "topic": "Cybersecurity Strategy",
+   "controls": [
+    "5.1",
+    "5.4"
+   ],
+   "note": "Also clause 5.1 and 6.2"
+  },
+  {
+   "fw": "ECC",
+   "ref": "1-2",
+   "topic": "Cybersecurity Management",
+   "controls": [
+    "5.2",
+    "5.4"
+   ],
+   "note": "ECC sets rules on positions and reporting line that ISO does not have"
+  },
+  {
+   "fw": "ECC",
+   "ref": "1-3",
+   "topic": "Cybersecurity Policies and Procedures",
+   "controls": [
+    "5.1",
+    "5.37"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "1-4",
+   "topic": "Cybersecurity Roles and Responsibilities",
+   "controls": [
+    "5.2",
+    "5.3"
+   ],
+   "note": "Also clause 5.3"
+  },
+  {
+   "fw": "ECC",
+   "ref": "1-5",
+   "topic": "Cybersecurity Risk Management",
+   "controls": [
+    "5.7",
+    "5.8"
+   ],
+   "note": "Main match is clause 6.1 and 8.2, not Annex A"
+  },
+  {
+   "fw": "ECC",
+   "ref": "1-6",
+   "topic": "Cybersecurity in Information and Technology Project Management",
+   "controls": [
+    "5.8",
+    "8.25",
+    "8.29"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "1-7",
+   "topic": "Compliance with Cybersecurity Standards, Laws and Regulations",
+   "controls": [
+    "5.31",
+    "5.36"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "1-8",
+   "topic": "Periodical Cybersecurity Review and Audit",
+   "controls": [
+    "5.35",
+    "5.36"
+   ],
+   "note": "Also clause 9.2"
+  },
+  {
+   "fw": "ECC",
+   "ref": "1-9",
+   "topic": "Cybersecurity in Human Resources",
+   "controls": [
+    "6.1",
+    "6.2",
+    "6.4",
+    "6.5"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "1-10",
+   "topic": "Cybersecurity Awareness and Training Program",
+   "controls": [
+    "6.3"
+   ],
+   "note": "Also clause 7.2 and 7.3"
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-1",
+   "topic": "Asset Management",
+   "controls": [
+    "5.9",
+    "5.10",
+    "5.12"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-2",
+   "topic": "Identity and Access Management",
+   "controls": [
+    "5.15",
+    "5.16",
+    "5.17",
+    "5.18",
+    "8.2",
+    "8.5"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-3",
+   "topic": "Information Systems and Information Processing Facilities Protection",
+   "controls": [
+    "8.7",
+    "8.9",
+    "8.17",
+    "7.10"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-4",
+   "topic": "Email Protection",
+   "controls": [
+    "8.7",
+    "5.14",
+    "8.23"
+   ],
+   "note": "ECC is more exact about mail authentication"
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-5",
+   "topic": "Network Security Management",
+   "controls": [
+    "8.20",
+    "8.21",
+    "8.22",
+    "8.23"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-6",
+   "topic": "Mobile Devices Security",
+   "controls": [
+    "8.1",
+    "7.9"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-7",
+   "topic": "Data and Information Protection",
+   "controls": [
+    "5.12",
+    "5.13",
+    "5.34",
+    "8.12"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-8",
+   "topic": "Cryptography",
+   "controls": [
+    "8.24"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-9",
+   "topic": "Backup and Recovery Management",
+   "controls": [
+    "8.13"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-10",
+   "topic": "Vulnerability Management",
+   "controls": [
+    "8.8"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-11",
+   "topic": "Penetration Testing",
+   "controls": [
+    "8.8",
+    "8.29",
+    "8.34"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-12",
+   "topic": "Cybersecurity Event Logs and Monitoring Management",
+   "controls": [
+    "8.15",
+    "8.16",
+    "8.17"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-13",
+   "topic": "Cybersecurity Incident and Threat Management",
+   "controls": [
+    "5.24",
+    "5.25",
+    "5.26",
+    "5.7",
+    "6.8"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-14",
+   "topic": "Physical Security",
+   "controls": [
+    "7.1",
+    "7.2",
+    "7.4",
+    "7.14"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "2-15",
+   "topic": "Web Application Security",
+   "controls": [
+    "8.26",
+    "8.28",
+    "8.29"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "3-1",
+   "topic": "Cybersecurity Resilience Aspects of Business Continuity Management",
+   "controls": [
+    "5.29",
+    "5.30",
+    "8.14"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "4-1",
+   "topic": "Third-Party Cybersecurity",
+   "controls": [
+    "5.19",
+    "5.20",
+    "5.21",
+    "5.22"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ECC",
+   "ref": "4-2",
+   "topic": "Cloud Computing and Hosting Cybersecurity",
+   "controls": [
+    "5.23"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.2 to 1.3",
+   "topic": "Acceptable use and security policies",
+   "controls": [
+    "5.1",
+    "5.10"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.4",
+   "topic": "Joining and leaving process",
+   "controls": [
+    "6.1",
+    "6.5",
+    "5.18"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.8",
+   "topic": "Asset inventory",
+   "controls": [
+    "5.9"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.9 to 1.13",
+   "topic": "Central identity, unique credentials, passwords, MFA, single sign-on",
+   "controls": [
+    "5.16",
+    "5.17",
+    "8.5"
+   ],
+   "note": "Exact values are in SACS-210"
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.14",
+   "topic": "Yearly access review",
+   "controls": [
+    "5.18"
+   ],
+   "note": "GISC reviews each quarter, which is more often"
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.16 to 1.17",
+   "topic": "Return, deletion and disposal",
+   "controls": [
+    "5.11",
+    "7.14",
+    "8.10"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.18 to 1.19",
+   "topic": "Encryption and external media",
+   "controls": [
+    "8.24",
+    "7.10"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.20 to 1.24",
+   "topic": "Mail security",
+   "controls": [
+    "8.7",
+    "5.14"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.25 to 1.26, 1.31",
+   "topic": "Time, log protection and audit logs",
+   "controls": [
+    "8.15",
+    "8.17"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.27 to 1.29",
+   "topic": "Endpoint firewall, web application firewall, malware protection",
+   "controls": [
+    "8.7",
+    "8.20",
+    "8.26"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.30",
+   "topic": "Patch testing",
+   "controls": [
+    "8.8",
+    "8.32"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "ARAMCO",
+   "ref": "TPC1.32",
+   "topic": "Incident notice and response",
+   "controls": [
+    "5.24",
+    "5.26",
+    "6.8"
+   ],
+   "note": "Notice within 24 hours of discovery"
+  },
+  {
+   "fw": "PDPL",
+   "ref": "Security measures",
+   "topic": "Organisational, administrative and technical measures",
+   "controls": [
+    "5.34",
+    "8.24",
+    "8.12",
+    "8.3"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "PDPL",
+   "ref": "Breach notice",
+   "topic": "Notice to authority and, where needed, to people",
+   "controls": [
+    "5.5",
+    "5.24",
+    "5.26",
+    "5.34"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "PDPL",
+   "ref": "Records of processing",
+   "topic": "Know what data you process and why",
+   "controls": [
+    "5.34",
+    "5.9"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "PDPL",
+   "ref": "Processors",
+   "topic": "Choose and control processors",
+   "controls": [
+    "5.19",
+    "5.20",
+    "5.22"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "PDPL",
+   "ref": "Destruction",
+   "topic": "Destroy data when it is no longer needed",
+   "controls": [
+    "8.10",
+    "5.33",
+    "7.14"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "PDPL",
+   "ref": "People's rights",
+   "topic": "Answer access, correction and destruction requests",
+   "controls": [
+    "5.34",
+    "5.33"
+   ],
+   "note": "A legal process; ISO controls support it only in part"
+  },
+  {
+   "fw": "SAMA",
+   "ref": "3.1",
+   "topic": "Cyber Security Leadership and Governance",
+   "controls": [
+    "5.1",
+    "5.2",
+    "5.4",
+    "6.3"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "SAMA",
+   "ref": "3.2",
+   "topic": "Cyber Security Risk Management and Compliance",
+   "controls": [
+    "5.31",
+    "5.35",
+    "5.36"
+   ],
+   "note": "Also clause 6.1"
+  },
+  {
+   "fw": "SAMA",
+   "ref": "3.3",
+   "topic": "Cyber Security Operations and Technology",
+   "controls": [
+    "8.2",
+    "8.5",
+    "8.8",
+    "8.16",
+    "8.20",
+    "5.26"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "SAMA",
+   "ref": "3.4",
+   "topic": "Third Party Cyber Security",
+   "controls": [
+    "5.19",
+    "5.20",
+    "5.23",
+    "8.30"
+   ],
+   "note": ""
+  },
+  {
+   "fw": "CSCC",
+   "ref": "Critical systems",
+   "topic": "Stronger measures for access, isolation, testing and recovery of critical systems",
+   "controls": [
+    "8.2",
+    "8.5",
+    "8.22",
+    "8.8",
+    "5.30"
+   ],
+   "note": "Read the official document; mapping is by theme"
+  },
+  {
+   "fw": "NCNICC",
+   "ref": "Governance",
+   "topic": "Policies, roles, risk, awareness, compliance",
+   "controls": [
+    "5.1",
+    "5.2",
+    "6.3",
+    "5.31",
+    "5.36"
+   ],
+   "note": "By theme only; confirm numbers in the official text"
+  },
+  {
+   "fw": "NCNICC",
+   "ref": "Defence",
+   "topic": "Assets, identity, systems, mail, network, data, backup, vulnerabilities, logs, incidents",
+   "controls": [
+    "5.9",
+    "5.16",
+    "8.5",
+    "8.7",
+    "8.8",
+    "8.13",
+    "8.15",
+    "8.20",
+    "5.26"
+   ],
+   "note": "By theme only"
+  },
+  {
+   "fw": "NCNICC",
+   "ref": "Third party and cloud",
+   "topic": "Suppliers and cloud services",
+   "controls": [
+    "5.19",
+    "5.20",
+    "5.23"
+   ],
+   "note": "By theme only"
+  },
+  {
+   "fw": "NDMO",
+   "ref": "Data governance",
+   "topic": "Classification, retention and hosting location",
+   "controls": [
+    "5.12",
+    "5.33",
+    "8.10",
+    "5.31"
+   ],
+   "note": "By theme only"
+  }
+ ]
+}

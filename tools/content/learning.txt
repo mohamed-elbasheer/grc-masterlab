@@ -1,0 +1,244 @@
+[concepts] id|title|definition|why|simple|work|implementer|auditor|mistake|takeaway
+C-01|Information Security Management System|A managed set of policies, processes, people and records that controls information risk and keeps improving.|Single tools do not add up to control.|Like a food safety system in a restaurant, not one clean kitchen.|GISC runs a yearly calendar: risk, audit, review, improvement.|Builds and keeps the rhythm.|Tests if the system works as a whole.|Thinking that the ISMS is a folder of documents.|It is a way of working. Give an example of one full cycle.
+C-02|Risk assessment|Finding, analysing and ranking risks with one agreed method.|It decides where money and time go.|You lock the car in a busy street and may not in your garage.|Workshop with Finance on ERP: 12 risks, 3 above appetite.|Runs workshops and challenges scores.|Checks method, owners and consistency.|Scoring alone at a desk.|Explain one score from facts, not from feeling.
+C-03|Risk treatment|Choosing what to do: avoid, mitigate, transfer or accept, and doing it.|A list of risks changes nothing by itself.|Wear a seat belt, buy insurance, or do not drive.|Night monitoring goes to a service provider.|Prepares options with cost.|Follows a risk to action and result.|Thinking insurance removes the risk.|Transfer moves cost, not accountability.
+C-04|Risk acceptance|A documented decision by an authorised person to live with a risk for a time.|Someone must be answerable.|You drive an old car until salary day, but slowly.|CEO accepts three legacy servers for 105 days with conditions.|Prepares facts and conditions.|Checks authority, reason and expiry.|Using it to close a hard ticket.|Authorised, justified, documented, monitored, time-limited.
+C-05|Risk appetite and criteria|How much and what kind of risk the organisation is willing to take, and the level above which action is needed.|Without it, each manager decides alone.|A family decides how much to spend on a holiday.|At GISC scores up to 9 can be accepted by a director. 15 or more go to the CEO.|Gets it agreed at the top.|Compares decisions with criteria.|Copying a table that leaders never saw.|Ask: who approved these limits?
+C-06|Statement of Applicability|The list of necessary controls, the reason for including them, whether they are implemented, and the reason for leaving out any Annex A control.|It is the map between risk and control.|A packing list with reasons for what you left at home.|Control 8.30 is excluded because no development is outsourced.|Writes and maintains it.|Uses it as the main audit map.|Writing "not required".|Applicable does not mean implemented.
+C-07|Control|A measure that changes risk. It can be preventive, detective or corrective.|Risk moves only when a control works.|A door lock, an alarm and a spare key.|MFA prevents, SIEM detects, restore corrects.|Selects and designs.|Tests design and operation.|Counting documents as controls.|Say what risk it changes.
+C-08|Design and operating effectiveness|Design: could it work if followed? Operation: did it work over time?|Good design often fails in daily use.|A fire door is well designed but held open with a chair.|Restore policy is good; three tests were missed.|Plans records from the start.|Tests both and says which.|One screenshot for both.|Policy shows design. Records over time show operation.
+C-09|Audit evidence|Verifiable records, statements or facts related to audit criteria.|Conclusions stand or fall with it.|A receipt is better than "I paid".|An export taken with the auditor watching.|Collects as part of the work.|Judges relevance, reliability and enough.|More paper is better.|Prefer system records to statements.
+C-10|Audit criteria|The requirements used as reference: standard, law, contract, own policy.|Without a criterion there is no nonconformity.|You need a speed limit to say someone was too fast.|The 14-day rule in the vulnerability procedure.|Writes rules that can be followed.|Names the criterion in each finding.|Using "best practice".|Always answer: where is it written?
+C-11|Nonconformity|A requirement that is not fulfilled.|It starts improvement.|The menu says fresh juice, but it comes from a box.|3 of 25 leavers still active.|Fixes and finds the cause.|Describes it with facts.|Taking it personally.|Requirement, evidence, gap.
+C-12|Root cause analysis|Finding the reason which, if changed, stops the problem from returning.|Symptoms come back.|A wet floor: fix the pipe, not only the floor.|Leavers stay active because nothing triggers IT.|Leads 5 Whys or fishbone.|Checks if the cause explains all cases.|Stopping at "human error".|Ask why the system allowed the error.
+C-13|Impartiality and independence|Auditors do not audit their own work and are free from influence.|A result is only useful if it can be trusted.|A referee does not play for one team.|Huda reports to the Audit Committee, not to IT.|Stays outside the audit team for own work.|Declares conflicts and refuses pressure.|Thinking internal auditors cannot be objective.|What matters is who did the work and who can influence the result.
+C-14|Professional scepticism|A questioning mind that neither trusts blindly nor assumes dishonesty.|People often describe the intended process.|You check the door even if someone says that it is locked.|"All laptops are encrypted" leads to a list comparison.|Prepares facts, not promises.|Asks: show me.|Acting like a police officer.|Polite, curious, verify.
+C-15|Sampling|Checking part of a group to reach a conclusion about it.|You cannot check everything.|Taste one spoon of soup after stirring.|25 of 96 leavers, picked at random.|Keeps full lists ready.|Picks the sample and states limits.|Letting the auditee choose.|Write down population, method, size and result.
+C-16|Management review|Top management looks at the ISMS and decides.|Direction and resources come from here.|A yearly health check where you agree on changes.|CEO decides on night monitoring.|Prepares inputs and choices.|Compares minutes to clause 9.3.|Slides with no decisions.|No decision, no review.
+C-17|Continual improvement|Repeated steps that make the ISMS more suitable, adequate and effective.|Threats do not stand still.|Training for a run: a little further each week.|Access reviews move from 1 to 3 systems.|Keeps the improvement plan.|Looks for change that nobody forced.|Only fixing audit findings.|Name one thing you improved without being told.
+C-18|Incident management|Prepare, detect, assess, respond, recover and learn.|Speed and order limit damage.|A fire drill before a fire.|INC-01: isolate first, restore later.|Writes and tests playbooks.|Follows one incident from alert to lesson.|Restoring before containing.|Tell one incident in five short steps.
+C-19|Supplier security|Controlling risk that comes with outside providers.|Your data lives in their systems.|You choose the babysitter with care and call home.|Breach notice clause and yearly assessment.|Sets tiers and requirements.|Starts from the list of connections.|Sending a questionnaire and filing it.|Outsource work, not accountability.
+C-20|Joiner, mover, leaver|The process that gives, changes and removes access as people come, move and go.|Most access problems begin here.|Return the hotel key when you leave.|HR last-day entry opens a ticket.|Connects HR and IT.|Compares two lists.|Forgetting movers and contractors.|Know the usual failure: late notice.
+C-21|Context, scope and boundaries|What influences the ISMS, and exactly where it begins and ends.|It decides what gets protected and what the certificate says.|A map with a clear border and roads that cross it.|Riyadh and Dammam in scope; Khobar as interface.|Proposes and justifies.|Challenges exclusions.|Leaving out the difficult department.|Explain interfaces, not only borders.
+C-22|Business continuity and ICT readiness|Keeping important work going and recovering IT within agreed time.|A plan that was not tested is a hope.|A spare tyre with air in it.|ERP: target 4 hours, reality 11.|Aligns recovery with targets.|Compares test results with targets.|Confusing backup with continuity.|Give both numbers: target and tested.
+[comparisons] id|title|items*|rows*
+# rows = aspect~first~second(~third)
+X-01|Risk vs Threat vs Vulnerability|Risk;Threat;Vulnerability|Meaning~Effect of uncertainty on objectives, seen as likelihood and impact~Something that could cause harm~A weakness that can be used;GISC example~Payroll stops after an attack~Ransomware group~Server without EDR;What you do~Assess and treat~Watch and prepare~Fix or protect;Sentence that shows it~A thief may steal the TV~The thief~The open window
+X-02|Inherent vs Residual Risk|Inherent;Residual|Meaning~Risk before considering controls~Risk that remains with controls as they work today;Example~Lost laptop: 12~With confirmed encryption: 4;Use~Shows how important the controls are~Compared with appetite for the decision;Mistake~Leaving it out~Lowering it when the plan is written, before it works
+X-03|Risk Treatment vs Corrective Action|Risk Treatment;Corrective Action|Starts from~A risk that may happen~A nonconformity that did happen;Clause~6.1.3 and 8.3~10.2;Example~Buy night monitoring~Link HR to ServiceNow after leavers stayed active;Success means~Residual risk is acceptable~The problem does not return
+X-04|Correction vs Corrective Action|Correction;Corrective Action|Meaning~Fix what is wrong now~Remove the cause;Example~Disable three accounts~Automatic ticket from the HR system;Speed~Hours~Weeks;If you do only this~It returns~People still have the problem today
+X-05|Policy vs Procedure vs Standard|Policy;Procedure;Standard|Answers~What and why~How, step by step~How much, exact values;Example~Access must be removed when people leave~HR opens a ticket, IT disables, manager confirms~Within the last working day; Global Administrators: 4 at most
+X-06|Control Design vs Control Effectiveness|Design;Operating effectiveness|Question~Could it work?~Did it work, each time, over a period?;Evidence~Policy, configuration, diagram~Records over months, samples, re-test;MFA example~Policy is set to On~98 percent of sign-ins used MFA; exceptions reviewed monthly;Mistake~Stopping here~Testing something badly designed
+X-07|Evidence Collection vs Evidence Evaluation|Collection;Evaluation|Task~Get the record~Decide what it proves;Who~Mostly implementer and control owner~Auditor, and implementer before the audit;Example~Export the role list~Is it complete, current and from the source?;Mistake~A thousand files with no link~Accepting a file because it exists
+X-08|Applicability vs Implementation|Applicability;Implementation|Question~Do we need this control?~Is it in place?;Decided by~Risk, law, contract~Work done;Example~8.12 is needed because of patient data~8.12 is partial: audit mode only;Next steps~Then ask about implementation~Then ask: is it effective, and does it conform?
+X-09|Internal vs External Audit|Internal;External|Done for~The organisation itself~A client (second party) or certification body (third party);Goal~Find and improve~Assure others or decide on certification;Example~GISC audits IAM~Certification body does Stage 2;Same for both~Criteria, evidence, impartiality~Criteria, evidence, impartiality
+X-10|Stage 1 vs Stage 2|Stage 1;Stage 2|Main question~Is the ISMS designed and ready?~Is it implemented and effective?;Looks at~Scope, risk method, SoA, audit and review plans, site conditions~Records, interviews, samples, control operation;Result~Areas of concern that could become nonconformities~Findings and a recommendation;Mistake~Thinking it is a formality~Showing documents when asked for proof
+X-11|Major vs Minor Nonconformity|Major;Minor|Usual meaning~Affects the ability of the ISMS to reach its intended results~Does not affect that ability;Typical signs~Requirement missing, process broken down, several related minors~Single or limited lapse;Example~Leavers active repeatedly and one signed in~Two contracts without a clause;Remember~Certification rules define it. Not your mood~Can become major if it repeats
+X-12|Lead Implementer vs Lead Auditor|Lead Implementer;Lead Auditor|Purpose~Make it work~Judge if it works;Typical sentence~Let us build this together~Please show me;May design controls~Yes~No, not where they will audit;Success~A working ISMS~A conclusion that can be trusted
+X-13|Risk Owner vs Control Owner|Risk Owner;Control Owner|Accountable for~The risk and the decision about it~One control working every day;Needs~Authority and budget~Skills and time;Example~HR Director for R-13~IAM Lead for access reviews;Mistake~Always the CISO~Nobody told them
+X-14|RTO vs RPO|RTO;RPO|Meaning~How soon must it work again?~How much data may be lost, in time?;ERP example~4 hours~1 hour;Drives~Recovery site, runbooks, staff~Backup or replication frequency;Test shows~11 hours: not met~Copy once a day: up to 24 hours lost, not met
+[glossary] term|meaning
+Access control|Rules and technology that decide who can reach what.
+Accountability|Being answerable for a result. It cannot be passed on by delegating a task.
+Accreditation|Formal recognition that a certification body is competent and impartial.
+Annex A|List of 93 reference controls in ISO/IEC 27001:2022. Used to check that no necessary control was forgotten.
+Asset|Anything of value to the organisation: information, system, person, building, reputation.
+Audit criteria|Requirements used as a reference in an audit.
+Audit evidence|Records, statements or facts that relate to criteria and can be verified.
+Audit finding|Result of comparing evidence with criteria. It can be positive or negative.
+Audit plan|Arrangements for one audit: who, what, when, where.
+Audit programme|All audits planned for a period, for a purpose.
+Audit scope|Extent and boundaries of an audit.
+Authentication|Proving that an identity is genuine.
+Authenticity|Property of being what it claims to be.
+Authorisation|Permission to do something after identity is known.
+Availability|Being accessible and usable when needed by those with permission.
+Baseline|Agreed minimum configuration.
+Business impact analysis|Study of what happens over time when an activity stops.
+Certification body|Independent organisation that audits and certifies management systems.
+Chain of custody|Record of who held evidence, when and why.
+Compensating control|A different measure used when the preferred one is not possible.
+Confidentiality|Information is not available to those without permission.
+Conformity|A requirement is fulfilled.
+Containment|Steps to stop an incident from growing.
+Continual improvement|Repeated activity to raise performance.
+Control|Measure that maintains or changes risk.
+Control owner|Person responsible for the daily working of a control.
+Correction|Action to remove a detected nonconformity.
+Corrective action|Action to remove the cause and prevent recurrence.
+Cryptography|Protecting information by transforming it with keys.
+Data controller|Party that decides why and how personal data is processed.
+Data loss prevention|Tools that notice or block sensitive data leaving.
+Data processor|Party that processes personal data for a controller.
+Defence in depth|Several layers, so that one failure is not enough.
+Documented information|Information that must be controlled and kept, with its medium.
+Due diligence|Checking before you commit, for example to a supplier.
+EDR|Endpoint detection and response. Software that watches devices and can isolate them.
+Effectiveness|How far planned activities and results are achieved.
+Event|Something observed that may matter for security.
+Exception|Approved and time-limited departure from a rule.
+External context|Outside issues such as law, market, threats and climate.
+Gap assessment|Comparison between today and a requirement. It is not an audit for certification.
+Governance|How an organisation is directed and controlled.
+Impact|Size of the consequence.
+Incident|One or more events that harm or are likely to harm the business.
+Inherent risk|Risk level before controls are considered.
+Integrity|Accuracy and completeness.
+Interested party|Person or organisation that can affect, or be affected by, a decision.
+Internal audit|Audit by or for the organisation itself.
+ISMS|Information security management system.
+Least privilege|Only the rights needed for the task.
+Likelihood|Chance that something happens.
+Maturity|How repeatable and managed a practice is. It is not a certification grade.
+Need to know|Access only to information needed for the job.
+Nonconformity|A requirement is not fulfilled.
+Objective evidence|Data that supports the existence or truth of something.
+Observation|Audit note about a weakness that does not break a requirement, as defined by the programme.
+Opportunity for improvement|Suggestion. There is no duty to act.
+PDPL|Personal Data Protection Law of Saudi Arabia.
+Penetration test|Permitted attempt to break in, with a report.
+PIM|Privileged Identity Management. Rights for a limited time, on request.
+Policy|Intentions and direction, formally expressed by top management.
+Privileged access|Rights above those of a normal user.
+Procedure|Specified way to carry out an activity.
+Recertification|Full audit before the end of the three-year certificate cycle.
+Residual risk|Risk that remains after treatment.
+Risk|Effect of uncertainty on objectives.
+Risk acceptance|Informed decision to take a particular risk.
+Risk appetite|Amount and type of risk an organisation is willing to take.
+Risk owner|Person with accountability and authority to manage a risk.
+Risk register|List of risks with owner, rating and treatment.
+RPO|Recovery point objective. Largest acceptable loss of data, in time.
+RTO|Recovery time objective. Time within which service must return.
+Sampling|Selecting part of a group for checking.
+Segregation of duties|Splitting tasks so that one person cannot commit and hide an error.
+SIEM|System that collects and links security logs.
+Stage 1 audit|First part of the certification audit. Looks at design and readiness.
+Stage 2 audit|Second part. Looks at implementation and effectiveness.
+Statement of Applicability|Document with necessary controls, reasons, status and exclusions.
+Surveillance audit|Audit between certification and recertification, at least once a year.
+Threat|Possible cause of an unwanted incident.
+Top management|Person or group that directs the organisation at the highest level.
+Traceability|Being able to follow a statement back to its source.
+Vulnerability|Weakness that a threat can use.
+[dayOne] role|step|when|title|body
+I|1|Day 1|Who do you meet?|CEO or sponsor (why now?), CISO, IT Director, HR, Legal, Procurement, Internal Audit. Ask each: what worries you, and what did not work last time?
+I|2|Day 1 to 3|What documents do you ask for?|Organisation chart, client contracts with security terms, old audit reports, risk list, network diagram, asset export, policy list, incident list. Missing documents are also an answer.
+I|3|Week 1|What do you ask management?|Why do we want this? What must never stop? Which client asks for it? How much risk is too much? Who can say no to a go-live?
+I|4|Week 2|How do you set scope?|Start with services that clients buy. List sites, people and systems behind them. Mark where suppliers and other branches connect. Offer two options and let management choose.
+I|5|Week 2 to 4|How do you find assets?|Join lists that exist: Entra ID, EDR, VMware, procurement, invoices. Then walk around and ask what people open first in the morning.
+I|6|Week 4 to 6|How do you run a risk workshop?|Six people at most, 90 minutes, one process. Ask: what could stop it, who would want the data, what nearly went wrong? Score together and write the reason.
+I|7|Always|How do you gain cooperation?|Take work away before you add work. Ask for one hour, not for "support". Say thank you with their name in the management meeting.
+I|8|Month 2 onward|How do you collect evidence?|Let the system produce it. Agree a calendar. For each control ask: what record exists if this works?
+I|9|Month 5 onward|How do you prepare for the audit?|Do a trial with someone from outside. Teach people to answer what was asked, to show, and to say "I don't know, I will check".
+I|10|Monthly|How do you report to management?|One page: what changed, what is overdue, which decisions you need. Colours do not replace a question.
+A|1|Three weeks before|How do you prepare?|Read scope, SoA, risks, last findings and incidents. Decide where failure would hurt most. Check that you have no conflict of interest.
+A|2|Two weeks before|What do you ask for?|Few things, with date: process owners, full lists for sampling, key records. Explain why you need them.
+A|3|Opening meeting|How do you start?|Purpose, scope, criteria, timetable, how findings are graded, how to disagree. Be friendly and exact.
+A|4|During|How do you interview?|Ask open questions at the place of work. Listen. Then "please show me". Never argue about the result in the interview.
+A|5|During|How do you sample?|Get the full list from the source. Choose yourself. Write down how. Add risky items on purpose and keep them separate from the random sample.
+A|6|During|How do you judge evidence?|Who made it, when, from which system, for which period? Does a second source agree?
+A|7|Each evening|How do you write findings?|Requirement, evidence, gap. No adjectives. Read it as if you were the auditee's lawyer.
+A|8|Closing meeting|How do you handle disagreement?|Ask for facts, set a time, change it if you were wrong, keep it if you were not, and write down open disagreement.
+A|9|After|How do you check corrective action?|Cause, action, proof, new samples after the change, enough time. Then decide: close, extend or reject.
+[policies] id|title|type|owner|approver|version|approved|review|status|purpose|rules*|roles|records|controls*
+ISP|Information Security Policy|Policy|CISO|Chief Executive Officer|4.0|D-60|D+305|Approved|Set the direction for protecting information of GISC, its clients and its employees.|We protect confidentiality, integrity and availability in line with risk;We set security objectives and review them every quarter;We meet legal, regulatory and contractual requirements that apply;We improve the ISMS continually;Everyone reports suspicious events at once;Exceptions need approval and an end date|The CEO approves this policy. The CISO runs the ISMS. Managers make sure that their teams follow it.|Acknowledgements, objectives, review minutes|5.1;5.2;5.4
+ACP|Access Control Policy|Policy|IAM Lead|CISO|3.1|D-150|D+215|Approved|Make sure that people have only the access they need, for as long as they need it.|Access follows role and need;The information owner approves access;Rights are removed by the end of the last working day;On a role change, old rights are removed first;Owners review access to critical systems every quarter;Shared accounts need an owner and a reason|HR sends the notice on the same day. IT removes access. Owners review.|Requests, reviews, leaver tickets|5.15;5.16;5.18;8.2;8.3
+AUP|Acceptable Use Policy|Policy|CISO|HR Director|2.3|D-120|D+245|Approved|Explain what is allowed with company devices, accounts and information.|Company information stays in approved services;No private mail or private cloud for company files;Lock the screen when you leave;Do not enter confidential data into AI tools that are not approved;Report loss of a device within one hour;Limited personal use is allowed|Every user follows it. Managers answer questions.|Signed acknowledgements|5.10;7.7;8.1
+AMP|Asset Management Policy|Policy|IT Operations Manager|IT Director|2.0|D-240|D+125|Approved|Know what we have, who owns it and how to protect it.|Each asset has an owner;New assets are recorded before use;The inventory is compared with discovery tools each quarter;Assets are returned on leaving;Disposal needs a certificate with serial number|Owners confirm their list twice a year.|Register, comparison, certificates|5.9;5.11;7.10;7.14
+RMP|Risk Management Procedure|Procedure|CISO|Chief Executive Officer|3.0|D-85|D+280|Approved|Describe one way to assess and treat risk that gives comparable results.|Score is likelihood times impact from 1 to 5;Up to 9: a director may accept. 10 to 14: CISO and director. 15 or more: CEO;Each risk has an owner outside the security team when possible;Full review yearly and after major change;Acceptance always has an end date|Risk owners decide. CISO keeps the method. Internal Audit checks.|Register, plan, acceptances|5.7;5.8
+IMP|Incident Management Procedure|Procedure|SOC Lead|CISO|3.2|D-100|D+265|Approved|Detect, contain and learn from incidents in a repeatable way.|Report through the button, hotline or service desk;SOC decides severity within 30 minutes;Contain before restore;Legal decides on notices to authorities;Keep evidence with chain of custody;Review within 10 days with actions|SOC Lead leads. CEO is informed of critical cases.|Incident record, timeline, review|5.24;5.25;5.26;5.27;5.28;6.8
+BCP|Business Continuity Policy|Policy|BCM Manager|Chief Executive Officer|1.4|D-400|D-35|Review Overdue|Keep important services running and recover in the agreed time.|Impact analysis each year;Each critical service has RTO and RPO;Plans are tested yearly;Security controls stay active during disruption|Service owners set targets. IT shows that it can meet them.|Impact analysis, test reports|5.29;5.30;8.14
+BKP|Backup Policy|Policy|IT Operations Manager|IT Director|2.1|D-190|D+175|Approved|Make sure that data can be restored.|Daily backup of critical systems;One copy that cannot be changed;Full restore test each quarter;Two persons can access the keys;Failed jobs are solved within one day|IT Operations runs it. Data owners confirm restored data.|Job reports, restore tests|8.13
+VMP|Vulnerability Management Procedure|Procedure|SOC Lead|IT Director|2.4|D-130|D+235|Approved|Find and fix technical weaknesses on time.|Weekly scan of internet-facing systems, monthly for others;Critical 14 days, high 30, medium 90;Active attack: decide within 24 hours;Late items need an approved exception;Check closure with a new scan|SOC scans. System owners fix. IT Director receives overdue list.|Scans, tickets, exceptions|8.8;5.7
+CMP|Change Management Procedure|Procedure|IT Operations Manager|IT Director|3.0|D-210|D+155|Approved|Change systems without breaking service or security.|Each change has reason, risk, test and way back;Change board approves normal changes;Emergency change: fix, then record and review within 5 days;The person who makes the change does not approve it|Requester, approver and implementer are different people.|Change records, reviews|8.32;8.31;5.37
+SSP|Supplier Security Policy|Policy|Procurement Manager|Legal Counsel|1.8|D-260|D+105|Approved|Control the risk from suppliers during the whole relationship.|Tier each supplier by data and access;Assess high tier before contract and yearly;Contracts include breach notice, audit right and data return;Remote access is limited in time;Plan the exit|Procurement manages. Security assesses. Legal writes clauses.|Assessments, contracts, reviews|5.19;5.20;5.21;5.22;5.23
+ICP|Information Classification Policy|Policy|CISO|Legal Counsel|2.2|D-170|D+195|Approved|Handle information according to its value.|Four levels: Public, Internal, Confidential, Restricted;The owner decides the level;Confidential and Restricted files carry a label;Restricted data moves only through approved channels;Delete when the retention time ends|Information owners classify. Users follow the label.|Label report, disposal record|5.12;5.13;5.14;5.33;8.10
+AUTH|Authentication Policy|Policy|IAM Lead|CISO|2.0|D-95|D+270|Approved|Make sure that people are who they say they are.|MFA for all users;Phishing-resistant methods for administrators;At least 12 characters;Exceptions need approver and end date, 90 days at most;Old protocols are blocked;Confirm identity before each reset|IAM Lead manages. Service desk checks identity.|Coverage report, exceptions|5.17;8.5
+LMP|Logging and Monitoring Policy|Policy|SOC Lead|CISO|1.6|D-145|D+220|Approved|Record and watch important events.|Critical systems send logs to the SIEM;Logs are kept 12 months;Administrators cannot change their logs;Critical alerts are looked at within 30 minutes;Clocks use two approved sources|SOC watches. System owners make sure that logs arrive.|Source list, alert records|8.15;8.16;8.17
+IAP|Internal Audit Procedure|Procedure|Internal Audit Manager|Chief Executive Officer|2.0|D-230|D+135|Approved|Plan and run audits that people can trust.|Programme by risk and past results;Auditors do not audit own work;Findings state requirement, evidence and gap;Grading follows the written rules;Disagreements are recorded;Results go to management|Internal Audit Manager leads. Audited areas give access.|Programme, plans, reports|5.35;8.34
+CAP|Corrective Action Procedure|Procedure|CISO|Chief Executive Officer|1.5|D-110|D+255|Approved|Remove causes so that problems do not return.|Correct at once;Find the cause within 10 days;Look for similar cases;Define the test of success before starting;Internal Audit verifies;Close only after the test is passed|Owner acts. Auditor verifies. Management approves closure of major items.|Action record, test result|5.27;5.36
+[journey] id|title|goal|do*|proof|gate
+J-01|Management commitment|Get a sponsor, a reason and resources.|Interview the CEO;Agree the reason for the ISMS;Name roles;Reserve time and money|Signed project charter|Sponsor and budget are confirmed
+J-02|Gap assessment|Know the distance between today and the standard.|Compare clauses 4 to 10;Compare needed controls;Rank gaps by risk|Gap report|Gaps have owners
+J-03|ISMS scope|Fix the boundaries.|List services, sites and systems;Describe interfaces;Justify limits;Get approval|Scope statement|Top management approved it
+J-04|Risk assessment|Find and rank risks.|Approve method;Run workshops;Name owners;Compare with criteria|Risk report|All risks have owner and score
+J-05|Risk treatment|Decide what to do.|Choose options;Determine controls;Write plan;Owners approve residual risk|Treatment plan|High risks have a dated plan or valid acceptance
+J-06|Statement of Applicability|Connect risks and controls.|Check all 93 for omissions;Give reasons;Record status|SoA|Each exclusion has a real reason
+J-07|Policies|Write the rules that are needed.|Write few and short;Ask owners if it can be done;Approve and tell people|Policy register|No key policy is past its review date
+J-08|Control implementation|Make controls work.|Start with highest risk;Train owners;Remove blockers|Status with proof|High-risk controls work
+J-09|Evidence collection|Show that controls work.|Set calendar;Take from systems;Check quality|Evidence register|Accepted and current evidence for key controls
+J-10|Awareness|Make people able to help.|Message by role;Phishing tests;Easy reporting|Training and test results|Target reached or plan exists
+J-11|Internal audit|Get an independent view.|Programme by risk;Impartial auditors;Report honestly|Audit reports|Full scope covered in the cycle
+J-12|Management review|Let leaders decide.|All inputs of 9.3;Decisions;Resources|Minutes|Decisions have owners and dates
+J-13|Corrective actions|Remove causes.|Correct;Find cause;Test effectiveness|Verified actions|No major finding without progress
+J-14|Stage 1 audit|External check of design and readiness.|Prepare documents;Explain scope and method;Fix areas of concern|Stage 1 report from the certification body|Certification body confirms readiness for Stage 2
+J-15|Stage 2 audit|External check of implementation and effectiveness.|Show records;Let people speak;Answer findings|Stage 2 report|Nonconformities answered as required
+J-16|Certification decision|Independent decision inside the certification body.|Wait for the decision;Use the mark correctly;Tell Sales the exact scope|Certificate|Decision made by people who did not audit
+J-17|Surveillance|Show that it still works.|Yearly audits;Keep reviews and audits going;Report major changes|Surveillance reports|At least one each calendar year, except in recertification years
+J-18|Recertification|Renew before three years end.|Review performance of the cycle;Plan early;Full audit|New certificate|Finished before the certificate ends
+[saudi] id|name|issuer|version|nature|who|gisc|decision|source|checked|note
+NCNICC|Non-CNI Private Sector Entities Cybersecurity Controls|National Cybersecurity Authority|NCNICC-1:2025|Regulatory obligation|Private-sector entities in the Kingdom that are not critical national infrastructure. Requirements depend on size; reported threshold for large entities is more than 250 full-time staff or revenue above SAR 200 million.|GISC is a private company with 1,200 employees. Assumption: it owns, runs and hosts no critical infrastructure.|Likely applicable (large entity)|https://nca.gov.sa|2026-12-26|Issued in December 2025 with 65 main controls in 22 sub-components for large entities, as reported by several Saudi advisory firms. Read the Arabic original on the NCA site before you rely on it.
+ECC|Essential Cybersecurity Controls|National Cybersecurity Authority|ECC-2:2024|Regulatory obligation|Government entities, their companies and entities, and private-sector entities that own, operate or host critical national infrastructure. Others are encouraged to use it.|Not directly, unless GISC runs or hosts critical infrastructure. Government clients may ask for it in contracts.|Check client contracts|https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf|2026-12-26|4 domains, 28 subdomains, 108 main controls. Replaced ECC-1:2018. The Arabic text is binding.
+CSCC|Critical Systems Cybersecurity Controls|National Cybersecurity Authority|CSCC-1:2019|Regulatory obligation|Organisations that own or operate critical systems as defined by NCA. It adds to the ECC.|Only if a system operated by GISC is classed as critical for a client in scope.|Not applicable by default|https://nca.gov.sa/ar/cscc-en.pdf|2026-12-26|Written as an addition to ECC-1:2018. Ask the client how the system is classed.
+PDPL|Personal Data Protection Law and Implementing Regulation|Saudi Data and AI Authority (SDAIA)|Royal Decree M/19, amended by M/148|Regulatory obligation|Processing of personal data in the Kingdom, and processing from outside of data of people who live there.|GISC holds employee data and handles patient appointment data.|Applicable|https://sdaia.gov.sa|2026-12-26|Fully enforceable since 14 September 2024. Reported deadline to notify the authority is 72 hours after becoming aware of a breach that may cause harm. Legal confirms each case.
+NDMO|National data governance context|SDAIA and National Data Management Office|Check current release|Regulatory obligation|Mainly public entities and parties that handle government data.|Relevant when GISC handles government data for a client.|Check client contracts|https://sdaia.gov.sa|2026-12-26|Data localisation topics were moved from the ECC to this area in 2024. Check rules before you host government data abroad.
+SAMA|Cyber Security Framework|Saudi Central Bank (SAMA)|Version 1.0, May 2017|Industry requirement|Financial institutions regulated by SAMA, such as banks, insurers and finance companies.|GISC is not regulated by SAMA. A bank as client may pass on requirements.|Not applicable by default|https://rulebook.sama.gov.sa/en/entiresection/3850|2026-12-26|Members should operate at maturity level 3 or higher.
+ARAMCO|Third Party Cybersecurity Standard and Cybersecurity Compliance Certificate (CCC)|Saudi Aramco|SACS-210, February 2026 (earlier: SACS-002)|Contractual requirement|Third parties of Aramco in the situations listed in the standard.|Applies only if GISC works, or wants to work, with Aramco.|Applicable if contracted|https://www.aramco.com/-/media/downloads/working-with-us/ccc/sacs-210-third-party-cybersecurity-standard.pdf|2026-12-26|SACS-210 lists 33 general requirements and extra ones by class. Initial incident notice to Aramco: within 24 hours of discovery. SACS-002 certificates may still be seen until they expire.
+ISO|ISO/IEC 27001|ISO and IEC|2022 with Amendment 1:2024|Voluntary framework|Any organisation that chooses it.|Chosen by GISC management and asked for by clients.|Chosen|https://www.iso.org/standard/27001|2026-12-26|A certificate does not prove compliance with law. A law does not replace the ISMS.
+[mapping] fw|ref|topic|controls*|note
+ECC|1-1|Cybersecurity Strategy|5.1;5.4|Also clause 5.1 and 6.2
+ECC|1-2|Cybersecurity Management|5.2;5.4|ECC sets rules on positions and reporting line that ISO does not have
+ECC|1-3|Cybersecurity Policies and Procedures|5.1;5.37|
+ECC|1-4|Cybersecurity Roles and Responsibilities|5.2;5.3|Also clause 5.3
+ECC|1-5|Cybersecurity Risk Management|5.7;5.8|Main match is clause 6.1 and 8.2, not Annex A
+ECC|1-6|Cybersecurity in Information and Technology Project Management|5.8;8.25;8.29|
+ECC|1-7|Compliance with Cybersecurity Standards, Laws and Regulations|5.31;5.36|
+ECC|1-8|Periodical Cybersecurity Review and Audit|5.35;5.36|Also clause 9.2
+ECC|1-9|Cybersecurity in Human Resources|6.1;6.2;6.4;6.5|
+ECC|1-10|Cybersecurity Awareness and Training Program|6.3|Also clause 7.2 and 7.3
+ECC|2-1|Asset Management|5.9;5.10;5.12|
+ECC|2-2|Identity and Access Management|5.15;5.16;5.17;5.18;8.2;8.5|
+ECC|2-3|Information Systems and Information Processing Facilities Protection|8.7;8.9;8.17;7.10|
+ECC|2-4|Email Protection|8.7;5.14;8.23|ECC is more exact about mail authentication
+ECC|2-5|Network Security Management|8.20;8.21;8.22;8.23|
+ECC|2-6|Mobile Devices Security|8.1;7.9|
+ECC|2-7|Data and Information Protection|5.12;5.13;5.34;8.12|
+ECC|2-8|Cryptography|8.24|
+ECC|2-9|Backup and Recovery Management|8.13|
+ECC|2-10|Vulnerability Management|8.8|
+ECC|2-11|Penetration Testing|8.8;8.29;8.34|
+ECC|2-12|Cybersecurity Event Logs and Monitoring Management|8.15;8.16;8.17|
+ECC|2-13|Cybersecurity Incident and Threat Management|5.24;5.25;5.26;5.7;6.8|
+ECC|2-14|Physical Security|7.1;7.2;7.4;7.14|
+ECC|2-15|Web Application Security|8.26;8.28;8.29|
+ECC|3-1|Cybersecurity Resilience Aspects of Business Continuity Management|5.29;5.30;8.14|
+ECC|4-1|Third-Party Cybersecurity|5.19;5.20;5.21;5.22|
+ECC|4-2|Cloud Computing and Hosting Cybersecurity|5.23|
+ARAMCO|TPC1.2 to 1.3|Acceptable use and security policies|5.1;5.10|
+ARAMCO|TPC1.4|Joining and leaving process|6.1;6.5;5.18|
+ARAMCO|TPC1.8|Asset inventory|5.9|
+ARAMCO|TPC1.9 to 1.13|Central identity, unique credentials, passwords, MFA, single sign-on|5.16;5.17;8.5|Exact values are in SACS-210
+ARAMCO|TPC1.14|Yearly access review|5.18|GISC reviews each quarter, which is more often
+ARAMCO|TPC1.16 to 1.17|Return, deletion and disposal|5.11;7.14;8.10|
+ARAMCO|TPC1.18 to 1.19|Encryption and external media|8.24;7.10|
+ARAMCO|TPC1.20 to 1.24|Mail security|8.7;5.14|
+ARAMCO|TPC1.25 to 1.26, 1.31|Time, log protection and audit logs|8.15;8.17|
+ARAMCO|TPC1.27 to 1.29|Endpoint firewall, web application firewall, malware protection|8.7;8.20;8.26|
+ARAMCO|TPC1.30|Patch testing|8.8;8.32|
+ARAMCO|TPC1.32|Incident notice and response|5.24;5.26;6.8|Notice within 24 hours of discovery
+PDPL|Security measures|Organisational, administrative and technical measures|5.34;8.24;8.12;8.3|
+PDPL|Breach notice|Notice to authority and, where needed, to people|5.5;5.24;5.26;5.34|
+PDPL|Records of processing|Know what data you process and why|5.34;5.9|
+PDPL|Processors|Choose and control processors|5.19;5.20;5.22|
+PDPL|Destruction|Destroy data when it is no longer needed|8.10;5.33;7.14|
+PDPL|People's rights|Answer access, correction and destruction requests|5.34;5.33|A legal process; ISO controls support it only in part
+SAMA|3.1|Cyber Security Leadership and Governance|5.1;5.2;5.4;6.3|
+SAMA|3.2|Cyber Security Risk Management and Compliance|5.31;5.35;5.36|Also clause 6.1
+SAMA|3.3|Cyber Security Operations and Technology|8.2;8.5;8.8;8.16;8.20;5.26|
+SAMA|3.4|Third Party Cyber Security|5.19;5.20;5.23;8.30|
+CSCC|Critical systems|Stronger measures for access, isolation, testing and recovery of critical systems|8.2;8.5;8.22;8.8;5.30|Read the official document; mapping is by theme
+NCNICC|Governance|Policies, roles, risk, awareness, compliance|5.1;5.2;6.3;5.31;5.36|By theme only; confirm numbers in the official text
+NCNICC|Defence|Assets, identity, systems, mail, network, data, backup, vulnerabilities, logs, incidents|5.9;5.16;8.5;8.7;8.8;8.13;8.15;8.20;5.26|By theme only
+NCNICC|Third party and cloud|Suppliers and cloud services|5.19;5.20;5.23|By theme only
+NDMO|Data governance|Classification, retention and hosting location|5.12;5.33;8.10;5.31|By theme only
